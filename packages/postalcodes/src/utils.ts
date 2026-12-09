@@ -9,11 +9,7 @@ import {
   getPostalCodesOfState,
 } from './loaders';
 
-/**
- * GB, CA and NL ship area/FSA/4-digit prefixes rather than full postcodes.
- * For these, a full code is checked against its country format and then
- * looked up by the prefix captured in group 1.
- */
+/** Full postcode formats of the countries whose dataset only has the prefix (group 1). */
 const PREFIX_ONLY_FORMATS: Record<string, RegExp> = {
   GB: /^([A-Z]{1,2})\d[A-Z\d]? ?\d[A-Z]{2}$/,
   CA: /^([ABCEGHJ-NPRSTVXY]\d[ABCEGHJ-NPRSTV-Z]) ?\d[ABCEGHJ-NPRSTV-Z]\d$/,
@@ -28,6 +24,10 @@ const PREFIX_ONLY_FORMATS: Record<string, RegExp> = {
  * release asset, only through a mutable, unversioned branch file that this
  * package deliberately avoids depending on. An existence check also catches
  * typos in otherwise-plausible codes that a format regex would miss.
+ *
+ * GB, CA and NL are the exception: their dataset only has the area, FSA or
+ * 4-digit prefix, so a full code is checked against the national format and
+ * its prefix is looked up instead.
  *
  * @param countryCode - ISO2 country code
  * @param code - The postal code to check
