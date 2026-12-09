@@ -10,6 +10,17 @@ import {
 } from './loaders';
 
 /**
+ * GB, CA and NL ship area/FSA/4-digit prefixes rather than full postcodes.
+ * For these, a full code is checked against its country format and then
+ * looked up by the prefix captured in group 1.
+ */
+const PREFIX_ONLY_FORMATS: Record<string, RegExp> = {
+  GB: /^([A-Z]{1,2})\d[A-Z\d]? ?\d[A-Z]{2}$/,
+  CA: /^([ABCEGHJ-NPRSTVXY]\d[ABCEGHJ-NPRSTV-Z]) ?\d[ABCEGHJ-NPRSTV-Z]\d$/,
+  NL: /^(\d{4}) ?(?!SA|SD|SS)[A-Z]{2}$/,
+};
+
+/**
  * Check whether a postal code exists in the dataset for a country.
  *
  * This is an EXISTENCE check, not a format/regex check — the upstream
@@ -27,6 +38,12 @@ export async function validatePostalCode(
   code: string,
   stateCode?: string
 ): Promise<boolean> {
+  const format = PREFIX_ONLY_FORMATS[countryCode.toUpperCase()];
+  if (format) {
+    const prefix = format.exec(code.trim().toUpperCase())?.[1];
+    if (!prefix) return false;
+    code = prefix;
+  }
   const matches = await lookupPostalCode(countryCode, code, stateCode);
   return matches.length > 0;
 }

@@ -22,6 +22,28 @@ describe('Utils', () => {
     it('should return false (not throw) for an unsupported country', async () => {
       expect(await validatePostalCode('ZZ', 'AD100')).toBe(false);
     });
+
+    it.each([
+      ['GB', 'SW1A 1AA'],
+      ['GB', 'sw1a1aa'],
+      ['CA', 'K1A 0B1'],
+      ['NL', '1012 AB'],
+      ['NL', '7705AB'],
+    ])('should accept a full %s postcode %s when the dataset only has prefixes', async (country, code) => {
+      expect(await validatePostalCode(country, code)).toBe(true);
+    });
+
+    it.each([
+      ['GB', 'SW'],
+      ['GB', 'SW1A'],
+      ['GB', 'ZZ1 1AA'],
+      ['CA', 'K1A'],
+      ['CA', 'K1A 0D1'],
+      ['NL', '1012'],
+      ['NL', '1012 SS'],
+    ])('should reject %s value %s', async (country, code) => {
+      expect(await validatePostalCode(country, code)).toBe(false);
+    });
   });
 
   describe('lookupPostalCode', () => {
