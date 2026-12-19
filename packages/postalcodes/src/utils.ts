@@ -9,6 +9,14 @@ import {
   getPostalCodesOfState,
 } from './loaders';
 
+/** Full postcode formats of the countries whose dataset only has the prefix (group 1). */
+const PREFIX_ONLY_FORMATS: Record<string, RegExp> = {
+  // UK position rules: https://assets.publishing.service.gov.uk/media/5e3853baed915d095784f4e4/cjs-data-standards-catalogue-6.pdf
+  GB: /^(?=(?:GIR ?0AA|(?:[A-PR-UWYZ]\d(?:\d|[A-HJKSTUW])?|[A-PR-UWYZ][A-HK-Y]\d(?:\d|[ABEHMNPRVWXY])?) ?\d[ABD-HJLNP-UW-Z]{2})$)(GIR|[A-Z]{1,2})/,
+  CA: /^([ABCEGHJ-NPRSTVXY]\d[ABCEGHJ-NPRSTV-Z]) ?\d[ABCEGHJ-NPRSTV-Z]\d$/,
+  NL: /^(\d{4}) ?(?!SA|SD|SS)[A-Z]{2}$/,
+};
+
 /**
  * Check whether a postal code exists in the dataset for a country.
  *
@@ -17,6 +25,12 @@ import {
  * release asset, only through a mutable, unversioned branch file that this
  * package deliberately avoids depending on. An existence check also catches
  * typos in otherwise-plausible codes that a format regex would miss.
+ *
+ * GB, CA and NL are the exception: their dataset only has the area, FSA or
+ * 4-digit prefix, so a full code is checked against the national format and
+ * its prefix is looked up instead. This cannot confirm that the full code
+ * is allocated or deliverable. Bare prefixes are rejected; use lookupPostalCode
+ * for prefix records.
  *
  * @param countryCode - ISO2 country code
  * @param code - The postal code to check
@@ -27,6 +41,12 @@ export async function validatePostalCode(
   code: string,
   stateCode?: string
 ): Promise<boolean> {
+  const format = PREFIX_ONLY_FORMATS[countryCode.toUpperCase()];
+  if (format) {
+    const prefix = format.exec(code.trim().toUpperCase())?.[1];
+    if (!prefix) return false;
+    code = prefix;
+  }
   const matches = await lookupPostalCode(countryCode, code, stateCode);
   return matches.length > 0;
 }
