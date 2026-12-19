@@ -31,6 +31,9 @@ Postal-code records retain their own postal ids, but `state_code` and per-state 
 
 Some postal code packages validate format only (e.g. "5 digits"), which accepts codes that look right but don't exist. This package instead checks whether a code is actually present in the dataset for that country, which catches typos in otherwise-plausible codes. The tradeoff: a genuinely new/valid code not yet in the upstream database won't validate until the data is refreshed.
 
+GB, CA and NL exports contain prefixes (postal areas, FSAs and four-digit codes). For these countries, `validatePostalCode` checks full-code format and whether its prefix is present; it cannot confirm that the full code is allocated or deliverable. Bare prefixes return `false`; use `lookupPostalCode` to retrieve prefix records. Other countries keep exact-code existence checks.
+
+
 ### Coverage note
 
 Not every country has postal codes — only ~125 of 250 do, matching what upstream's postal-code dataset actually publishes. Use `getSupportedCountryCodes()` / `isCountrySupported()` to check before assuming a country is covered.

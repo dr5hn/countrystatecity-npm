@@ -1,12 +1,14 @@
 import Conf from 'conf';
 
-let config: Conf | undefined;
+type Config = { apiKey: string; apiBase: string };
+
+let config: Conf<Config> | undefined;
 
 /**
  * Creates the persistent config store only when a command needs it.
  */
-function getConfig(): Conf {
-  config ??= new Conf({
+function getConfig(): Conf<Config> {
+  config ??= new Conf<Config>({
     projectName: 'csc',
     schema: {
       apiKey: { type: 'string', default: '' },
@@ -20,7 +22,7 @@ function getConfig(): Conf {
  * Retrieves the stored API key, or undefined if not set.
  */
 export function getApiKey(): string | undefined {
-  const key = getConfig().get('apiKey') as string;
+  const key = getConfig().get('apiKey');
   return key || undefined;
 }
 
@@ -42,7 +44,7 @@ export function clearApiKey(): void {
  * Returns the API base URL (includes the /v1 suffix — most SDK calls go here).
  */
 export function getApiBase(): string {
-  return getConfig().get('apiBase') as string;
+  return getConfig().get('apiBase');
 }
 
 /**

@@ -1,7 +1,7 @@
 {
   "name": "@countrystatecity/translations",
   "version": "1.0.7",
-  "description": "Country name translations in 19 languages — Arabic, German, French, Spanish, and more",
+  "description": "Country name translations in 19 languages \u2014 Arabic, German, French, Spanish, and more",
   "keywords": [
     "country-state-city",
     "translations",
@@ -55,10 +55,10 @@
     "generate-data": "node scripts/generate-data.cjs"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "tsup": "^8.5.1",
+    "@types/node": "^26.6.11",
+    "tsup": "^9.0.0",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   },
   "publishConfig": {
     "access": "public"
