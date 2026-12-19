@@ -40,6 +40,7 @@ describe('Utils', () => {
       ['GB', 'ZZ1 1AA'],
       ['GB', 'SW1Z 1AA'],
       ['GB', 'W1Z 1AA'],
+      ['GB', 'W1P 1AA'],
       ['GB', 'SW1A 1CI'],
       ['GB', 'SW1A 1AV'],
       ['CA', 'K1A'],

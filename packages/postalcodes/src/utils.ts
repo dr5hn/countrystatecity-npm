@@ -12,7 +12,7 @@ import {
 /** Full postcode formats of the countries whose dataset only has the prefix (group 1). */
 const PREFIX_ONLY_FORMATS: Record<string, RegExp> = {
   // UK position rules: https://assets.publishing.service.gov.uk/media/5e3853baed915d095784f4e4/cjs-data-standards-catalogue-6.pdf
-  GB: /^(?=(?:GIR ?0AA|(?:[A-PR-UWYZ]\d(?:\d|[A-HJKPSTUW])?|[A-PR-UWYZ][A-HK-Y]\d(?:\d|[ABEHMNPRVWXY])?) ?\d[ABD-HJLNP-UW-Z]{2})$)(GIR|[A-Z]{1,2})/,
+  GB: /^(?=(?:GIR ?0AA|(?:[A-PR-UWYZ]\d(?:\d|[A-HJKSTUW])?|[A-PR-UWYZ][A-HK-Y]\d(?:\d|[ABEHMNPRVWXY])?) ?\d[ABD-HJLNP-UW-Z]{2})$)(GIR|[A-Z]{1,2})/,
   CA: /^([ABCEGHJ-NPRSTVXY]\d[ABCEGHJ-NPRSTV-Z]) ?\d[ABCEGHJ-NPRSTV-Z]\d$/,
   NL: /^(\d{4}) ?(?!SA|SD|SS)[A-Z]{2}$/,
 };
