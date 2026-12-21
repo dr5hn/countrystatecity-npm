@@ -29,6 +29,7 @@ esac
   const output = path.join(dir, 'output');
   const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', gate], {
     encoding: 'utf8',
+    timeout: 10_000,
     env: {
       ...process.env, PATH: `${dir}:${process.env.PATH}`, GITHUB_OUTPUT: output,
       GITHUB_REPOSITORY: 'test/repo', RELEASE_RUN_ID: '123', EVENT_NAME: event,
@@ -36,6 +37,7 @@ esac
       MOCK_CONCLUSION: conclusion, MOCK_STATUS: String(status),
     },
   });
+  assert.ifError(result.error);
   return { ...result, output: fs.existsSync(output) ? fs.readFileSync(output, 'utf8') : '' };
 }
 
@@ -90,14 +92,17 @@ printf '{"dist":{"integrity":"%s","attestations":{"url":"https://registry.npmjs.
   }
   const script = workflow.split('      - name: Verify and publish\n')[1]
     .split('        run: |\n')[1].replace(/^          /gm, '')
-    .replace('SECONDS + 900', `SECONDS + ${deadline}`);
+    .replace(/DEADLINE=\$\(\(SECONDS \+ \d+\)\)/, `DEADLINE=$((SECONDS + ${deadline}))`);
+  assert.ok(script.includes(`DEADLINE=$((SECONDS + ${deadline}))`));
   const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', script], {
     cwd: dir, encoding: 'utf8',
+    timeout: 10_000,
     env: { ...process.env, PATH: `${dir}:${process.env.PATH}`, TEST_DIR: dir,
       GITHUB_SHA: sha, EXPECTED_COMMIT: sha, GITHUB_REPOSITORY: 'test/repo',
       MOCK_HTTP: http, MOCK_NEXT_HTTP: replacementHttp, MOCK_NPM_STATUS: String(npmStatus), MOCK_QUEUE_ALL: String(queueAll),
       MOCK_INTEGRITY: validIntegrity ? `sha512-${crypto.createHash('sha512').update('test archive').digest('base64')}` : 'sha512-tampered' },
   });
+  assert.ifError(result.error);
   return { ...result, calls: fs.existsSync(path.join(dir, 'npm-calls')) ? fs.readFileSync(path.join(dir, 'npm-calls'), 'utf8') : '',
     releases: fs.existsSync(path.join(dir, 'releases')) ? fs.readFileSync(path.join(dir, 'releases'), 'utf8') : '' };
 }
