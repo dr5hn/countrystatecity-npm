@@ -572,7 +572,7 @@
     "native": "Berck-Plage",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 15675,
     "population_year": null,
     "wikiDataId": "Q49345973"
@@ -1069,6 +1069,23 @@
     "population": 5438,
     "population_year": 2023,
     "wikiDataId": "Q989880"
+  },
+  {
+    "id": 202818,
+    "name": "Coupelle-Vieille",
+    "state_id": 5030,
+    "state_code": "62",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "50.52425239",
+    "longitude": "2.09985964",
+    "native": "Coupelle-Vieille",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 550,
+    "population_year": 2023,
+    "wikiDataId": "Q1042825"
   },
   {
     "id": 41243,
@@ -1966,10 +1983,27 @@
     "native": "Hesdin",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 2790,
     "population_year": null,
     "wikiDataId": "Q467366"
+  },
+  {
+    "id": 202819,
+    "name": "Hesdin-la-Forêt",
+    "state_id": 5030,
+    "state_code": "62",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "50.37288692",
+    "longitude": "2.03668025",
+    "native": "Hesdin-la-Forêt",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 4480,
+    "population_year": 2023,
+    "wikiDataId": "Q130559071"
   },
   {
     "id": 42392,
@@ -2544,7 +2578,7 @@
     "native": "Marconne",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 1312,
     "population_year": null,
     "wikiDataId": "Q670255"
@@ -2717,7 +2751,7 @@
     "type": "municipality",
     "population": 1317,
     "population_year": 2023,
-    "wikiDataId": "Q35732375"
+    "wikiDataId": "Q1028474"
   },
   {
     "id": 44158,
@@ -3094,6 +3128,23 @@
     "wikiDataId": "Q580742"
   },
   {
+    "id": 202820,
+    "name": "Richebourg",
+    "state_id": 5030,
+    "state_code": "62",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "50.57823510",
+    "longitude": "2.73927840",
+    "native": "Richebourg",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 2687,
+    "population_year": 2023,
+    "wikiDataId": "Q495705"
+  },
+  {
     "id": 45495,
     "name": "Richebourg-l'Avoué",
     "state_id": 5030,
@@ -3105,7 +3156,7 @@
     "native": "Richebourg-l'Avoué",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 2560,
     "population_year": null,
     "wikiDataId": "Q7330388"
@@ -3377,7 +3428,7 @@
     "native": "Saint-Martin-au-Laërt",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 3881,
     "population_year": null,
     "wikiDataId": "Q244295"
@@ -3632,7 +3683,7 @@
     "native": "Tatinghem",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1791,
     "population_year": null,
     "wikiDataId": "Q261210"
@@ -3904,7 +3955,7 @@
     "native": "Wailly",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1006,
     "population_year": null,
     "wikiDataId": "Q49370372"

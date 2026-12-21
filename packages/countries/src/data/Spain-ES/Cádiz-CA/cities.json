@@ -171,7 +171,7 @@
   },
   {
     "id": 33117,
-    "name": "Cadiz",
+    "name": "Cádiz",
     "state_id": 5096,
     "state_code": "CA",
     "country_id": 207,
@@ -219,6 +219,23 @@
     "population": 53262,
     "population_year": 2025,
     "wikiDataId": "Q24011946"
+  },
+  {
+    "id": 203185,
+    "name": "Chiclana de la Frontera",
+    "state_id": 5096,
+    "state_code": "CA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.41666700",
+    "longitude": "-6.15000000",
+    "native": "Chiclana de la Frontera",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 90864,
+    "population_year": 2025,
+    "wikiDataId": "Q277302"
   },
   {
     "id": 33641,
@@ -284,9 +301,26 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 1698,
-    "population_year": null,
+    "population": 1458,
+    "population_year": 2025,
     "wikiDataId": "Q120172312"
+  },
+  {
+    "id": 203186,
+    "name": "El Gastor",
+    "state_id": 5096,
+    "state_code": "CA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.85483300",
+    "longitude": "-5.32183100",
+    "native": "El Gastor",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 1675,
+    "population_year": 2025,
+    "wikiDataId": "Q1444358"
   },
   {
     "id": 151366,
@@ -304,6 +338,23 @@
     "population": 89983,
     "population_year": 2025,
     "wikiDataId": "Q203040"
+  },
+  {
+    "id": 203798,
+    "name": "El Puerto de Santa María",
+    "state_id": 5096,
+    "state_code": "CA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.60045754",
+    "longitude": "-6.22539505",
+    "native": "El Puerto de Santa María",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 42092,
+    "population_year": 2025,
+    "wikiDataId": null
   },
   {
     "id": 34115,
@@ -338,6 +389,23 @@
     "population": 1977,
     "population_year": 2025,
     "wikiDataId": "Q832949"
+  },
+  {
+    "id": 203858,
+    "name": "Guadacorte",
+    "state_id": 5096,
+    "state_code": "CA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.19241897",
+    "longitude": "-5.42715009",
+    "native": "Guadacorte",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 1383,
+    "population_year": 2025,
+    "wikiDataId": "Q4805857"
   },
   {
     "id": 34812,
@@ -425,6 +493,23 @@
     "wikiDataId": "Q642200"
   },
   {
+    "id": 203867,
+    "name": "Nueva Jarilla",
+    "state_id": 5096,
+    "state_code": "CA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.75849887",
+    "longitude": "-6.03284190",
+    "native": "Nueva Jarilla",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 1510,
+    "population_year": 2025,
+    "wikiDataId": null
+  },
+  {
     "id": 35917,
     "name": "Olvera",
     "state_id": 5096,
@@ -484,7 +569,7 @@
     "country_code": "ES",
     "latitude": "36.52819000",
     "longitude": "-6.19011000",
-    "native": "Puerto real",
+    "native": "Puerto Real",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -559,6 +644,23 @@
     "population": 4419,
     "population_year": 2025,
     "wikiDataId": "Q1750939"
+  },
+  {
+    "id": 203187,
+    "name": "San Martín del Tesorillo",
+    "state_id": 5096,
+    "state_code": "CA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.34416700",
+    "longitude": "-5.32027800",
+    "native": "San Martín del Tesorillo",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 2735,
+    "population_year": 2025,
+    "wikiDataId": "Q6119362"
   },
   {
     "id": 36919,
@@ -746,5 +848,22 @@
     "population": 1344,
     "population_year": 2025,
     "wikiDataId": "Q140520"
+  },
+  {
+    "id": 203772,
+    "name": "Zahara de los Atunes",
+    "state_id": 5096,
+    "state_code": "CA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.13551857",
+    "longitude": "-5.84497347",
+    "native": "Zahara de los Atunes",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 1061,
+    "population_year": 2025,
+    "wikiDataId": "Q140523"
   }
 ]

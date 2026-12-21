@@ -1,94 +1,94 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T09:20:38.911Z",
+  "generatedAt": "2026-12-21T08:04:24.015Z",
   "source": {
     "repository": "dr5hn/countries-states-cities-database",
-    "releaseTag": "v5.2.0-export.1",
-    "releaseUrl": "https://github.com/dr5hn/countries-states-cities-database/releases/tag/v5.2.0-export.1",
-    "publishedAt": "2026-11-03T08:18:19Z",
-    "fetchedAt": "2026-11-03T09:19:26.991Z"
+    "releaseTag": "v6.4.0-export.1",
+    "releaseUrl": "https://github.com/dr5hn/countries-states-cities-database/releases/tag/v6.4.0-export.1",
+    "publishedAt": "2026-12-07T09:48:16Z",
+    "fetchedAt": "2026-12-21T07:51:19.840Z"
   },
   "files": [
     {
       "asset": "json-countries+states+cities.json.gz",
       "role": "combined",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/json-countries%2Bstates%2Bcities.json.gz",
-      "compressedSha256": "d748ee4faf6c8bda6c9f7f30e9126b14cb9e5fb0b6c187162a083e715479475d",
-      "contentSha256": "44969b9bb94a9ee748ac5104fa7afdea169aee80e5ca4a150be65f7a113afa44",
-      "compressedBytes": 3792679,
-      "decompressedBytes": 54155577,
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/json-countries%2Bstates%2Bcities.json.gz",
+      "compressedSha256": "f5e8ef711b94b28bbe387fa50de98336f3f6f656543eaaf325d84476133288b3",
+      "contentSha256": "fa13e69e7f2d64a9a170ae3c7d0de9aa10d136343b01655d6e589b6ed9857ce6",
+      "compressedBytes": 4133901,
+      "decompressedBytes": 59492148,
       "recordCount": 250
     },
     {
       "asset": "json-cities.json.gz",
       "role": "cities-full",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/json-cities.json.gz",
-      "compressedSha256": "3d7e1a11440ae6eeaaa8ce2bbb8345ad5357085f93cbee2ad2d0f24680e7e87d",
-      "contentSha256": "bc3335a3dba8d6c962daf1c2812b74096c0b89464a3881df826f46501f6d5211",
-      "compressedBytes": 23886839,
-      "decompressedBytes": 202905735,
-      "recordCount": 156169
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/json-cities.json.gz",
+      "compressedSha256": "fb662bafe61186a49afaae471a5f3eace077555f9175a89fbd25bf742ca2b441",
+      "contentSha256": "6c9e9e90b050b4690a04c080f2c68ddf1a3494c8d7e366659adf49fcf4b8cb0d",
+      "compressedBytes": 24621846,
+      "decompressedBytes": 213600785,
+      "recordCount": 172355
     },
     {
       "asset": "csv-translations.csv.gz",
       "role": "translations",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/csv-translations.csv.gz",
-      "compressedSha256": "e706e420076b25f1302c87d955cc3074159ac7f8154aa93750991d5a0ddab385",
-      "contentSha256": "94001fb2416cbf01f97a86f0957d411ce7f9b95032fcaa6c6e46db6318391dae",
-      "compressedBytes": 20336932,
-      "decompressedBytes": 88444989,
-      "recordCount": 2939907
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/csv-translations.csv.gz",
+      "compressedSha256": "86da4118a387c723d2fd5f8f61b6abeb8b9474a2d51dd51ebc510dfd88a82221",
+      "contentSha256": "ed9979f9e4b528589508d4cad2323b2fcf24a6fde285bf1b223182caa8ca5f24",
+      "compressedBytes": 20347827,
+      "decompressedBytes": 88494392,
+      "recordCount": 2941703
     },
     {
       "asset": "contributions/states/states.json",
       "role": "states-full",
-      "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/9b255c45fc53e02a8dff547d88558d4fe91784d5/contributions/states/states.json",
-      "sourceCommit": "9b255c45fc53e02a8dff547d88558d4fe91784d5",
-      "gitBlobSha": "76dac21a20ca078906120d4266b29ca687a9f56e",
-      "contentSha256": "e5bd59239f8416c24fd266d88e84f80165929b9abe1dd8b1fdcac23a7fb6557a",
-      "decompressedBytes": 5898116,
+      "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/20f85e36916285f80f6ce9931944a218a9e18ebc/contributions/states/states.json",
+      "sourceCommit": "20f85e36916285f80f6ce9931944a218a9e18ebc",
+      "gitBlobSha": "c7cc0edc3057517494f5032bf7d4840a9756de5b",
+      "contentSha256": "5d17bf1ed7ca298672953f809cb62ce533a8618164e409b66422be8e469b9610",
+      "decompressedBytes": 5898011,
       "recordCount": 5327
     },
     {
       "asset": "NOTICE-4-72-Clausula-Licencia-Abierta.txt",
       "role": "notice",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/NOTICE-4-72-Clausula-Licencia-Abierta.txt",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/NOTICE-4-72-Clausula-Licencia-Abierta.txt",
       "contentSha256": "6d94032c8a4acd9da801682a96118192d0a2a309f785dfb5498085c8558a9f4d",
       "decompressedBytes": 5141
     },
     {
       "asset": "NOTICE-pc_rebuild_7-distribution-notices.txt",
       "role": "notice",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/NOTICE-pc_rebuild_7-distribution-notices.txt",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/NOTICE-pc_rebuild_7-distribution-notices.txt",
       "contentSha256": "26253aea0cb5d917d9cd44f70fe41551fe0db28e54d18ace6982e9428e99bb8b",
       "decompressedBytes": 3943
     },
     {
       "asset": "NOTICE-Posti-postal-code-terms.txt",
       "role": "notice",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/NOTICE-Posti-postal-code-terms.txt",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/NOTICE-Posti-postal-code-terms.txt",
       "contentSha256": "ac57a024e144a0a1a2cd4b49be645d186b61e008087ab8264bc52edbcbcd0708",
       "decompressedBytes": 17192
     },
     {
       "asset": "NOTICE-SOURCES.txt",
       "role": "notice",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/NOTICE-SOURCES.txt",
-      "contentSha256": "2e9464691d4d526cb6810836b081f1d0a14cf10d9bc74e6406613bbf2eed9e6c",
-      "decompressedBytes": 141998
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/NOTICE-SOURCES.txt",
+      "contentSha256": "05d8cfc4f52c1a13a9a5cd6aeab886d9aacf1388c4157c0fb5817d5028321c4d",
+      "decompressedBytes": 268620
     },
     {
       "asset": "NOTICE-Unicode-3.0.txt",
       "role": "notice",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/NOTICE-Unicode-3.0.txt",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/NOTICE-Unicode-3.0.txt",
       "contentSha256": "220ba0e1c43b99530d2d5bdb892a99dca0989414f51ab695ecd90163eaa1ec3b",
       "decompressedBytes": 2033
     },
     {
       "asset": "json-postcodes.json.gz",
       "role": "postcodes",
-      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v5.2.0-export.1/json-postcodes.json.gz",
-      "compressedSha256": "23b105f13d373e53ebab5f3761e0b24a7a3c142398141e7171e7e8e8094f9feb",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/json-postcodes.json.gz",
+      "compressedSha256": "e887f235d7c5fd68836e4d1578992b5182248681374d2ebae00f04f29c5eacce",
       "contentSha256": "4c2eb6410837edeafce8fdc0bc7489a836af812e02567bbcb3e0e8600f7bd430",
       "compressedBytes": 10005661,
       "decompressedBytes": 285125894,
@@ -98,10 +98,10 @@
   "counts": {
     "countries": 250,
     "states": 5327,
-    "cities": 156169
+    "cities": 172355
   },
   "cityFieldCoverage": {
-    "matchedFromFullCityFile": 156169,
+    "matchedFromFullCityFile": 172355,
     "unmatched": 0
   },
   "delta": {
@@ -116,9 +116,9 @@
       "pct": 0
     },
     "cities": {
-      "previous": 152378,
-      "current": 156169,
-      "pct": 2.49
+      "previous": 156169,
+      "current": 172355,
+      "pct": 10.36
     }
   }
 }

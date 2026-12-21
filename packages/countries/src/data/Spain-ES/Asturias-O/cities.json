@@ -25,12 +25,12 @@
     "country_code": "ES",
     "latitude": "43.14970190",
     "longitude": "-5.68787360",
-    "native": "Ir",
+    "native": "Aller",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
-    "population": 10012,
-    "population_year": null,
+    "population": 10011,
+    "population_year": 2025,
     "wikiDataId": null
   },
   {
@@ -68,6 +68,23 @@
     "wikiDataId": "Q14649"
   },
   {
+    "id": 203853,
+    "name": "Belmonte",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.28192657",
+    "longitude": "-6.21782886",
+    "native": "Belmonte",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 362,
+    "population_year": 2025,
+    "wikiDataId": "Q57338438"
+  },
+  {
     "id": 152578,
     "name": "Belmonte de Miranda",
     "state_id": 1160,
@@ -93,13 +110,30 @@
     "country_code": "ES",
     "latitude": "43.31936940",
     "longitude": "-5.57222970",
-    "native": "Bímenes",
+    "native": "Bimenes",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
     "population": 1639,
     "population_year": 2025,
     "wikiDataId": "Q818321"
+  },
+  {
+    "id": 203865,
+    "name": "Blimea",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.27329178",
+    "longitude": "-5.58896570",
+    "native": "Blimea",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 2462,
+    "population_year": 2025,
+    "wikiDataId": null
   },
   {
     "id": 152580,
@@ -202,6 +236,23 @@
     "population": 11282,
     "population_year": 2025,
     "wikiDataId": "Q737421"
+  },
+  {
+    "id": 203849,
+    "name": "Cangas del Narcea",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.17610206",
+    "longitude": "-6.54895230",
+    "native": "Cangas del Narcea",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 5567,
+    "population_year": 2025,
+    "wikiDataId": "Q113671968"
   },
   {
     "id": 152586,
@@ -380,8 +431,8 @@
     "state_code": "O",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "43.25043930",
-    "longitude": "-5.98325770",
+    "latitude": "43.50932585",
+    "longitude": "-6.83408503",
     "native": "El Franco",
     "timezone": "Europe/Madrid",
     "translations": {},
@@ -389,6 +440,23 @@
     "population": 3728,
     "population_year": 2025,
     "wikiDataId": "Q736022"
+  },
+  {
+    "id": 203842,
+    "name": "El Franco",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.55795528",
+    "longitude": "-6.87395223",
+    "native": "El Franco",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 167,
+    "population_year": 2025,
+    "wikiDataId": "Q24012271"
   },
   {
     "id": 152597,
@@ -436,10 +504,10 @@
     "native": "Grado",
     "timezone": "Europe/Madrid",
     "translations": {},
-    "type": "city",
-    "population": 9688,
-    "population_year": null,
-    "wikiDataId": null
+    "type": "municipality",
+    "population": 9681,
+    "population_year": 2025,
+    "wikiDataId": "Q617580"
   },
   {
     "id": 152600,
@@ -457,6 +525,23 @@
     "population": 767,
     "population_year": 2025,
     "wikiDataId": "Q695452"
+  },
+  {
+    "id": 203838,
+    "name": "Grandas de Salime",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.21749650",
+    "longitude": "-6.87570426",
+    "native": "Grandas de Salime",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 383,
+    "population_year": 2025,
+    "wikiDataId": "Q5884740"
   },
   {
     "id": 152601,
@@ -508,6 +593,40 @@
     "population": 1048,
     "population_year": 2025,
     "wikiDataId": "Q826613"
+  },
+  {
+    "id": 203859,
+    "name": "L'Entregu",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.28749674",
+    "longitude": "-5.63804464",
+    "native": "L'Entregu",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 6567,
+    "population_year": 2025,
+    "wikiDataId": "Q8580865"
+  },
+  {
+    "id": 203824,
+    "name": "La Pola",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.15783836",
+    "longitude": "-5.82913915",
+    "native": "La Pola",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 7148,
+    "population_year": 2025,
+    "wikiDataId": "Q108132525"
   },
   {
     "id": 152604,
@@ -590,8 +709,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
-    "population": 13938,
-    "population_year": null,
+    "population": 14020,
+    "population_year": 2025,
     "wikiDataId": null
   },
   {
@@ -610,6 +729,40 @@
     "population": 13486,
     "population_year": 2025,
     "wikiDataId": "Q503094"
+  },
+  {
+    "id": 203833,
+    "name": "Lugones",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.40246856",
+    "longitude": "-5.80930501",
+    "native": "Lugones",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 13249,
+    "population_year": 2025,
+    "wikiDataId": "Q113628535"
+  },
+  {
+    "id": 203435,
+    "name": "Mieres",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.25000000",
+    "longitude": "-5.77666700",
+    "native": "Mieres",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 36373,
+    "population_year": 2025,
+    "wikiDataId": "Q818376"
   },
   {
     "id": 152610,
@@ -657,10 +810,10 @@
     "native": "Nava",
     "timezone": "Europe/Madrid",
     "translations": {},
-    "type": "city",
-    "population": 5203,
-    "population_year": null,
-    "wikiDataId": null
+    "type": "municipality",
+    "population": 5244,
+    "population_year": 2025,
+    "wikiDataId": "Q946280"
   },
   {
     "id": 152613,
@@ -674,10 +827,10 @@
     "native": "Navia",
     "timezone": "Europe/Madrid",
     "translations": {},
-    "type": "city",
-    "population": 8112,
-    "population_year": null,
-    "wikiDataId": null
+    "type": "municipality",
+    "population": 8031,
+    "population_year": 2025,
+    "wikiDataId": "Q668795"
   },
   {
     "id": 152614,
@@ -695,6 +848,23 @@
     "population": 5131,
     "population_year": 2025,
     "wikiDataId": "Q816255"
+  },
+  {
+    "id": 203830,
+    "name": "Olloniego",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.29902552",
+    "longitude": "-5.82538477",
+    "native": "Olloniego",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 683,
+    "population_year": 2025,
+    "wikiDataId": "Q141749979"
   },
   {
     "id": 152615,
@@ -799,6 +969,23 @@
     "wikiDataId": "Q386280"
   },
   {
+    "id": 203826,
+    "name": "Piedrasblancas",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.55955712",
+    "longitude": "-5.97768814",
+    "native": "Piedrasblancas",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 9176,
+    "population_year": 2025,
+    "wikiDataId": "Q7191572"
+  },
+  {
     "id": 152621,
     "name": "Piloña",
     "state_id": 1160,
@@ -816,6 +1003,23 @@
     "wikiDataId": "Q818363"
   },
   {
+    "id": 203825,
+    "name": "Pola de Allande",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.27135616",
+    "longitude": "-6.61062454",
+    "native": "Pola de Allande",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 378,
+    "population_year": 2025,
+    "wikiDataId": "Q100374888"
+  },
+  {
     "id": 152622,
     "name": "Ponga",
     "state_id": 1160,
@@ -829,8 +1033,25 @@
     "translations": {},
     "type": "municipality",
     "population": 576,
-    "population_year": null,
+    "population_year": 2025,
     "wikiDataId": null
+  },
+  {
+    "id": 203822,
+    "name": "Posada",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.42420560",
+    "longitude": "-4.86284132",
+    "native": "Posada",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 1321,
+    "population_year": 2025,
+    "wikiDataId": "Q126540432"
   },
   {
     "id": 152623,
@@ -882,6 +1103,23 @@
     "population": 1142,
     "population_year": 2025,
     "wikiDataId": "Q842688"
+  },
+  {
+    "id": 203820,
+    "name": "Ranón",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.55725610",
+    "longitude": "-6.05798773",
+    "native": "Ranón",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 218,
+    "population_year": 2025,
+    "wikiDataId": "Q126081754"
   },
   {
     "id": 152627,
@@ -963,9 +1201,26 @@
     "native": "Salas",
     "timezone": "Europe/Madrid",
     "translations": {},
-    "type": "city",
-    "population": 6350,
-    "population_year": null,
+    "type": "municipality",
+    "population": 4771,
+    "population_year": 2025,
+    "wikiDataId": "Q816249"
+  },
+  {
+    "id": 203818,
+    "name": "San Antolín",
+    "state_id": 1160,
+    "state_code": "O",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.03779604",
+    "longitude": "-6.87250331",
+    "native": "San Antolín",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 182,
+    "population_year": 2025,
     "wikiDataId": null
   },
   {
@@ -1219,8 +1474,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
-    "population": 10895,
-    "population_year": null,
+    "population": 10776,
+    "population_year": 2025,
     "wikiDataId": null
   },
   {
@@ -1269,10 +1524,10 @@
     "native": "Villaviciosa",
     "timezone": "Europe/Madrid",
     "translations": {},
-    "type": "city",
-    "population": 15342,
-    "population_year": null,
-    "wikiDataId": null
+    "type": "municipality",
+    "population": 15379,
+    "population_year": 2025,
+    "wikiDataId": "Q842648"
   },
   {
     "id": 152649,

@@ -266,7 +266,7 @@
     "native": "Bédouès-Cocurès",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 448,
     "population_year": null,
     "wikiDataId": "Q21979711"
@@ -317,7 +317,7 @@
     "native": "Bourgs sur Colagne",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q21979707"
@@ -358,17 +358,17 @@
   },
   {
     "id": 155460,
-    "name": "Cans-et-Cévennes",
+    "name": "Cans et Cévennes",
     "state_id": 5016,
     "state_code": "48",
     "country_id": 75,
     "country_code": "FR",
     "latitude": "44.28325390",
     "longitude": "3.47983330",
-    "native": "Cans-et-Cévennes",
+    "native": "Cans et Cévennes",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q21979710"
@@ -640,7 +640,7 @@
     "native": "Florac",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "adm3",
+    "type": "locality",
     "population": 1921,
     "population_year": null,
     "wikiDataId": "Q20097"
@@ -657,7 +657,7 @@
     "native": "Florac Trois Rivières",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q21979708"
@@ -776,7 +776,7 @@
     "native": "Gorges du Tarn Causses",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 901,
     "population_year": null,
     "wikiDataId": "Q26413661"
@@ -997,7 +997,7 @@
     "native": "Lachamp-Ribennes",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 375,
     "population_year": null,
     "wikiDataId": "Q58846374"
@@ -1405,7 +1405,7 @@
     "native": "Massegros Causses Gorges",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 936,
     "population_year": null,
     "wikiDataId": "Q28110023"
@@ -1490,7 +1490,7 @@
     "native": "Mont Lozère et Goulet",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 1107,
     "population_year": null,
     "wikiDataId": "Q24938064"
@@ -1541,7 +1541,7 @@
     "native": "Monts-de-Randon",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q59452974"
@@ -1660,7 +1660,7 @@
     "native": "Peyre en Aubrac",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 2304,
     "population_year": null,
     "wikiDataId": "Q27098436"
@@ -1701,17 +1701,17 @@
   },
   {
     "id": 155538,
-    "name": "Pont-de-Montvert-Sud-Mont-Lozère",
+    "name": "Pont de Montvert - Sud Mont Lozère",
     "state_id": 5016,
     "state_code": "48",
     "country_id": 75,
     "country_code": "FR",
     "latitude": "44.36789890",
     "longitude": "3.44873450",
-    "native": "Pont-de-Montvert-Sud-Mont-Lozère",
+    "native": "Pont de Montvert - Sud Mont Lozère",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 537,
     "population_year": null,
     "wikiDataId": "Q21979712"
@@ -1762,7 +1762,7 @@
     "native": "Prinsuéjols-Malbouzon",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 250,
     "population_year": null,
     "wikiDataId": "Q27031507"
@@ -1870,6 +1870,23 @@
     "wikiDataId": "Q544026"
   },
   {
+    "id": 155553,
+    "name": "Saint Bonnet-Laval",
+    "state_id": 5016,
+    "state_code": "48",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "44.81039080",
+    "longitude": "3.54515400",
+    "native": "Saint Bonnet-Laval",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q27098487"
+  },
+  {
     "id": 45738,
     "name": "Saint-Alban-sur-Limagnole",
     "state_id": 5016,
@@ -1953,23 +1970,6 @@
     "population": 72,
     "population_year": 2023,
     "wikiDataId": "Q193038"
-  },
-  {
-    "id": 155553,
-    "name": "Saint-Bonnet-Laval",
-    "state_id": 5016,
-    "state_code": "48",
-    "country_id": 75,
-    "country_code": "FR",
-    "latitude": "44.81039080",
-    "longitude": "3.54515400",
-    "native": "Saint-Bonnet-Laval",
-    "timezone": "Europe/Paris",
-    "translations": {},
-    "type": "city",
-    "population": null,
-    "population_year": null,
-    "wikiDataId": "Q27098487"
   },
   {
     "id": 155554,
@@ -2357,7 +2357,7 @@
     "native": "Saint-Pierre-des-Tripiers",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 96,
     "population_year": null,
     "wikiDataId": "Q470563"

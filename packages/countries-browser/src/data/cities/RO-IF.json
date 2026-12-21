@@ -436,7 +436,7 @@
     "native": "Chitila",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "adm2",
+    "type": "locality",
     "population": 14762,
     "population_year": null,
     "wikiDataId": null
@@ -610,6 +610,23 @@
     "population": 3129,
     "population_year": 2021,
     "wikiDataId": "Q1524225"
+  },
+  {
+    "id": 175189,
+    "name": "Copăceni",
+    "state_id": 4725,
+    "state_code": "IF",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "44.26732350",
+    "longitude": "26.10146380",
+    "native": "Copăceni",
+    "timezone": "Europe/Bucharest",
+    "translations": {},
+    "type": "municipality",
+    "population": 3129,
+    "population_year": 2021,
+    "wikiDataId": "Q16426842"
   },
   {
     "id": 91423,
@@ -1133,7 +1150,7 @@
     "native": "Măgurele",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "adm2",
+    "type": "locality",
     "population": 9375,
     "population_year": null,
     "wikiDataId": null
@@ -1337,7 +1354,7 @@
     "native": "Otopeni",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "adm2",
+    "type": "locality",
     "population": 10332,
     "population_year": null,
     "wikiDataId": null

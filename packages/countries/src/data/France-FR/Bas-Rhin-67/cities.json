@@ -2000,7 +2000,7 @@
     "native": "Offenheim",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1505,
     "population_year": null,
     "wikiDataId": "Q60882119"
@@ -2085,7 +2085,7 @@
     "native": "Pfaffenhoffen",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 2629,
     "population_year": null,
     "wikiDataId": "Q21301"
@@ -2344,6 +2344,23 @@
     "population": 11460,
     "population_year": 2023,
     "wikiDataId": "Q22741"
+  },
+  {
+    "id": 202823,
+    "name": "Scharrachbergheim-Irmstett",
+    "state_id": 5035,
+    "state_code": "67",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.59462247",
+    "longitude": "7.49016907",
+    "native": "Scharrachbergheim-Irmstett",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1359,
+    "population_year": 2023,
+    "wikiDataId": "Q21414"
   },
   {
     "id": 46897,
@@ -2635,6 +2652,23 @@
     "wikiDataId": "Q6602"
   },
   {
+    "id": 202824,
+    "name": "Stutzheim-Offenheim",
+    "state_id": 5035,
+    "state_code": "67",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.62847092",
+    "longitude": "7.62521005",
+    "native": "Stutzheim-Offenheim",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1607,
+    "population_year": 2023,
+    "wikiDataId": "Q21447"
+  },
+  {
     "id": 47118,
     "name": "Sundhouse",
     "state_id": 5035,
@@ -2697,7 +2731,7 @@
     "native": "Uberach",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1159,
     "population_year": null,
     "wikiDataId": "Q22426"
@@ -2936,8 +2970,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1119,
-    "population_year": null,
+    "population": 1171,
+    "population_year": 2023,
     "wikiDataId": "Q21349"
   },
   {

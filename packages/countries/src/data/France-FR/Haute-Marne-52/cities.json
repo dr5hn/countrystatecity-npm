@@ -28,7 +28,7 @@
     "native": "Aigremont",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 1850,
     "population_year": null,
     "wikiDataId": "Q1102347"
@@ -657,7 +657,7 @@
     "native": "Bienville",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 2042,
     "population_year": null,
     "wikiDataId": "Q109413700"
@@ -1898,7 +1898,7 @@
     "native": "Colombey-les-Deux-Églises",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q320654"
@@ -2510,7 +2510,7 @@
     "native": "Épizon",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 156,
     "population_year": null,
     "wikiDataId": "Q1095613"
@@ -4652,7 +4652,7 @@
     "native": "Nogent-le-Bas",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 4076,
     "population_year": null,
     "wikiDataId": "Q49358042"
@@ -5526,17 +5526,17 @@
   },
   {
     "id": 155915,
-    "name": "Rives-Dervoises",
+    "name": "Rives Dervoises",
     "state_id": 5020,
     "state_code": "52",
     "country_id": 75,
     "country_code": "FR",
     "latitude": "48.47008130",
     "longitude": "4.54173260",
-    "native": "Rives-Dervoises",
+    "native": "Rives Dervoises",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q21979616"
@@ -5621,7 +5621,7 @@
     "native": "Roches-Bettaincourt",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 527,
     "population_year": null,
     "wikiDataId": "Q1325646"
@@ -6012,7 +6012,7 @@
     "native": "Saints-Geosmes",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 1097,
     "population_year": null,
     "wikiDataId": "Q978920"

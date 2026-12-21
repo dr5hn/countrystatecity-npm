@@ -46,8 +46,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 2605,
-    "population_year": null,
+    "population": 2466,
+    "population_year": 2023,
     "wikiDataId": "Q625444"
   },
   {
@@ -114,8 +114,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 2454,
-    "population_year": null,
+    "population": 2372,
+    "population_year": 2023,
     "wikiDataId": "Q1003125"
   },
   {
@@ -218,7 +218,7 @@
     "type": "municipality",
     "population": 963,
     "population_year": 2023,
-    "wikiDataId": "Q34791662"
+    "wikiDataId": "Q534494"
   },
   {
     "id": 40779,
@@ -250,8 +250,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1202,
-    "population_year": null,
+    "population": 1238,
+    "population_year": 2023,
     "wikiDataId": "Q1049738"
   },
   {
@@ -283,7 +283,7 @@
     "native": "Courteilles",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1041,
     "population_year": null,
     "wikiDataId": "Q34797143"
@@ -335,8 +335,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 4402,
-    "population_year": null,
+    "population": 3402,
+    "population_year": 2023,
     "wikiDataId": "Q659992"
   },
   {
@@ -369,8 +369,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1413,
-    "population_year": null,
+    "population": 1351,
+    "population_year": 2023,
     "wikiDataId": "Q273689"
   },
   {
@@ -389,6 +389,23 @@
     "population": 2193,
     "population_year": 2023,
     "wikiDataId": null
+  },
+  {
+    "id": 202816,
+    "name": "Écouves",
+    "state_id": 5029,
+    "state_code": "61",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.50347561",
+    "longitude": "0.10137171",
+    "native": "Écouves",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1663,
+    "population_year": 2023,
+    "wikiDataId": "Q21294343"
   },
   {
     "id": 41836,
@@ -423,6 +440,23 @@
     "population": 1766,
     "population_year": 2023,
     "wikiDataId": "Q817294"
+  },
+  {
+    "id": 202815,
+    "name": "Giel-Courteilles",
+    "state_id": 5029,
+    "state_code": "61",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.76442467",
+    "longitude": "-0.19668796",
+    "native": "Giel-Courteilles",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 488,
+    "population_year": 2023,
+    "wikiDataId": "Q212395"
   },
   {
     "id": 161773,
@@ -471,8 +505,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1071,
-    "population_year": null,
+    "population": 899,
+    "population_year": 2023,
     "wikiDataId": "Q631579"
   },
   {
@@ -507,7 +541,7 @@
     "type": "municipality",
     "population": 1506,
     "population_year": 2023,
-    "wikiDataId": "Q35708439"
+    "wikiDataId": "Q517588"
   },
   {
     "id": 161815,
@@ -558,7 +592,7 @@
     "type": "municipality",
     "population": 1730,
     "population_year": 2023,
-    "wikiDataId": "Q35708877"
+    "wikiDataId": "Q683107"
   },
   {
     "id": 42876,
@@ -607,8 +641,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1630,
-    "population_year": null,
+    "population": 1250,
+    "population_year": 2023,
     "wikiDataId": "Q1095564"
   },
   {
@@ -691,7 +725,7 @@
     "native": "Pont-Écrepin",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 1032,
     "population_year": null,
     "wikiDataId": "Q39919997"
@@ -726,8 +760,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": null,
-    "population_year": null,
+    "population": 929,
+    "population_year": 2023,
     "wikiDataId": "Q748431"
   },
   {
@@ -742,7 +776,7 @@
     "native": "Radon",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1035,
     "population_year": null,
     "wikiDataId": "Q248914"
@@ -776,10 +810,27 @@
     "native": "Rémalard",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1268,
     "population_year": null,
     "wikiDataId": "Q1347005"
+  },
+  {
+    "id": 202817,
+    "name": "Rémalard en Perche",
+    "state_id": 5029,
+    "state_code": "61",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.42937632",
+    "longitude": "0.77444621",
+    "native": "Rémalard en Perche",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1866,
+    "population_year": 2023,
+    "wikiDataId": "Q21619535"
   },
   {
     "id": 161960,
@@ -797,6 +848,23 @@
     "population": 2844,
     "population_year": 2023,
     "wikiDataId": null
+  },
+  {
+    "id": 202814,
+    "name": "Sablons sur Huisne",
+    "state_id": 5029,
+    "state_code": "61",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.38143179",
+    "longitude": "0.84818579",
+    "native": "Sablons sur Huisne",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1976,
+    "population_year": 2023,
+    "wikiDataId": "Q21619546"
   },
   {
     "id": 45904,
@@ -929,7 +997,7 @@
     "native": "Tessé-la-Madeleine",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1302,
     "population_year": null,
     "wikiDataId": "Q9357562"
@@ -947,8 +1015,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 3102,
-    "population_year": null,
+    "population": 2533,
+    "population_year": 2023,
     "wikiDataId": "Q1115228"
   },
   {
@@ -981,8 +1049,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1667,
-    "population_year": null,
+    "population": 1473,
+    "population_year": 2023,
     "wikiDataId": "Q1340300"
   },
   {

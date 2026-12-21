@@ -14,7 +14,7 @@
     "type": "municipality",
     "population": 13582,
     "population_year": 2023,
-    "wikiDataId": "Q34797235"
+    "wikiDataId": "Q1384976"
   },
   {
     "id": 39521,
@@ -232,10 +232,27 @@
     "native": "Bray-en-Val",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1102,
     "population_year": null,
     "wikiDataId": "Q1167956"
+  },
+  {
+    "id": 202806,
+    "name": "Bray-Saint-Aignan",
+    "state_id": 5013,
+    "state_code": "45",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.82860547",
+    "longitude": "2.36533522",
+    "native": "Bray-Saint-Aignan",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1803,
+    "population_year": 2023,
+    "wikiDataId": "Q26492412"
   },
   {
     "id": 40301,
@@ -691,10 +708,27 @@
     "native": "Douchy",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1048,
     "population_year": null,
     "wikiDataId": "Q249609"
+  },
+  {
+    "id": 202807,
+    "name": "Douchy-Montcorbon",
+    "state_id": 5013,
+    "state_code": "45",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.94351248",
+    "longitude": "3.05065694",
+    "native": "Douchy-Montcorbon",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1370,
+    "population_year": 2023,
+    "wikiDataId": "Q21979699"
   },
   {
     "id": 41582,
@@ -1066,8 +1100,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 6335,
-    "population_year": null,
+    "population": 6001,
+    "population_year": 2023,
     "wikiDataId": "Q838311"
   },
   {

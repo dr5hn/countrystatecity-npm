@@ -14,7 +14,7 @@
     "type": "municipality",
     "population": 5419,
     "population_year": 2023,
-    "wikiDataId": "Q34795149"
+    "wikiDataId": "Q944518"
   },
   {
     "id": 161654,
@@ -80,8 +80,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1076,
-    "population_year": null,
+    "population": 1647,
+    "population_year": 2023,
     "wikiDataId": "Q646439"
   },
   {
@@ -182,8 +182,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1103,
-    "population_year": null,
+    "population": 997,
+    "population_year": 2023,
     "wikiDataId": "Q1344233"
   },
   {
@@ -235,7 +235,7 @@
     "type": "municipality",
     "population": 3829,
     "population_year": 2023,
-    "wikiDataId": "Q34790803"
+    "wikiDataId": "Q1087461"
   },
   {
     "id": 40649,
@@ -371,7 +371,7 @@
     "type": "municipality",
     "population": 1222,
     "population_year": 2023,
-    "wikiDataId": "Q34796224"
+    "wikiDataId": "Q1146300"
   },
   {
     "id": 41236,
@@ -575,7 +575,7 @@
     "type": "municipality",
     "population": 1105,
     "population_year": 2023,
-    "wikiDataId": "Q35709254"
+    "wikiDataId": "Q831028"
   },
   {
     "id": 43257,
@@ -592,7 +592,7 @@
     "type": "municipality",
     "population": 1091,
     "population_year": 2023,
-    "wikiDataId": "Q35714139"
+    "wikiDataId": "Q1345489"
   },
   {
     "id": 43305,
@@ -609,7 +609,7 @@
     "type": "municipality",
     "population": 1961,
     "population_year": 2023,
-    "wikiDataId": "Q35714368"
+    "wikiDataId": "Q1418929"
   },
   {
     "id": 43459,
@@ -660,7 +660,7 @@
     "type": "municipality",
     "population": 1288,
     "population_year": 2023,
-    "wikiDataId": "Q35719807"
+    "wikiDataId": "Q1345178"
   },
   {
     "id": 43730,
@@ -677,7 +677,7 @@
     "type": "municipality",
     "population": 2728,
     "population_year": 2023,
-    "wikiDataId": "Q35722618"
+    "wikiDataId": "Q1149102"
   },
   {
     "id": 161888,
@@ -726,8 +726,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 2067,
-    "population_year": null,
+    "population": 2105,
+    "population_year": 2023,
     "wikiDataId": "Q1348725"
   },
   {
@@ -745,7 +745,7 @@
     "type": "municipality",
     "population": 5752,
     "population_year": 2023,
-    "wikiDataId": "Q35727805"
+    "wikiDataId": "Q59539288"
   },
   {
     "id": 44133,
@@ -760,8 +760,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 3029,
-    "population_year": null,
+    "population": 3239,
+    "population_year": 2023,
     "wikiDataId": "Q735945"
   },
   {
@@ -794,8 +794,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1698,
-    "population_year": null,
+    "population": 2161,
+    "population_year": 2023,
     "wikiDataId": "Q1344498"
   },
   {
@@ -1083,9 +1083,26 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1337,
-    "population_year": null,
+    "population": 1605,
+    "population_year": 2023,
     "wikiDataId": "Q948006"
+  },
+  {
+    "id": 202838,
+    "name": "Saint-Pardoux-Soutiers",
+    "state_id": 5047,
+    "state_code": "79",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.57125197",
+    "longitude": "-0.30568831",
+    "native": "Saint-Pardoux-Soutiers",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1869,
+    "population_year": 2023,
+    "wikiDataId": "Q59557936"
   },
   {
     "id": 46438,
@@ -1151,8 +1168,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1971,
-    "population_year": null,
+    "population": 1788,
+    "population_year": 2023,
     "wikiDataId": "Q1631611"
   },
   {
@@ -1190,6 +1207,23 @@
     "wikiDataId": "Q1345136"
   },
   {
+    "id": 202839,
+    "name": "Sauzé-entre-Bois",
+    "state_id": 5047,
+    "state_code": "79",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.13523744",
+    "longitude": "0.10550300",
+    "native": "Sauzé-entre-Bois",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 2271,
+    "population_year": 2023,
+    "wikiDataId": "Q130934675"
+  },
+  {
     "id": 46869,
     "name": "Sauzé-Vaussais",
     "state_id": 5047,
@@ -1201,7 +1235,7 @@
     "native": "Sauzé-Vaussais",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 1640,
     "population_year": null,
     "wikiDataId": "Q1467299"
@@ -1253,8 +1287,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1030,
-    "population_year": null,
+    "population": 1225,
+    "population_year": 2023,
     "wikiDataId": "Q1345236"
   },
   {

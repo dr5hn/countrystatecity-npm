@@ -14,7 +14,7 @@
 [![](https://img.shields.io/npm/dt/@countrystatecity/cli?label=cli)](https://www.npmjs.com/package/@countrystatecity/cli)
 [![](https://img.shields.io/npm/dt/@countrystatecity/sdk?label=sdk)](https://www.npmjs.com/package/@countrystatecity/sdk)
 
-Monorepo for the `@countrystatecity` npm package ecosystem — countries, states, cities, regions, timezones, currencies, translations, phone codes, postal codes, GeoJSON, a CLI tool, and an official REST API SDK. Data comes from [dr5hn/countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database). Weekly automation prepares data-update PRs; packages are released after review and verification.
+Monorepo for the `@countrystatecity` npm package ecosystem — countries, states, cities, regions, timezones, currencies, translations, phone codes, postal codes, GeoJSON, a CLI tool, and an official REST API SDK. Data comes from [dr5hn/countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database). Weekly automation prepares data-update PRs; packages are released after review and verification. See the [data manifest](data-manifest.json) for the pinned snapshot and source checksums, and the [v6.4.0 snapshot notes](MIGRATING-V6.md) before updating stored location relationships.
 
 ---
 
