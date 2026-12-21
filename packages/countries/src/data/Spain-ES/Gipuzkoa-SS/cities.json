@@ -42,7 +42,7 @@
     "country_code": "ES",
     "latitude": "43.23721000",
     "longitude": "-2.14833000",
-    "native": "AIA",
+    "native": "Aia",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -253,23 +253,6 @@
     "population": 7178,
     "population_year": 2025,
     "wikiDataId": "Q935603"
-  },
-  {
-    "id": 151338,
-    "name": "Arrasate/Mondragón",
-    "state_id": 1191,
-    "state_code": "SS",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "43.06488650",
-    "longitude": "-2.49020810",
-    "native": "Mondragón / Mondragón",
-    "timezone": "Europe/Madrid",
-    "translations": {},
-    "type": "municipality",
-    "population": 22450,
-    "population_year": 2025,
-    "wikiDataId": "Q491922"
   },
   {
     "id": 32538,
@@ -508,23 +491,6 @@
     "population": 5362,
     "population_year": 2025,
     "wikiDataId": "Q1611504"
-  },
-  {
-    "id": 151342,
-    "name": "Donostia-San Sebastián",
-    "state_id": 1191,
-    "state_code": "SS",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "43.31823700",
-    "longitude": "-1.98170510",
-    "native": "Donostia-San Sebastián",
-    "timezone": "Europe/Madrid",
-    "translations": {},
-    "type": "municipality",
-    "population": 189866,
-    "population_year": 2025,
-    "wikiDataId": "Q10313"
   },
   {
     "id": 33972,
@@ -793,10 +759,10 @@
     "native": "Ibarra",
     "timezone": "Europe/Madrid",
     "translations": {},
-    "type": "city",
-    "population": 4112,
-    "population_year": null,
-    "wikiDataId": null
+    "type": "municipality",
+    "population": 4114,
+    "population_year": 2025,
+    "wikiDataId": "Q1618296"
   },
   {
     "id": 34733,
@@ -963,10 +929,10 @@
     "native": "Legazpi",
     "timezone": "Europe/Madrid",
     "translations": {},
-    "type": "city",
-    "population": 8390,
-    "population_year": null,
-    "wikiDataId": null
+    "type": "municipality",
+    "population": 8384,
+    "population_year": 2025,
+    "wikiDataId": "Q1113716"
   },
   {
     "id": 35024,
@@ -1052,6 +1018,23 @@
     "population": 2028,
     "population_year": 2025,
     "wikiDataId": "Q629193"
+  },
+  {
+    "id": 151338,
+    "name": "Mondragón",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.06488650",
+    "longitude": "-2.49020810",
+    "native": "Arrasate/Mondragón",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 22450,
+    "population_year": 2025,
+    "wikiDataId": "Q491922"
   },
   {
     "id": 35689,
@@ -1190,6 +1173,23 @@
     "wikiDataId": "Q598020"
   },
   {
+    "id": 203829,
+    "name": "Oria",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.25369132",
+    "longitude": "-2.01893700",
+    "native": "Oria",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": 941,
+    "population_year": 2025,
+    "wikiDataId": "Q23994144"
+  },
+  {
     "id": 35952,
     "name": "Orio",
     "state_id": 1191,
@@ -1241,6 +1241,23 @@
     "wikiDataId": "Q847127"
   },
   {
+    "id": 151342,
+    "name": "San Sebastián",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.31823700",
+    "longitude": "-1.98170510",
+    "native": "Donostia/San Sebastián",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 189866,
+    "population_year": 2025,
+    "wikiDataId": "Q10313"
+  },
+  {
     "id": 37194,
     "name": "Segura",
     "state_id": 1191,
@@ -1253,20 +1270,37 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 1465,
-    "population_year": null,
+    "population": 1493,
+    "population_year": 2025,
     "wikiDataId": "Q23992612"
   },
   {
+    "id": 203305,
+    "name": "Segura",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.00908600",
+    "longitude": "-2.25279200",
+    "native": "Segura",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 1496,
+    "population_year": 2025,
+    "wikiDataId": "Q532136"
+  },
+  {
     "id": 151340,
-    "name": "Soraluze/Placencia de las Armas",
+    "name": "Soraluze-Placencia de las Armas",
     "state_id": 1191,
     "state_code": "SS",
     "country_id": 207,
     "country_code": "ES",
     "latitude": "43.17400070",
     "longitude": "-2.41266390",
-    "native": "Soraluze/Placencia de las Armas",
+    "native": "Soraluze-Placencia de las Armas",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -1283,7 +1317,7 @@
     "country_code": "ES",
     "latitude": "43.13484000",
     "longitude": "-2.07801000",
-    "native": "Toulouse",
+    "native": "Tolosa",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -1419,7 +1453,7 @@
     "country_code": "ES",
     "latitude": "43.01127170",
     "longitude": "-2.27257990",
-    "native": "Zeraín",
+    "native": "Zerain",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -1479,6 +1513,23 @@
     "wikiDataId": "Q229659"
   },
   {
+    "id": 203306,
+    "name": "Zumarraga",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.08305600",
+    "longitude": "-2.31666700",
+    "native": "Zumarraga",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 9678,
+    "population_year": 2025,
+    "wikiDataId": "Q844508"
+  },
+  {
     "id": 38509,
     "name": "Zumarraga",
     "state_id": 1191,
@@ -1491,8 +1542,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 9687,
-    "population_year": null,
+    "population": 9504,
+    "population_year": 2025,
     "wikiDataId": "Q24013526"
   }
 ]

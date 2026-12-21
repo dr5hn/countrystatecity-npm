@@ -204,6 +204,23 @@
     "wikiDataId": "Q15732441"
   },
   {
+    "id": 175015,
+    "name": "Avram Iancu",
+    "state_id": 4723,
+    "state_code": "BH",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "46.66729100",
+    "longitude": "21.52496300",
+    "native": "Avram Iancu",
+    "timezone": "Europe/Bucharest",
+    "translations": {},
+    "type": "municipality",
+    "population": 3043,
+    "population_year": 2021,
+    "wikiDataId": "Q954773"
+  },
+  {
     "id": 90039,
     "name": "Balc",
     "state_id": 4723,
@@ -2890,23 +2907,6 @@
     "wikiDataId": "Q2351097"
   },
   {
-    "id": 95598,
-    "name": "Săcueni",
-    "state_id": 4723,
-    "state_code": "BH",
-    "country_id": 181,
-    "country_code": "RO",
-    "latitude": "47.32996000",
-    "longitude": "22.11802000",
-    "native": "Săcueni",
-    "timezone": "Europe/Bucharest",
-    "translations": {},
-    "type": "town",
-    "population": 10720,
-    "population_year": 2021,
-    "wikiDataId": "Q376233"
-  },
-  {
     "id": 105997,
     "name": "Săcueni",
     "state_id": 4723,
@@ -2922,6 +2922,23 @@
     "population": 6632,
     "population_year": 2021,
     "wikiDataId": "Q16898119"
+  },
+  {
+    "id": 95598,
+    "name": "Săcueni",
+    "state_id": 4723,
+    "state_code": "BH",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "47.32996000",
+    "longitude": "22.11802000",
+    "native": "Săcueni",
+    "timezone": "Europe/Bucharest",
+    "translations": {},
+    "type": "town",
+    "population": 10720,
+    "population_year": 2021,
+    "wikiDataId": "Q376233"
   },
   {
     "id": 106005,
@@ -3400,23 +3417,6 @@
     "wikiDataId": "Q1195210"
   },
   {
-    "id": 97134,
-    "name": "Ștei",
-    "state_id": 4723,
-    "state_code": "BH",
-    "country_id": 181,
-    "country_code": "RO",
-    "latitude": "46.53333000",
-    "longitude": "22.45000000",
-    "native": "Ștei",
-    "timezone": "Europe/Bucharest",
-    "translations": {},
-    "type": "locality",
-    "population": 5398,
-    "population_year": 2021,
-    "wikiDataId": "Q16898121"
-  },
-  {
     "id": 95631,
     "name": "Ștei",
     "state_id": 4723,
@@ -3432,6 +3432,23 @@
     "population": 5398,
     "population_year": 2021,
     "wikiDataId": "Q423371"
+  },
+  {
+    "id": 97134,
+    "name": "Ștei",
+    "state_id": 4723,
+    "state_code": "BH",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "46.53333000",
+    "longitude": "22.45000000",
+    "native": "Ștei",
+    "timezone": "Europe/Bucharest",
+    "translations": {},
+    "type": "locality",
+    "population": 5398,
+    "population_year": 2021,
+    "wikiDataId": "Q16898121"
   },
   {
     "id": 97093,
@@ -3723,21 +3740,21 @@
     "wikiDataId": "Q12168713"
   },
   {
-    "id": 93153,
-    "name": "Tileagd",
+    "id": 202283,
+    "name": "Țețchea",
     "state_id": 4723,
     "state_code": "BH",
     "country_id": 181,
     "country_code": "RO",
-    "latitude": "47.06556000",
-    "longitude": "22.20707000",
-    "native": "Tileagd",
+    "latitude": "47.04564000",
+    "longitude": "22.32329400",
+    "native": "Țețchea",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "municipality",
-    "population": 5998,
+    "type": "village",
+    "population": 914,
     "population_year": 2021,
-    "wikiDataId": "Q16425742"
+    "wikiDataId": "Q1088254"
   },
   {
     "id": 106099,
@@ -3757,21 +3774,21 @@
     "wikiDataId": "Q1093233"
   },
   {
-    "id": 106103,
-    "name": "Tinca",
+    "id": 93153,
+    "name": "Tileagd",
     "state_id": 4723,
     "state_code": "BH",
     "country_id": 181,
     "country_code": "RO",
-    "latitude": "46.77529000",
-    "longitude": "21.93300000",
-    "native": "Tinca",
+    "latitude": "47.06556000",
+    "longitude": "22.20707000",
+    "native": "Tileagd",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "village",
-    "population": 4708,
+    "type": "municipality",
+    "population": 5998,
     "population_year": 2021,
-    "wikiDataId": "Q1093201"
+    "wikiDataId": "Q16425742"
   },
   {
     "id": 93156,
@@ -3791,21 +3808,21 @@
     "wikiDataId": "Q16425745"
   },
   {
-    "id": 93161,
-    "name": "Toboliu",
+    "id": 106103,
+    "name": "Tinca",
     "state_id": 4723,
     "state_code": "BH",
     "country_id": 181,
     "country_code": "RO",
-    "latitude": "47.04042000",
-    "longitude": "21.70320000",
-    "native": "Toboliu",
+    "latitude": "46.77529000",
+    "longitude": "21.93300000",
+    "native": "Tinca",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "municipality",
-    "population": 2050,
+    "type": "village",
+    "population": 4708,
     "population_year": 2021,
-    "wikiDataId": "Q16439308"
+    "wikiDataId": "Q1093201"
   },
   {
     "id": 106112,
@@ -3825,21 +3842,21 @@
     "wikiDataId": "Q899037"
   },
   {
-    "id": 106172,
-    "name": "Tulca",
+    "id": 93161,
+    "name": "Toboliu",
     "state_id": 4723,
     "state_code": "BH",
     "country_id": 181,
     "country_code": "RO",
-    "latitude": "46.78333000",
-    "longitude": "21.78333000",
-    "native": "Tulca",
+    "latitude": "47.04042000",
+    "longitude": "21.70320000",
+    "native": "Toboliu",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "village",
-    "population": 2064,
+    "type": "municipality",
+    "population": 2050,
     "population_year": 2021,
-    "wikiDataId": "Q1088238"
+    "wikiDataId": "Q16439308"
   },
   {
     "id": 93203,
@@ -3859,21 +3876,21 @@
     "wikiDataId": "Q16438782"
   },
   {
-    "id": 93255,
-    "name": "Uileacu de Beiuș",
+    "id": 106172,
+    "name": "Tulca",
     "state_id": 4723,
     "state_code": "BH",
     "country_id": 181,
     "country_code": "RO",
-    "latitude": "46.70215000",
-    "longitude": "22.22417000",
-    "native": "Uileacu de Beiuș",
+    "latitude": "46.78333000",
+    "longitude": "21.78333000",
+    "native": "Tulca",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "municipality",
-    "population": 1793,
+    "type": "village",
+    "population": 2064,
     "population_year": 2021,
-    "wikiDataId": "Q4683186"
+    "wikiDataId": "Q1088238"
   },
   {
     "id": 96640,
@@ -3893,21 +3910,21 @@
     "wikiDataId": "Q611213"
   },
   {
-    "id": 96695,
-    "name": "Vadu Crișului",
+    "id": 93255,
+    "name": "Uileacu de Beiuș",
     "state_id": 4723,
     "state_code": "BH",
     "country_id": 181,
     "country_code": "RO",
-    "latitude": "46.98333000",
-    "longitude": "22.51667000",
-    "native": "Vadu Crișului",
+    "latitude": "46.70215000",
+    "longitude": "22.22417000",
+    "native": "Uileacu de Beiuș",
     "timezone": "Europe/Bucharest",
     "translations": {},
-    "type": "village",
-    "population": 2878,
+    "type": "municipality",
+    "population": 1793,
     "population_year": 2021,
-    "wikiDataId": "Q1093254"
+    "wikiDataId": "Q4683186"
   },
   {
     "id": 93290,
@@ -3925,6 +3942,23 @@
     "population": 3784,
     "population_year": 2021,
     "wikiDataId": "Q12087209"
+  },
+  {
+    "id": 96695,
+    "name": "Vadu Crișului",
+    "state_id": 4723,
+    "state_code": "BH",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "46.98333000",
+    "longitude": "22.51667000",
+    "native": "Vadu Crișului",
+    "timezone": "Europe/Bucharest",
+    "translations": {},
+    "type": "village",
+    "population": 2878,
+    "population_year": 2021,
+    "wikiDataId": "Q1093254"
   },
   {
     "id": 96767,
@@ -4012,23 +4046,6 @@
     "wikiDataId": "Q722465"
   },
   {
-    "id": 96779,
-    "name": "Vașcău",
-    "state_id": 4723,
-    "state_code": "BH",
-    "country_id": 181,
-    "country_code": "RO",
-    "latitude": "46.46667000",
-    "longitude": "22.46667000",
-    "native": "Vașcău",
-    "timezone": "Europe/Bucharest",
-    "translations": {},
-    "type": "locality",
-    "population": 1329,
-    "population_year": 2021,
-    "wikiDataId": "Q16898124"
-  },
-  {
     "id": 95615,
     "name": "Vașcău",
     "state_id": 4723,
@@ -4046,6 +4063,23 @@
     "wikiDataId": "Q851013"
   },
   {
+    "id": 96779,
+    "name": "Vașcău",
+    "state_id": 4723,
+    "state_code": "BH",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "46.46667000",
+    "longitude": "22.46667000",
+    "native": "Vașcău",
+    "timezone": "Europe/Bucharest",
+    "translations": {},
+    "type": "locality",
+    "population": 1329,
+    "population_year": 2021,
+    "wikiDataId": "Q16898124"
+  },
+  {
     "id": 96823,
     "name": "Viișoara",
     "state_id": 4723,
@@ -4061,6 +4095,23 @@
     "population": 1058,
     "population_year": 2021,
     "wikiDataId": "Q6308162"
+  },
+  {
+    "id": 175016,
+    "name": "Viișoara",
+    "state_id": 4723,
+    "state_code": "BH",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "47.40138200",
+    "longitude": "22.44282500",
+    "native": "Viișoara",
+    "timezone": "Europe/Bucharest",
+    "translations": {},
+    "type": "municipality",
+    "population": 1269,
+    "population_year": 2021,
+    "wikiDataId": "Q1082598"
   },
   {
     "id": 96833,

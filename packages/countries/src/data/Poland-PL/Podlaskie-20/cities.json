@@ -8,7 +8,7 @@
     "country_code": "PL",
     "latitude": "53.84321000",
     "longitude": "22.97979000",
-    "native": "Augustaw",
+    "native": "Augustów",
     "timezone": "Europe/Warsaw",
     "translations": {},
     "type": "city",
@@ -32,6 +32,23 @@
     "population": 4868,
     "population_year": 2026,
     "wikiDataId": "Q615382"
+  },
+  {
+    "id": 202590,
+    "name": "Bargłów Kościelny",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.76667000",
+    "longitude": "22.81667000",
+    "native": "Bargłów Kościelny",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 755,
+    "population_year": 2021,
+    "wikiDataId": "Q4860628"
   },
   {
     "id": 85845,
@@ -199,8 +216,8 @@
     "timezone": "Europe/Warsaw",
     "translations": {},
     "type": "locality",
-    "population": 2640,
-    "population_year": null,
+    "population": 2020,
+    "population_year": 2021,
     "wikiDataId": "Q4340978"
   },
   {
@@ -289,6 +306,23 @@
     "wikiDataId": "Q2184625"
   },
   {
+    "id": 202591,
+    "name": "Filipów",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "54.16667000",
+    "longitude": "22.61667000",
+    "native": "Filipów",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2395193"
+  },
+  {
     "id": 172890,
     "name": "Giby",
     "state_id": 1632,
@@ -357,6 +391,23 @@
     "wikiDataId": "Q2053208"
   },
   {
+    "id": 202579,
+    "name": "Grabowo",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.46527778",
+    "longitude": "22.15305556",
+    "native": "Grabowo",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 704,
+    "population_year": 2021,
+    "wikiDataId": "Q5095428"
+  },
+  {
     "id": 86370,
     "name": "Grajewo",
     "state_id": 1632,
@@ -389,6 +440,23 @@
     "population": 5349,
     "population_year": 2026,
     "wikiDataId": "Q744053"
+  },
+  {
+    "id": 86384,
+    "name": "Gródek",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.09527778",
+    "longitude": "23.66888889",
+    "native": "Gródek",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3692486"
   },
   {
     "id": 172855,
@@ -425,21 +493,21 @@
     "wikiDataId": "Q2020448"
   },
   {
-    "id": 86384,
-    "name": "Grudki",
+    "id": 202562,
+    "name": "Grodzisk",
     "state_id": 1632,
     "state_code": "20",
     "country_id": 176,
     "country_code": "PL",
-    "latitude": "53.09488000",
-    "longitude": "23.66848000",
-    "native": "Grudki",
+    "latitude": "52.58333000",
+    "longitude": "22.73333000",
+    "native": "Grodzisk",
     "timezone": "Europe/Warsaw",
     "translations": {},
-    "type": "city",
-    "population": 5822,
-    "population_year": null,
-    "wikiDataId": null
+    "type": "locality",
+    "population": 554,
+    "population_year": 2021,
+    "wikiDataId": "Q603422"
   },
   {
     "id": 86439,
@@ -476,6 +544,23 @@
     "wikiDataId": "Q2020877"
   },
   {
+    "id": 202563,
+    "name": "Janów",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.46667000",
+    "longitude": "23.21667000",
+    "native": "Janów",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "locality",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2938712"
+  },
+  {
     "id": 172884,
     "name": "Jasionówka",
     "state_id": 1632,
@@ -493,6 +578,23 @@
     "wikiDataId": "Q1855442"
   },
   {
+    "id": 202564,
+    "name": "Jasionówka",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.40000000",
+    "longitude": "23.03333333",
+    "native": "Jasionówka",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 691,
+    "population_year": 2021,
+    "wikiDataId": "Q1976576"
+  },
+  {
     "id": 172885,
     "name": "Jaświły",
     "state_id": 1632,
@@ -508,6 +610,23 @@
     "population": 4052,
     "population_year": 2026,
     "wikiDataId": "Q2080905"
+  },
+  {
+    "id": 202565,
+    "name": "Jaświły",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.48000000",
+    "longitude": "22.94805556",
+    "native": "Jaświły",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 458,
+    "population_year": 2021,
+    "wikiDataId": "Q2312169"
   },
   {
     "id": 86545,
@@ -561,6 +680,23 @@
     "wikiDataId": "Q2299949"
   },
   {
+    "id": 202592,
+    "name": "Jeleniewo",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "54.20568000",
+    "longitude": "22.91242000",
+    "native": "Jeleniewo",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 649,
+    "population_year": 2021,
+    "wikiDataId": "Q3468938"
+  },
+  {
     "id": 172856,
     "name": "Juchnowiec Kościelny",
     "state_id": 1632,
@@ -576,6 +712,23 @@
     "population": 19066,
     "population_year": 2026,
     "wikiDataId": "Q615425"
+  },
+  {
+    "id": 202566,
+    "name": "Juchnowiec Kościelny",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.01943000",
+    "longitude": "23.14098000",
+    "native": "Juchnowiec Kościelny",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2254168"
   },
   {
     "id": 86646,
@@ -629,6 +782,23 @@
     "wikiDataId": "Q2327490"
   },
   {
+    "id": 202580,
+    "name": "Klukowo",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.76666667",
+    "longitude": "22.50000000",
+    "native": "Klukowo",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 553,
+    "population_year": 2021,
+    "wikiDataId": "Q973186"
+  },
+  {
     "id": 86659,
     "name": "Knyszyn",
     "state_id": 1632,
@@ -680,6 +850,23 @@
     "wikiDataId": "Q2302581"
   },
   {
+    "id": 202581,
+    "name": "Kobylin-Borzymy",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.09459000",
+    "longitude": "22.67072000",
+    "native": "Kobylin-Borzymy",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 147,
+    "population_year": 2021,
+    "wikiDataId": "Q5731639"
+  },
+  {
     "id": 86679,
     "name": "Kolno",
     "state_id": 1632,
@@ -712,6 +899,23 @@
     "population": 2133,
     "population_year": 2026,
     "wikiDataId": "Q2182912"
+  },
+  {
+    "id": 202582,
+    "name": "Kołaki Kościelne",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.02242000",
+    "longitude": "22.37761000",
+    "native": "Kołaki Kościelne",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 475,
+    "population_year": 2021,
+    "wikiDataId": "Q1807766"
   },
   {
     "id": 86771,
@@ -799,6 +1003,23 @@
     "wikiDataId": "Q599669"
   },
   {
+    "id": 202567,
+    "name": "Krypno Kościelne",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.28646000",
+    "longitude": "22.87937000",
+    "native": "Krypno Kościelne",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3138928"
+  },
+  {
     "id": 172914,
     "name": "Kulesze Kościelne",
     "state_id": 1632,
@@ -814,6 +1035,23 @@
     "population": 2827,
     "population_year": 2026,
     "wikiDataId": "Q2327580"
+  },
+  {
+    "id": 202583,
+    "name": "Kulesze Kościelne",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.01613000",
+    "longitude": "22.50592000",
+    "native": "Kulesze Kościelne",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 379,
+    "population_year": 2021,
+    "wikiDataId": "Q3351578"
   },
   {
     "id": 86847,
@@ -986,6 +1224,23 @@
     "wikiDataId": "Q2293722"
   },
   {
+    "id": 202584,
+    "name": "Miastkowo",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.15194444",
+    "longitude": "21.82500000",
+    "native": "Miastkowo",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 1082,
+    "population_year": 2021,
+    "wikiDataId": "Q5575586"
+  },
+  {
     "id": 87021,
     "name": "Michałowo",
     "state_id": 1632,
@@ -1018,6 +1273,23 @@
     "population": 1955,
     "population_year": 2026,
     "wikiDataId": "Q2088371"
+  },
+  {
+    "id": 202568,
+    "name": "Mielnik",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.33156000",
+    "longitude": "23.04365000",
+    "native": "Mielnik",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 879,
+    "population_year": 2011,
+    "wikiDataId": "Q652199"
   },
   {
     "id": 87048,
@@ -1105,6 +1377,23 @@
     "wikiDataId": "Q2113624"
   },
   {
+    "id": 202569,
+    "name": "Narew",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.91277778",
+    "longitude": "23.52083333",
+    "native": "Narew",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 1398,
+    "population_year": 2021,
+    "wikiDataId": "Q4313126"
+  },
+  {
     "id": 172871,
     "name": "Narewka",
     "state_id": 1632,
@@ -1120,6 +1409,23 @@
     "population": 2993,
     "population_year": 2026,
     "wikiDataId": "Q2293648"
+  },
+  {
+    "id": 202570,
+    "name": "Narewka",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.83611111",
+    "longitude": "23.75750000",
+    "native": "Narewka",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 833,
+    "population_year": 2021,
+    "wikiDataId": "Q589681"
   },
   {
     "id": 172915,
@@ -1139,6 +1445,23 @@
     "wikiDataId": "Q2327556"
   },
   {
+    "id": 202585,
+    "name": "Nowe Piekuty",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.85666667",
+    "longitude": "22.70944444",
+    "native": "Nowe Piekuty",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 225,
+    "population_year": 2021,
+    "wikiDataId": "Q1900633"
+  },
+  {
     "id": 172851,
     "name": "Nowinka",
     "state_id": 1632,
@@ -1154,6 +1477,23 @@
     "population": 2826,
     "population_year": 2026,
     "wikiDataId": "Q615287"
+  },
+  {
+    "id": 202772,
+    "name": "Nowinka",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.93333000",
+    "longitude": "22.96667000",
+    "native": "Nowinka",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5730623"
   },
   {
     "id": 87196,
@@ -1173,6 +1513,23 @@
     "wikiDataId": "Q2327502"
   },
   {
+    "id": 202601,
+    "name": "Nowogród",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.22638889",
+    "longitude": "21.87944444",
+    "native": "Nowogród",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "city",
+    "population": 2080,
+    "population_year": 2026,
+    "wikiDataId": "Q1921003"
+  },
+  {
     "id": 172900,
     "name": "Nowy Dwór",
     "state_id": 1632,
@@ -1188,6 +1545,23 @@
     "population": 2071,
     "population_year": 2026,
     "wikiDataId": "Q2020850"
+  },
+  {
+    "id": 202571,
+    "name": "Nowy Dwór",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.63111111",
+    "longitude": "23.54361111",
+    "native": "Nowy Dwór",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2185260"
   },
   {
     "id": 87213,
@@ -1207,6 +1581,23 @@
     "wikiDataId": "Q1874832"
   },
   {
+    "id": 202572,
+    "name": "Nurzec-Stacja",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.45000000",
+    "longitude": "23.08333000",
+    "native": "Nurzec-Stacja",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "locality",
+    "population": 1508,
+    "population_year": 2021,
+    "wikiDataId": "Q2976156"
+  },
+  {
     "id": 87266,
     "name": "Orla",
     "state_id": 1632,
@@ -1224,6 +1615,23 @@
     "wikiDataId": "Q615361"
   },
   {
+    "id": 202573,
+    "name": "Orla",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.70722222",
+    "longitude": "23.33000000",
+    "native": "Orla",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 851,
+    "population_year": 2021,
+    "wikiDataId": "Q6838269"
+  },
+  {
     "id": 172896,
     "name": "Perlejewo",
     "state_id": 1632,
@@ -1239,6 +1647,23 @@
     "population": 2422,
     "population_year": 2026,
     "wikiDataId": "Q2020894"
+  },
+  {
+    "id": 202586,
+    "name": "Perlejewo",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.56667000",
+    "longitude": "22.56667000",
+    "native": "Perlejewo",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 168,
+    "population_year": 2021,
+    "wikiDataId": "Q2725842"
   },
   {
     "id": 87402,
@@ -1292,6 +1717,23 @@
     "wikiDataId": "Q615279"
   },
   {
+    "id": 202593,
+    "name": "Płaska",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.90378000",
+    "longitude": "23.25231000",
+    "native": "Płaska",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5133368"
+  },
+  {
     "id": 172858,
     "name": "Poświętne",
     "state_id": 1632,
@@ -1307,6 +1749,23 @@
     "population": 2969,
     "population_year": 2026,
     "wikiDataId": "Q559821"
+  },
+  {
+    "id": 202574,
+    "name": "Poświętne",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.92298000",
+    "longitude": "22.82976000",
+    "native": "Poświętne",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 227,
+    "population_year": 2021,
+    "wikiDataId": "Q5618030"
   },
   {
     "id": 172906,
@@ -1326,6 +1785,23 @@
     "wikiDataId": "Q2327568"
   },
   {
+    "id": 202594,
+    "name": "Przerośl",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "54.25179000",
+    "longitude": "22.65776000",
+    "native": "Przerośl",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 812,
+    "population_year": 2021,
+    "wikiDataId": "Q2288638"
+  },
+  {
     "id": 172879,
     "name": "Przytuły",
     "state_id": 1632,
@@ -1343,6 +1819,23 @@
     "wikiDataId": "Q1828718"
   },
   {
+    "id": 202587,
+    "name": "Przytuły",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.36750000",
+    "longitude": "22.30970000",
+    "native": "Przytuły",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 184,
+    "population_year": 2021,
+    "wikiDataId": "Q18193754"
+  },
+  {
     "id": 87854,
     "name": "Puńsk",
     "state_id": 1632,
@@ -1358,6 +1851,23 @@
     "population": 3857,
     "population_year": 2026,
     "wikiDataId": "Q2997667"
+  },
+  {
+    "id": 202595,
+    "name": "Puńsk",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "54.25000000",
+    "longitude": "23.18333333",
+    "native": "Puńsk",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 1351,
+    "population_year": 2021,
+    "wikiDataId": "Q548315"
   },
   {
     "id": 87875,
@@ -1479,6 +1989,23 @@
     "wikiDataId": "Q615375"
   },
   {
+    "id": 202575,
+    "name": "Rudka",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.72333333",
+    "longitude": "22.72888889",
+    "native": "Rudka",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2459325"
+  },
+  {
     "id": 172908,
     "name": "Rutka-Tartak",
     "state_id": 1632,
@@ -1494,6 +2021,23 @@
     "population": 2121,
     "population_year": 2026,
     "wikiDataId": "Q2324550"
+  },
+  {
+    "id": 202596,
+    "name": "Rutka-Tartak",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "54.32298000",
+    "longitude": "22.97241000",
+    "native": "Rutka-Tartak",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 424,
+    "population_year": 2021,
+    "wikiDataId": "Q2584216"
   },
   {
     "id": 172919,
@@ -1579,6 +2123,23 @@
     "population": 2959,
     "population_year": 2026,
     "wikiDataId": "Q2020886"
+  },
+  {
+    "id": 202576,
+    "name": "Sidra",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.55305556",
+    "longitude": "23.44861111",
+    "native": "Sidra",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3080807"
   },
   {
     "id": 88072,
@@ -1785,6 +2346,23 @@
     "wikiDataId": "Q1857009"
   },
   {
+    "id": 202600,
+    "name": "Supraśl",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.21666667",
+    "longitude": "23.33333333",
+    "native": "Supraśl",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "city",
+    "population": 4242,
+    "population_year": 2026,
+    "wikiDataId": "Q1906334"
+  },
+  {
     "id": 88265,
     "name": "Suraż",
     "state_id": 1632,
@@ -1938,6 +2516,23 @@
     "wikiDataId": "Q303116"
   },
   {
+    "id": 202597,
+    "name": "Sztabin",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.68181000",
+    "longitude": "23.09772000",
+    "native": "Sztabin",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 1029,
+    "population_year": 2021,
+    "wikiDataId": "Q2303124"
+  },
+  {
     "id": 172904,
     "name": "Szudziałowo",
     "state_id": 1632,
@@ -1953,6 +2548,23 @@
     "population": 2650,
     "population_year": 2026,
     "wikiDataId": "Q2014506"
+  },
+  {
+    "id": 202577,
+    "name": "Szudziałowo",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.30000000",
+    "longitude": "23.66667000",
+    "native": "Szudziałowo",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 656,
+    "population_year": 2021,
+    "wikiDataId": "Q2304701"
   },
   {
     "id": 88318,
@@ -2006,6 +2618,23 @@
     "wikiDataId": "Q2040997"
   },
   {
+    "id": 202598,
+    "name": "Szypliszki",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "54.25000000",
+    "longitude": "23.06667000",
+    "native": "Szypliszki",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 288,
+    "population_year": 2021,
+    "wikiDataId": "Q2200391"
+  },
+  {
     "id": 172889,
     "name": "Trzcianne",
     "state_id": 1632,
@@ -2023,6 +2652,23 @@
     "wikiDataId": "Q2172239"
   },
   {
+    "id": 202588,
+    "name": "Trzcianne",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.34584000",
+    "longitude": "22.68342000",
+    "native": "Trzcianne",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2351804"
+  },
+  {
     "id": 172875,
     "name": "Turośl",
     "state_id": 1632,
@@ -2038,6 +2684,23 @@
     "population": 4714,
     "population_year": 2026,
     "wikiDataId": "Q2327675"
+  },
+  {
+    "id": 202771,
+    "name": "Turośl",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.38794000",
+    "longitude": "21.72752000",
+    "native": "Turośl",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 599,
+    "population_year": 2011,
+    "wikiDataId": "Q5617924"
   },
   {
     "id": 88426,
@@ -2193,6 +2856,23 @@
     "wikiDataId": "Q2323811"
   },
   {
+    "id": 202599,
+    "name": "Wiżajny",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "54.38333000",
+    "longitude": "22.85000000",
+    "native": "Wiżajny",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": 740,
+    "population_year": 2021,
+    "wikiDataId": "Q2607049"
+  },
+  {
     "id": 88554,
     "name": "Wizna",
     "state_id": 1632,
@@ -2261,6 +2941,23 @@
     "wikiDataId": "Q615398"
   },
   {
+    "id": 202578,
+    "name": "Wyszki",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.85000000",
+    "longitude": "22.98330000",
+    "native": "Wyszki",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5742979"
+  },
+  {
     "id": 88663,
     "name": "Zabłudów",
     "state_id": 1632,
@@ -2327,6 +3024,23 @@
     "population": 2392,
     "population_year": 2026,
     "wikiDataId": "Q613753"
+  },
+  {
+    "id": 202589,
+    "name": "Zawady",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.15530000",
+    "longitude": "22.66610000",
+    "native": "Zawady",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q768178"
   },
   {
     "id": 88712,

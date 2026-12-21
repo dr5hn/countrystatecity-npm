@@ -680,6 +680,23 @@
     "wikiDataId": "Q329664"
   },
   {
+    "id": 202829,
+    "name": "Les Bordes",
+    "state_id": 5040,
+    "state_code": "71",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.89597223",
+    "longitude": "5.02996715",
+    "native": "Les Bordes",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 85,
+    "population_year": 2023,
+    "wikiDataId": "Q1411204"
+  },
+  {
     "id": 43603,
     "name": "Louhans",
     "state_id": 5040,
@@ -1105,6 +1122,23 @@
     "wikiDataId": "Q956481"
   },
   {
+    "id": 202830,
+    "name": "Saint-Laurent-d'Andenay",
+    "state_id": 5040,
+    "state_code": "71",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.73625365",
+    "longitude": "4.51410577",
+    "native": "Saint-Laurent-d'Andenay",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 961,
+    "population_year": 2023,
+    "wikiDataId": "Q1617437"
+  },
+  {
     "id": 46218,
     "name": "Saint-Léger-sur-Dheune",
     "state_id": 5040,
@@ -1133,7 +1167,7 @@
     "native": null,
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q49365845"
@@ -1439,7 +1473,7 @@
     "native": "Verdun-sur-le-Doubs",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1208,
     "population_year": null,
     "wikiDataId": "Q947003"

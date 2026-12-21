@@ -30,7 +30,7 @@
     "translations": {},
     "type": "municipality",
     "population": 432205,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q20236918"
   },
   {
@@ -46,8 +46,8 @@
     "timezone": "America/Mexico_City",
     "translations": {},
     "type": "city",
-    "population": 355017,
-    "population_year": null,
+    "population": 434153,
+    "population_year": 2020,
     "wikiDataId": "Q2356998"
   },
   {
@@ -132,8 +132,25 @@
     "translations": {},
     "type": "municipality",
     "population": 614447,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q20135344"
+  },
+  {
+    "id": 194206,
+    "name": "Cuajimalpa de Morelos",
+    "state_id": 3473,
+    "state_code": "CMX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "19.35925000",
+    "longitude": "-99.28774000",
+    "native": "Cuajimalpa de Morelos",
+    "timezone": "America/Mexico_City",
+    "translations": {},
+    "type": "municipality",
+    "population": 217686,
+    "population_year": 2020,
+    "wikiDataId": "Q762749"
   },
   {
     "id": 69581,
@@ -150,7 +167,7 @@
     "type": "locality",
     "population": 545884,
     "population_year": 2020,
-    "wikiDataId": "Q20236988"
+    "wikiDataId": null
   },
   {
     "id": 168956,
@@ -234,7 +251,7 @@
     "translations": {},
     "type": "municipality",
     "population": 404695,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q20237037"
   },
   {
@@ -340,23 +357,6 @@
     "wikiDataId": null
   },
   {
-    "id": 168957,
-    "name": "Miguel Hidalgo",
-    "state_id": 3473,
-    "state_code": "CMX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "19.40666667",
-    "longitude": "-99.19111111",
-    "native": "Miguel Hidalgo",
-    "timezone": "America/Mexico_City",
-    "translations": {},
-    "type": "municipality",
-    "population": 414470,
-    "population_year": 2020,
-    "wikiDataId": "Q1832732"
-  },
-  {
     "id": 72130,
     "name": "Miguel Hidalgo",
     "state_id": 3473,
@@ -374,6 +374,23 @@
     "wikiDataId": "Q20237100"
   },
   {
+    "id": 168957,
+    "name": "Miguel Hidalgo",
+    "state_id": 3473,
+    "state_code": "CMX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "19.40666667",
+    "longitude": "-99.19111111",
+    "native": "Miguel Hidalgo",
+    "timezone": "America/Mexico_City",
+    "translations": {},
+    "type": "municipality",
+    "population": 414470,
+    "population_year": 2020,
+    "wikiDataId": "Q1832732"
+  },
+  {
     "id": 72138,
     "name": "Milpa Alta",
     "state_id": 3473,
@@ -386,8 +403,8 @@
     "timezone": "America/Mexico_City",
     "translations": {},
     "type": "municipality",
-    "population": 18274,
-    "population_year": null,
+    "population": 152685,
+    "population_year": 2020,
     "wikiDataId": "Q17374449"
   },
   {
@@ -454,8 +471,8 @@
     "timezone": "America/Mexico_City",
     "translations": {},
     "type": "locality",
-    "population": 4340,
-    "population_year": null,
+    "population": 4933,
+    "population_year": 2020,
     "wikiDataId": null
   },
   {
@@ -521,9 +538,9 @@
     "native": "San Lorenzo Tlacoyucan",
     "timezone": "America/Mexico_City",
     "translations": {},
-    "type": "city",
-    "population": 3676,
-    "population_year": null,
+    "type": "locality",
+    "population": 4288,
+    "population_year": 2020,
     "wikiDataId": null
   },
   {
@@ -675,8 +692,8 @@
     "timezone": "America/Mexico_City",
     "translations": {},
     "type": "municipality",
-    "population": 305076,
-    "population_year": null,
+    "population": 392313,
+    "population_year": 2020,
     "wikiDataId": "Q20237411"
   },
   {
@@ -714,23 +731,6 @@
     "wikiDataId": "Q408187"
   },
   {
-    "id": 168958,
-    "name": "Venustiano Carranza",
-    "state_id": 3473,
-    "state_code": "CMX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "19.41666667",
-    "longitude": "-99.11388889",
-    "native": "Venustiano Carranza",
-    "timezone": "America/Mexico_City",
-    "translations": {},
-    "type": "municipality",
-    "population": 443704,
-    "population_year": 2020,
-    "wikiDataId": "Q10832464"
-  },
-  {
     "id": 75960,
     "name": "Venustiano Carranza",
     "state_id": 3473,
@@ -748,6 +748,40 @@
     "wikiDataId": "Q20237452"
   },
   {
+    "id": 168958,
+    "name": "Venustiano Carranza",
+    "state_id": 3473,
+    "state_code": "CMX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "19.41666667",
+    "longitude": "-99.11388889",
+    "native": "Venustiano Carranza",
+    "timezone": "America/Mexico_City",
+    "translations": {},
+    "type": "municipality",
+    "population": 443704,
+    "population_year": 2020,
+    "wikiDataId": "Q10832464"
+  },
+  {
+    "id": 76166,
+    "name": "Xochimilco",
+    "state_id": 3473,
+    "state_code": "CMX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "19.25465000",
+    "longitude": "-99.10356000",
+    "native": "Xochimilco",
+    "timezone": "America/Mexico_City",
+    "translations": {},
+    "type": "locality",
+    "population": 429481,
+    "population_year": 2020,
+    "wikiDataId": "Q27767593"
+  },
+  {
     "id": 168955,
     "name": "Xochimilco",
     "state_id": 3473,
@@ -763,22 +797,5 @@
     "population": 442178,
     "population_year": 2020,
     "wikiDataId": "Q643026"
-  },
-  {
-    "id": 76166,
-    "name": "Xochimilco",
-    "state_id": 3473,
-    "state_code": "CMX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "19.25465000",
-    "longitude": "-99.10356000",
-    "native": "Xochimilco",
-    "timezone": "America/Mexico_City",
-    "translations": {},
-    "type": "locality",
-    "population": 442178,
-    "population_year": null,
-    "wikiDataId": "Q20237473"
   }
 ]

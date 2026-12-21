@@ -80,8 +80,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1131,
-    "population_year": null,
+    "population": 1407,
+    "population_year": 2023,
     "wikiDataId": "Q789731"
   },
   {
@@ -283,7 +283,7 @@
     "native": "Chemaudin",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1270,
     "population_year": null,
     "wikiDataId": "Q837481"
@@ -317,7 +317,7 @@
     "native": "Clerval",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1107,
     "population_year": null,
     "wikiDataId": "Q614895"
@@ -1037,6 +1037,23 @@
     "wikiDataId": "Q28427657"
   },
   {
+    "id": 202791,
+    "name": "Pays-de-Clerval",
+    "state_id": 4991,
+    "state_code": "25",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.39341452",
+    "longitude": "6.49688659",
+    "native": "Pays-de-Clerval",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1174,
+    "population_year": 2023,
+    "wikiDataId": "Q27225787"
+  },
+  {
     "id": 44888,
     "name": "Pelousey",
     "state_id": 4991,
@@ -1241,6 +1258,23 @@
     "wikiDataId": "Q905130"
   },
   {
+    "id": 202792,
+    "name": "Sancey",
+    "state_id": 4991,
+    "state_code": "25",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.29426575",
+    "longitude": "6.58356874",
+    "native": "Sancey",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1385,
+    "population_year": 2023,
+    "wikiDataId": "Q21979677"
+  },
+  {
     "id": 46782,
     "name": "Sancey-le-Grand",
     "state_id": 4991,
@@ -1252,7 +1286,7 @@
     "native": "Sancey-le-Grand",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1085,
     "population_year": null,
     "wikiDataId": "Q908412"

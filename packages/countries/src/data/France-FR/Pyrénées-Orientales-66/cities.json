@@ -884,6 +884,23 @@
     "wikiDataId": "Q689466"
   },
   {
+    "id": 202822,
+    "name": "Saint-Cyprien",
+    "state_id": 5034,
+    "state_code": "66",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "42.61739685",
+    "longitude": "3.00388058",
+    "native": "Saint-Cyprien",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 12068,
+    "population_year": 2023,
+    "wikiDataId": "Q752547"
+  },
+  {
     "id": 45881,
     "name": "Saint-Cyprien-Plage",
     "state_id": 5034,
@@ -895,7 +912,7 @@
     "native": "Saint-Cyprien-Plage",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 9369,
     "population_year": null,
     "wikiDataId": "Q49365364"
@@ -1048,7 +1065,7 @@
     "native": "Sainte-Marie-Plage",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 3927,
     "population_year": null,
     "wikiDataId": "Q49366680"

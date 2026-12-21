@@ -114,8 +114,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1756,
-    "population_year": null,
+    "population": 1500,
+    "population_year": 2023,
     "wikiDataId": "Q475938"
   },
   {
@@ -844,7 +844,7 @@
     "native": "Curtin",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1644,
     "population_year": null,
     "wikiDataId": "Q34798024"
@@ -1032,8 +1032,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1390,
-    "population_year": null,
+    "population": 2098,
+    "population_year": 2023,
     "wikiDataId": "Q1069501"
   },
   {
@@ -1629,7 +1629,7 @@
     "type": "municipality",
     "population": 1928,
     "population_year": 2023,
-    "wikiDataId": "Q35713537"
+    "wikiDataId": "Q1106930"
   },
   {
     "id": 43288,
@@ -1729,8 +1729,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 2924,
-    "population_year": null,
+    "population": 3692,
+    "population_year": 2023,
     "wikiDataId": "Q1008944"
   },
   {
@@ -1763,8 +1763,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 4710,
-    "population_year": null,
+    "population": 5616,
+    "population_year": 2023,
     "wikiDataId": "Q603206"
   },
   {
@@ -1916,8 +1916,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1200,
-    "population_year": null,
+    "population": 1436,
+    "population_year": 2023,
     "wikiDataId": "Q1151420"
   },
   {
@@ -2018,8 +2018,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1182,
-    "population_year": null,
+    "population": 1091,
+    "population_year": 2023,
     "wikiDataId": "Q1154596"
   },
   {
@@ -2262,17 +2262,17 @@
   },
   {
     "id": 45221,
-    "name": "Porcieu",
+    "name": "Porcieu-Amblagnieu",
     "state_id": 5006,
     "state_code": "38",
     "country_id": 75,
     "country_code": "FR",
     "latitude": "45.83416000",
     "longitude": "5.40168000",
-    "native": "Porcieu",
+    "native": "Porcieu-Amblagnieu",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 1420,
     "population_year": null,
     "wikiDataId": "Q602635"
@@ -3394,7 +3394,7 @@
     "native": "Thuellin",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1609,
     "population_year": null,
     "wikiDataId": "Q49369059"
@@ -3449,6 +3449,23 @@
     "population": 7624,
     "population_year": 2023,
     "wikiDataId": "Q470740"
+  },
+  {
+    "id": 202803,
+    "name": "Val-de-Virieu",
+    "state_id": 5006,
+    "state_code": "38",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.48539028",
+    "longitude": "5.47649796",
+    "native": "Val-de-Virieu",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1528,
+    "population_year": 2023,
+    "wikiDataId": "Q57695189"
   },
   {
     "id": 47475,
@@ -3768,7 +3785,7 @@
     "native": "Virieu",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1027,
     "population_year": null,
     "wikiDataId": "Q1011549"

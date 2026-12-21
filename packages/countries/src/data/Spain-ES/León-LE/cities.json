@@ -153,23 +153,6 @@
     "wikiDataId": "Q1605971"
   },
   {
-    "id": 152980,
-    "name": "Barrios de Luna Los",
-    "state_id": 1200,
-    "state_code": "LE",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "42.84476000",
-    "longitude": "-5.86242280",
-    "native": "Barrios de Luna Los",
-    "timezone": "Europe/Madrid",
-    "translations": {},
-    "type": "locality",
-    "population": null,
-    "population_year": null,
-    "wikiDataId": "Q120173613"
-  },
-  {
     "id": 32756,
     "name": "Bembibre",
     "state_id": 1200,
@@ -331,7 +314,7 @@
     "country_code": "ES",
     "latitude": "42.49702000",
     "longitude": "-6.15734000",
-    "native": "Brasuelo",
+    "native": "Brazuelo",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -437,9 +420,26 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 4735,
-    "population_year": null,
+    "population": 3933,
+    "population_year": 2025,
     "wikiDataId": "Q24013197"
+  },
+  {
+    "id": 203353,
+    "name": "Cacabelos",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.59972200",
+    "longitude": "-6.72555500",
+    "native": "Cacabelos",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 4734,
+    "population_year": 2025,
+    "wikiDataId": "Q695202"
   },
   {
     "id": 33160,
@@ -522,8 +522,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 394,
-    "population_year": null,
+    "population": 51,
+    "population_year": 2025,
     "wikiDataId": "Q14300478"
   },
   {
@@ -573,8 +573,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
-    "population": 2581,
-    "population_year": null,
+    "population": 2242,
+    "population_year": 2025,
     "wikiDataId": null
   },
   {
@@ -590,8 +590,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 2222,
-    "population_year": null,
+    "population": 1281,
+    "population_year": 2025,
     "wikiDataId": "Q24013193"
   },
   {
@@ -756,7 +756,7 @@
     "country_code": "ES",
     "latitude": "42.46182760",
     "longitude": "-5.01239530",
-    "native": "CEA",
+    "native": "Cea",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -1020,6 +1020,23 @@
     "wikiDataId": "Q1622295"
   },
   {
+    "id": 203352,
+    "name": "El Burgo Ranero",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.42277800",
+    "longitude": "-5.22138900",
+    "native": "El Burgo Ranero",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 697,
+    "population_year": 2025,
+    "wikiDataId": "Q26585"
+  },
+  {
     "id": 152981,
     "name": "El Burgo Ranero",
     "state_id": 1200,
@@ -1032,8 +1049,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 891,
-    "population_year": null,
+    "population": 208,
+    "population_year": 2025,
     "wikiDataId": "Q120173615"
   },
   {
@@ -1338,8 +1355,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 10023,
-    "population_year": null,
+    "population": 10094,
+    "population_year": 2025,
     "wikiDataId": "Q24013209"
   },
   {
@@ -1389,8 +1406,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 2842,
-    "population_year": null,
+    "population": 971,
+    "population_year": 2025,
     "wikiDataId": "Q120172187"
   },
   {
@@ -1436,12 +1453,12 @@
     "country_code": "ES",
     "latitude": "42.80124890",
     "longitude": "-5.62739510",
-    "native": "La ROBLA",
+    "native": "La Robla",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 4656,
-    "population_year": null,
+    "population": 2563,
+    "population_year": 2025,
     "wikiDataId": "Q24013122"
   },
   {
@@ -1496,6 +1513,23 @@
     "wikiDataId": "Q1615442"
   },
   {
+    "id": 203356,
+    "name": "Las Omañas",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.68305600",
+    "longitude": "-5.86944400",
+    "native": "Las Omañas",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 267,
+    "population_year": 2025,
+    "wikiDataId": "Q519749"
+  },
+  {
     "id": 152990,
     "name": "Las Omañas",
     "state_id": 1200,
@@ -1508,8 +1542,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 259,
-    "population_year": null,
+    "population": 75,
+    "population_year": 2025,
     "wikiDataId": "Q24013148"
   },
   {
@@ -1545,6 +1579,40 @@
     "population": 783,
     "population_year": 2025,
     "wikiDataId": "Q137174"
+  },
+  {
+    "id": 152980,
+    "name": "Los Barrios de Luna",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.84476000",
+    "longitude": "-5.86242280",
+    "native": "Los Barrios de Luna",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "locality",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q120173613"
+  },
+  {
+    "id": 203351,
+    "name": "Los Barrios de Luna",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.84509700",
+    "longitude": "-5.86137400",
+    "native": "Los Barrios de Luna",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 300,
+    "population_year": 2025,
+    "wikiDataId": "Q26442"
   },
   {
     "id": 152987,
@@ -1610,9 +1678,26 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 1663,
-    "population_year": null,
+    "population": 1533,
+    "population_year": 2025,
     "wikiDataId": "Q24013155"
+  },
+  {
+    "id": 203355,
+    "name": "Mansilla de las Mulas",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.49750000",
+    "longitude": "-5.41638900",
+    "native": "Mansilla de las Mulas",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 1706,
+    "population_year": 2025,
+    "wikiDataId": "Q748894"
   },
   {
     "id": 35257,
@@ -2167,7 +2252,7 @@
     "country_code": "ES",
     "latitude": "42.77394180",
     "longitude": "-5.94526440",
-    "native": "Rielom",
+    "native": "Riello",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -2562,9 +2647,26 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 958,
-    "population_year": null,
+    "population": 189,
+    "population_year": 2025,
     "wikiDataId": "Q24013103"
+  },
+  {
+    "id": 203357,
+    "name": "Santas Martas",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.43250000",
+    "longitude": "-5.37194400",
+    "native": "Santas Martas",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 763,
+    "population_year": 2025,
+    "wikiDataId": "Q1635290"
   },
   {
     "id": 37112,
@@ -2592,7 +2694,7 @@
     "country_code": "ES",
     "latitude": "42.54363890",
     "longitude": "-5.62279600",
-    "native": "Santovenia de Valdoncina",
+    "native": "Santovenia de la Valdoncina",
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "municipality",
@@ -3043,6 +3145,23 @@
     "wikiDataId": "Q385017"
   },
   {
+    "id": 203354,
+    "name": "Valle de Ancares",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.81666700",
+    "longitude": "-6.72805600",
+    "native": "Valle de Ancares",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 256,
+    "population_year": 2025,
+    "wikiDataId": "Q1615397"
+  },
+  {
     "id": 37849,
     "name": "Vallecillo",
     "state_id": 1200,
@@ -3225,9 +3344,26 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 141,
-    "population_year": null,
+    "population": 43,
+    "population_year": 2025,
     "wikiDataId": "Q24013070"
+  },
+  {
+    "id": 203358,
+    "name": "Villabraz",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.24583300",
+    "longitude": "-5.44694400",
+    "native": "Villabraz",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 82,
+    "population_year": 2025,
+    "wikiDataId": "Q1640104"
   },
   {
     "id": 38037,
@@ -3400,6 +3536,23 @@
     "wikiDataId": "Q1640113"
   },
   {
+    "id": 203359,
+    "name": "Villamol",
+    "state_id": 1200,
+    "state_code": "LE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.43333300",
+    "longitude": "-5.05000000",
+    "native": "Villamol",
+    "timezone": "Europe/Madrid",
+    "translations": {},
+    "type": "municipality",
+    "population": 134,
+    "population_year": 2025,
+    "wikiDataId": "Q1640178"
+  },
+  {
     "id": 38158,
     "name": "Villamol",
     "state_id": 1200,
@@ -3412,8 +3565,8 @@
     "timezone": "Europe/Madrid",
     "translations": {},
     "type": "locality",
-    "population": 216,
-    "population_year": null,
+    "population": 51,
+    "population_year": 2025,
     "wikiDataId": "Q24013062"
   },
   {

@@ -80,8 +80,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 4030,
-    "population_year": null,
+    "population": 4630,
+    "population_year": 2023,
     "wikiDataId": "Q1008745"
   },
   {
@@ -487,7 +487,7 @@
     "native": "Damville",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 2154,
     "population_year": null,
     "wikiDataId": "Q317336"
@@ -590,8 +590,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1240,
-    "population_year": null,
+    "population": 1132,
+    "population_year": 2023,
     "wikiDataId": "Q1008333"
   },
   {
@@ -844,7 +844,7 @@
     "native": "La Chapelle-Réanville",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1067,
     "population_year": null,
     "wikiDataId": "Q368751"
@@ -898,7 +898,7 @@
     "type": "municipality",
     "population": 1150,
     "population_year": 2023,
-    "wikiDataId": "Q35708942"
+    "wikiDataId": "Q1061348"
   },
   {
     "id": 42874,
@@ -929,7 +929,7 @@
     "native": "Le Bosc-Roger-en-Roumois",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 3151,
     "population_year": null,
     "wikiDataId": "Q35713071"
@@ -997,7 +997,7 @@
     "native": "Le Thuit-Signol",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1873,
     "population_year": null,
     "wikiDataId": "Q1061286"
@@ -1219,8 +1219,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1127,
-    "population_year": null,
+    "population": 1142,
+    "population_year": 2023,
     "wikiDataId": "Q1073086"
   },
   {
@@ -1235,7 +1235,7 @@
     "native": "Nassandres",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1468,
     "population_year": null,
     "wikiDataId": "Q627281"
@@ -1575,7 +1575,7 @@
     "native": "Saint-Just",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1391,
     "population_year": null,
     "wikiDataId": "Q1072197"
@@ -1683,6 +1683,23 @@
     "wikiDataId": "Q662658"
   },
   {
+    "id": 202793,
+    "name": "Terres de Bord",
+    "state_id": 4993,
+    "state_code": "27",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "49.23472135",
+    "longitude": "1.08764050",
+    "native": "Terres de Bord",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1577,
+    "population_year": 2023,
+    "wikiDataId": "Q28095086"
+  },
+  {
     "id": 47227,
     "name": "Thiberville",
     "state_id": 4993,
@@ -1780,8 +1797,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 7229,
-    "population_year": null,
+    "population": 6061,
+    "population_year": 2023,
     "wikiDataId": "Q317271"
   },
   {

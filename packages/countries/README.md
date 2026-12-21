@@ -9,9 +9,13 @@ Official countries, states, and cities database with iOS/Safari support and mini
 
 **Environment:** 🖥️ **Server-side only** (Node.js, Next.js API routes, Express, etc.)
 
+## Snapshot updates
+
+See the [v6.4.0 snapshot notes](https://github.com/dr5hn/countrystatecity-npm/blob/main/MIGRATING-V6.md) for additions and country/state relationship changes. The repository [data manifest](https://github.com/dr5hn/countrystatecity-npm/blob/main/data-manifest.json) records the pinned release, source checksums and counts.
+
 ## Upgrading to 3.0.0
 
-This version uses **v5.2.0-export.1**. Review the [upstream v5 migration notes](https://github.com/dr5hn/countries-states-cities-database/releases/tag/v5.0.0) before updating stored IDs: some records were retired or had their identities repaired. City state links can now be null. Country-wide city loaders include these records. Preserve the supplied `NOTICE-*.txt` files with redistributed data. See the [package migration guide](https://github.com/dr5hn/countrystatecity-npm/blob/main/MIGRATING-V5.md).
+The November refresh used **v5.2.0-export.1**. Review the [upstream v5 migration notes](https://github.com/dr5hn/countries-states-cities-database/releases/tag/v5.0.0) before updating stored IDs: some records were retired or had their identities repaired. City state links can now be null. Country-wide city loaders include these records. Preserve the supplied `NOTICE-*.txt` files with redistributed data. See the [package migration guide](https://github.com/dr5hn/countrystatecity-npm/blob/main/MIGRATING-V5.md).
 
 ## Earlier migration: 2.0.0
 

@@ -187,6 +187,23 @@
     "wikiDataId": "Q476907"
   },
   {
+    "id": 202821,
+    "name": "Brousse",
+    "state_id": 5031,
+    "state_code": "63",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.60182875",
+    "longitude": "3.45834200",
+    "native": "Brousse",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 372,
+    "population_year": 2023,
+    "wikiDataId": "Q685207"
+  },
+  {
     "id": 41389,
     "name": "Cébazat",
     "state_id": 5031,
@@ -522,8 +539,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1229,
-    "population_year": null,
+    "population": 1164,
+    "population_year": 2023,
     "wikiDataId": "Q646289"
   },
   {
@@ -783,17 +800,17 @@
   },
   {
     "id": 43361,
-    "name": "Les Ancizes",
+    "name": "Les Ancizes-Comps",
     "state_id": 5031,
     "state_code": "63",
     "country_id": 75,
     "country_code": "FR",
     "latitude": "45.92524000",
     "longitude": "2.81265000",
-    "native": "Les Ancizes",
+    "native": "Les Ancizes-Comps",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 1819,
     "population_year": null,
     "wikiDataId": "Q1047803"
@@ -981,8 +998,8 @@
     "timezone": "Europe/Paris",
     "translations": {},
     "type": "section",
-    "population": 1560,
-    "population_year": null,
+    "population": 1947,
+    "population_year": 2023,
     "wikiDataId": "Q608101"
   },
   {
@@ -1031,7 +1048,7 @@
     "native": "Montaigut",
     "timezone": "Europe/Paris",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1203,
     "population_year": null,
     "wikiDataId": "Q35732482"
@@ -1256,23 +1273,6 @@
     "population": 12412,
     "population_year": 2023,
     "wikiDataId": "Q375535"
-  },
-  {
-    "id": 45275,
-    "name": "Pragoulin",
-    "state_id": 5031,
-    "state_code": "63",
-    "country_id": 75,
-    "country_code": "FR",
-    "latitude": "46.05425000",
-    "longitude": "3.39346000",
-    "native": "Pragoulin",
-    "timezone": "Europe/Paris",
-    "translations": {},
-    "type": "city",
-    "population": 1131,
-    "population_year": null,
-    "wikiDataId": "Q744225"
   },
   {
     "id": 45335,
@@ -1562,6 +1562,23 @@
     "population": 1127,
     "population_year": 2023,
     "wikiDataId": "Q1046892"
+  },
+  {
+    "id": 45275,
+    "name": "Saint-Sylvestre-Pragoulin",
+    "state_id": 5031,
+    "state_code": "63",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.05425000",
+    "longitude": "3.39346000",
+    "native": "Saint-Sylvestre-Pragoulin",
+    "timezone": "Europe/Paris",
+    "translations": {},
+    "type": "municipality",
+    "population": 1131,
+    "population_year": null,
+    "wikiDataId": "Q744225"
   },
   {
     "id": 46867,

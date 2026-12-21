@@ -1,5 +1,22 @@
 [
   {
+    "id": 143190,
+    "name": "Río Piedras",
+    "state_id": 5075,
+    "state_code": "SJ",
+    "country_id": 178,
+    "country_code": "PR",
+    "latitude": "18.39972222",
+    "longitude": "-66.05000000",
+    "native": "Río Piedras",
+    "timezone": "America/Puerto_Rico",
+    "translations": {},
+    "type": "city",
+    "population": 332344,
+    "population_year": null,
+    "wikiDataId": "Q683206"
+  },
+  {
     "id": 153613,
     "name": "San Juan",
     "state_id": 5075,
@@ -14,6 +31,6 @@
     "type": "capital",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q1320747"
+    "wikiDataId": null
   }
 ]
