@@ -106,7 +106,7 @@ jobs:
     name: Publish verified archives with npm OIDC
     needs: [verify-release, build]
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     permissions:
       contents: write
       id-token: write
@@ -153,7 +153,7 @@ jobs:
           # npm accepts uploads before its processing makes them readable.
           # Let accepted uploads process together, then verify all of them
           # within one bounded window. Never retry npm publish in this loop.
-          DEADLINE=$((SECONDS + 1800))
+          DEADLINE=$((SECONDS + 2700))
           for ENTRY in "${PENDING[@]}"; do
             IFS='|' read -r pkg VERSION FILE <<< "$ENTRY"
             URL="https://registry.npmjs.org/@countrystatecity/$pkg/$VERSION"
