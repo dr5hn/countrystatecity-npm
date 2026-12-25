@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 2
+    # Revisit when typescript-eslint supports TypeScript 7 in CI.
+    ignore:
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
     groups:
       development-tools:
         dependency-type: development
