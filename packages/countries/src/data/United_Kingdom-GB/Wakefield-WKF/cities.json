@@ -1,5 +1,22 @@
 [
   {
+    "id": 216214,
+    "name": "Ackworth",
+    "state_id": 2465,
+    "state_code": "WKF",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.65916700",
+    "longitude": "-1.32861100",
+    "native": "Ackworth",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2610999"
+  },
+  {
     "id": 48334,
     "name": "Badsworth",
     "state_id": 2465,
@@ -68,6 +85,23 @@
     "wikiDataId": "Q5225309"
   },
   {
+    "id": 215410,
+    "name": "Featherstone",
+    "state_id": 2465,
+    "state_code": "WKF",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.67462845",
+    "longitude": "-1.35917753",
+    "native": "Featherstone",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2125254"
+  },
+  {
     "id": 49550,
     "name": "Ferrybridge",
     "state_id": 2465,
@@ -79,7 +113,7 @@
     "native": "Ferrybridge",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1491,
     "population_year": null,
     "wikiDataId": "Q1408162"
@@ -113,7 +147,7 @@
     "native": "Hemsworth",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "adm3",
+    "type": "town",
     "population": 9246,
     "population_year": null,
     "wikiDataId": "Q2556975"
@@ -153,23 +187,6 @@
     "wikiDataId": "Q1777543"
   },
   {
-    "id": 50268,
-    "name": "Ledsham",
-    "state_id": 2465,
-    "state_code": "WKF",
-    "country_id": 232,
-    "country_code": "GB",
-    "latitude": "53.76322000",
-    "longitude": "-1.30857000",
-    "native": "Ledsham",
-    "timezone": "Europe/London",
-    "translations": {},
-    "type": "adm3",
-    "population": 167,
-    "population_year": null,
-    "wikiDataId": "Q3423814"
-  },
-  {
     "id": 50420,
     "name": "Low Ackworth",
     "state_id": 2465,
@@ -184,7 +201,7 @@
     "type": "section",
     "population": 1500,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q24639318"
   },
   {
     "id": 50559,
@@ -199,8 +216,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "city",
-    "population": 1184,
-    "population_year": null,
+    "population": 1200,
+    "population_year": 2021,
     "wikiDataId": null
   },
   {
@@ -215,9 +232,9 @@
     "native": "Middlestown",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
-    "population": 2402,
-    "population_year": null,
+    "type": "village",
+    "population": 2366,
+    "population_year": 2011,
     "wikiDataId": "Q11779580"
   },
   {
@@ -317,7 +334,7 @@
     "native": "South Elmsall",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "adm3",
+    "type": "town",
     "population": 18835,
     "population_year": null,
     "wikiDataId": "Q953645"

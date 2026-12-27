@@ -45,7 +45,7 @@
     "native": "Алексинский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q599690"
@@ -300,10 +300,10 @@
     "native": "Дубна",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 5972,
     "population_year": null,
-    "wikiDataId": "Q37783900"
+    "wikiDataId": "Q1263125"
   },
   {
     "id": 98339,
@@ -368,7 +368,7 @@
     "native": "Каменецкий",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2788,
     "population_year": null,
     "wikiDataId": "Q16021241"
@@ -487,10 +487,10 @@
     "native": "Куркино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 5457,
     "population_year": null,
-    "wikiDataId": "Q35705469"
+    "wikiDataId": "Q3817449"
   },
   {
     "id": 99571,
@@ -521,7 +521,7 @@
     "native": "Ломинцевский",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4666,
     "population_year": null,
     "wikiDataId": "Q16021729"
@@ -623,7 +623,7 @@
     "native": "Партизан",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2038,
     "population_year": null,
     "wikiDataId": "Q16022520"
@@ -691,7 +691,7 @@
     "native": "Приупский",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3324,
     "population_year": null,
     "wikiDataId": "Q37958804"
@@ -725,7 +725,7 @@
     "native": "Рождественский",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 6222,
     "population_year": null,
     "wikiDataId": null
@@ -810,10 +810,27 @@
     "native": "Славный",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1870,
     "population_year": null,
     "wikiDataId": null
+  },
+  {
+    "id": 220424,
+    "name": "Sovetsk",
+    "state_id": 1895,
+    "state_code": "TUL",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "53.93333333",
+    "longitude": "37.63333333",
+    "native": "Советск",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "city",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q196373"
   },
   {
     "id": 101687,
@@ -946,10 +963,10 @@
     "native": "Волово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 3570,
     "population_year": null,
-    "wikiDataId": "Q37959908"
+    "wikiDataId": "Q4016283"
   },
   {
     "id": 102513,

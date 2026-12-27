@@ -12,8 +12,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2548,
-    "population_year": null,
+    "population": 7222,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -62,10 +62,27 @@
     "native": "Bacolod",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 2171,
-    "population_year": null,
+    "type": "section",
+    "population": 2184,
+    "population_year": 2024,
     "wikiDataId": "Q31473676"
+  },
+  {
+    "id": 221658,
+    "name": "Barcelona",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.15917000",
+    "longitude": "126.43417000",
+    "native": "Barcelona",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 4024,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 144386,
@@ -81,8 +98,25 @@
     "translations": {},
     "type": "municipality",
     "population": 53729,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155471"
+  },
+  {
+    "id": 81652,
+    "name": "Bayabas",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.97600390",
+    "longitude": "126.22479810",
+    "native": "Bayabas",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "municipality",
+    "population": 9016,
+    "population_year": 2024,
+    "wikiDataId": "Q155499"
   },
   {
     "id": 144389,
@@ -99,23 +133,6 @@
     "type": "municipality",
     "population": 9016,
     "population_year": 2024,
-    "wikiDataId": "Q155499"
-  },
-  {
-    "id": 81652,
-    "name": "Bayabas",
-    "state_id": 1296,
-    "state_code": "SUR",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "8.97600390",
-    "longitude": "126.22479810",
-    "native": "Bayabas",
-    "timezone": "Asia/Manila",
-    "translations": {},
-    "type": "adm3",
-    "population": 9016,
-    "population_year": null,
     "wikiDataId": "Q155499"
   },
   {
@@ -170,6 +187,23 @@
     "wikiDataId": "Q31559049"
   },
   {
+    "id": 221645,
+    "name": "Buenavista",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.11500000",
+    "longitude": "126.16083000",
+    "native": "Buenavista",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 3251,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
     "id": 82000,
     "name": "Cagwait",
     "state_id": 1296,
@@ -183,7 +217,7 @@
     "translations": {},
     "type": "municipality",
     "population": 22305,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155524"
   },
   {
@@ -234,7 +268,7 @@
     "translations": {},
     "type": "municipality",
     "population": 25672,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155558"
   },
   {
@@ -251,8 +285,25 @@
     "translations": {},
     "type": "municipality",
     "population": 18023,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155568"
+  },
+  {
+    "id": 221602,
+    "name": "Gamut",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.00444000",
+    "longitude": "126.16972000",
+    "native": "Gamut",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 2657,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 82560,
@@ -289,6 +340,40 @@
     "wikiDataId": "Q155576"
   },
   {
+    "id": 221593,
+    "name": "Javier",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.48889000",
+    "longitude": "126.08500000",
+    "native": "Javier",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 2180,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
+    "id": 221585,
+    "name": "La Paz",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.98471000",
+    "longitude": "126.26299000",
+    "native": "La Paz",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 2473,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
     "id": 83025,
     "name": "Lanuza",
     "state_id": 1296,
@@ -302,7 +387,7 @@
     "translations": {},
     "type": "municipality",
     "population": 13750,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155582"
   },
   {
@@ -336,7 +421,7 @@
     "translations": {},
     "type": "municipality",
     "population": 35203,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155598"
   },
   {
@@ -387,7 +472,7 @@
     "translations": {},
     "type": "municipality",
     "population": 16872,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155605"
   },
   {
@@ -404,7 +489,7 @@
     "translations": {},
     "type": "municipality",
     "population": 19730,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155611"
   },
   {
@@ -425,6 +510,40 @@
     "wikiDataId": "Q31462171"
   },
   {
+    "id": 221547,
+    "name": "Parang",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.28149000",
+    "longitude": "125.94208000",
+    "native": "Parang",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 3993,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
+    "id": 221524,
+    "name": "Salvacion",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.71278000",
+    "longitude": "126.20806000",
+    "native": "Salvacion",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 2608,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
     "id": 144485,
     "name": "San Agustin",
     "state_id": 1296,
@@ -442,14 +561,14 @@
     "wikiDataId": "Q155618"
   },
   {
-    "id": 144495,
+    "id": 154832,
     "name": "San Miguel",
     "state_id": 1296,
     "state_code": "SUR",
     "country_id": 174,
     "country_code": "PH",
-    "latitude": "8.88333333",
-    "longitude": "126.00000000",
+    "latitude": "8.92630000",
+    "longitude": "126.03380000",
     "native": "San Miguel",
     "timezone": "Asia/Manila",
     "translations": {},
@@ -459,14 +578,14 @@
     "wikiDataId": "Q155625"
   },
   {
-    "id": 154832,
+    "id": 144495,
     "name": "San Miguel",
     "state_id": 1296,
     "state_code": "SUR",
     "country_id": 174,
     "country_code": "PH",
-    "latitude": "8.92630000",
-    "longitude": "126.03380000",
+    "latitude": "8.88333333",
+    "longitude": "126.00000000",
     "native": "San Miguel",
     "timezone": "Asia/Manila",
     "translations": {},
@@ -489,7 +608,7 @@
     "translations": {},
     "type": "municipality",
     "population": 41157,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q155633"
   },
   {

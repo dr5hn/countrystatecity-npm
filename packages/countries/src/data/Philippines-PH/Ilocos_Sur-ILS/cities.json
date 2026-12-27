@@ -113,7 +113,7 @@
     "native": "Cabugao",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 38981,
     "population_year": 2024,
     "wikiDataId": "Q12832"
@@ -134,6 +134,23 @@
     "population": 2927,
     "population_year": 2024,
     "wikiDataId": "Q31528670"
+  },
+  {
+    "id": 145881,
+    "name": "Candon",
+    "state_id": 1321,
+    "state_code": "ILS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "17.19583333",
+    "longitude": "120.44888889",
+    "native": "City of Candon",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "city",
+    "population": 61315,
+    "population_year": 2024,
+    "wikiDataId": "Q205956"
   },
   {
     "id": 145883,
@@ -185,23 +202,6 @@
     "population": 20065,
     "population_year": 2024,
     "wikiDataId": "Q12835"
-  },
-  {
-    "id": 145881,
-    "name": "City of Candon",
-    "state_id": 1321,
-    "state_code": "ILS",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "17.19583333",
-    "longitude": "120.44888889",
-    "native": "City of Candon",
-    "timezone": "Asia/Manila",
-    "translations": {},
-    "type": "city",
-    "population": 61315,
-    "population_year": 2024,
-    "wikiDataId": "Q205956"
   },
   {
     "id": 145902,
@@ -318,8 +318,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "municipality",
-    "population": 2219,
-    "population_year": null,
+    "population": 4846,
+    "population_year": 2024,
     "wikiDataId": "Q12843"
   },
   {
@@ -450,12 +450,12 @@
     "country_code": "PH",
     "latitude": "16.92150000",
     "longitude": "120.42350000",
-    "native": "Pudoc",
+    "native": "Pudoc West",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2815,
-    "population_year": null,
+    "population": 1595,
+    "population_year": 2024,
     "wikiDataId": "Q31479091"
   },
   {
@@ -467,13 +467,13 @@
     "country_code": "PH",
     "latitude": "17.60960000",
     "longitude": "120.36852000",
-    "native": "Pudoc North",
+    "native": "Pudoc",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2455,
-    "population_year": null,
-    "wikiDataId": "Q31479112"
+    "population": 2221,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 84287,
@@ -484,12 +484,12 @@
     "country_code": "PH",
     "latitude": "17.67967000",
     "longitude": "120.35883000",
-    "native": "Puro Pinget",
+    "native": "Puro",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 4034,
-    "population_year": null,
+    "population": 5037,
+    "population_year": 2024,
     "wikiDataId": "Q31480697"
   },
   {
@@ -612,6 +612,23 @@
     "wikiDataId": "Q12867"
   },
   {
+    "id": 221450,
+    "name": "San Sebastian",
+    "state_id": 1321,
+    "state_code": "ILS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "17.62327000",
+    "longitude": "120.36352000",
+    "native": "San Sebastian",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 3479,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
     "id": 146073,
     "name": "San Vicente",
     "state_id": 1321,
@@ -623,9 +640,9 @@
     "native": "San Vicente",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "adm3",
-    "population": 11774,
-    "population_year": null,
+    "type": "municipality",
+    "population": 13074,
+    "population_year": 2024,
     "wikiDataId": "Q12868"
   },
   {
@@ -778,7 +795,7 @@
     "translations": {},
     "type": "municipality",
     "population": 26059,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q12891"
   },
   {
@@ -863,7 +880,7 @@
     "translations": {},
     "type": "municipality",
     "population": 41606,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q12895"
   },
   {
@@ -896,8 +913,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "city",
-    "population": null,
-    "population_year": null,
+    "population": 54498,
+    "population_year": 2024,
     "wikiDataId": "Q235004"
   }
 ]

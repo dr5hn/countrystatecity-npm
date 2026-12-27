@@ -63,8 +63,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 144859,
-    "population_year": null,
+    "population": 115955,
+    "population_year": 2021,
     "wikiDataId": "Q216649"
   },
   {
@@ -165,8 +165,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 53477,
-    "population_year": null,
+    "population": 43190,
+    "population_year": 2021,
     "wikiDataId": "Q676067"
   },
   {
@@ -470,7 +470,7 @@
     "native": "Dovercourt",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1001,
     "population_year": null,
     "wikiDataId": "Q2186876"
@@ -742,7 +742,7 @@
     "native": "Hadleigh",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 18300,
     "population_year": null,
     "wikiDataId": "Q2346831"
@@ -878,7 +878,7 @@
     "native": "Ingrave",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1846,
     "population_year": null,
     "wikiDataId": "Q2062531"
@@ -963,7 +963,7 @@
     "native": "Little Dunmow",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2640,
     "population_year": 2021,
     "wikiDataId": "Q3242963"
@@ -1037,6 +1037,23 @@
     "wikiDataId": "Q1962836"
   },
   {
+    "id": 50534,
+    "name": "Mayland",
+    "state_id": 2410,
+    "state_code": "ESS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.68033000",
+    "longitude": "0.76715000",
+    "native": "Mayland",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 3740,
+    "population_year": 2021,
+    "wikiDataId": "Q2791988"
+  },
+  {
     "id": 50605,
     "name": "Mistley",
     "state_id": 2410,
@@ -1054,6 +1071,23 @@
     "wikiDataId": "Q994703"
   },
   {
+    "id": 209041,
+    "name": "Newport",
+    "state_id": 2410,
+    "state_code": "ESS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.98244722",
+    "longitude": "0.21357222",
+    "native": "Newport",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 2936,
+    "population_year": 2021,
+    "wikiDataId": "Q2950337"
+  },
+  {
     "id": 50919,
     "name": "Pitsea",
     "state_id": 2410,
@@ -1065,7 +1099,7 @@
     "native": "Pitsea",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 25000,
     "population_year": null,
     "wikiDataId": "Q2236621"
@@ -1099,7 +1133,7 @@
     "native": "Rayne",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2360,
     "population_year": null,
     "wikiDataId": "Q2261341"
@@ -1173,6 +1207,40 @@
     "wikiDataId": "Q183329"
   },
   {
+    "id": 51175,
+    "name": "Saint Osyth",
+    "state_id": 2410,
+    "state_code": "ESS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.80000000",
+    "longitude": "1.08333000",
+    "native": "Saint Osyth",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 2093,
+    "population_year": null,
+    "wikiDataId": "Q2796929"
+  },
+  {
+    "id": 223039,
+    "name": "Shenfield",
+    "state_id": 2410,
+    "state_code": "ESS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.63171000",
+    "longitude": "0.33199000",
+    "native": "Shenfield",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q665346"
+  },
+  {
     "id": 51300,
     "name": "Sible Hedingham",
     "state_id": 2410,
@@ -1218,7 +1286,7 @@
     "native": "South Benfleet",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 48824,
     "population_year": null,
     "wikiDataId": "Q2347600"
@@ -1239,6 +1307,23 @@
     "population": 4828,
     "population_year": 2021,
     "wikiDataId": "Q1856936"
+  },
+  {
+    "id": 51429,
+    "name": "Stansted Mountfitchet",
+    "state_id": 2410,
+    "state_code": "ESS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.90000000",
+    "longitude": "0.20000000",
+    "native": "Stansted Mountfitchet",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 8625,
+    "population_year": 2021,
+    "wikiDataId": "Q126579"
   },
   {
     "id": 51435,
@@ -1445,6 +1530,23 @@
     "wikiDataId": "Q784107"
   },
   {
+    "id": 209118,
+    "name": "West Horndon",
+    "state_id": 2410,
+    "state_code": "ESS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.57000000",
+    "longitude": "0.34000000",
+    "native": "West Horndon",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1649,
+    "population_year": 2021,
+    "wikiDataId": "Q2380835"
+  },
+  {
     "id": 51828,
     "name": "West Mersea",
     "state_id": 2410,
@@ -1475,7 +1577,7 @@
     "translations": {},
     "type": "town",
     "population": 27601,
-    "population_year": null,
+    "population_year": 2021,
     "wikiDataId": "Q932841"
   },
   {

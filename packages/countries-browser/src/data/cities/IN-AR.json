@@ -47,8 +47,8 @@
     "translations": {},
     "type": "municipality",
     "population": 4284,
-    "population_year": null,
-    "wikiDataId": null
+    "population_year": 2011,
+    "wikiDataId": "Q4866257"
   },
   {
     "id": 58080,
@@ -62,9 +62,9 @@
     "native": "बोमडिला",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 8370,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q859141"
   },
   {
@@ -99,7 +99,24 @@
     "type": "municipality",
     "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q1189964"
+  },
+  {
+    "id": 227298,
+    "name": "Deomali",
+    "state_id": 4024,
+    "state_code": "AR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "27.19310000",
+    "longitude": "95.46719000",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "municipality",
+    "population": 6648,
+    "population_year": 2011,
+    "wikiDataId": "Q1190872"
   },
   {
     "id": 131763,
@@ -198,7 +215,7 @@
     "native": "खोंसा",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 9229,
     "population_year": null,
     "wikiDataId": "Q2231406"
@@ -232,9 +249,9 @@
     "native": "नाहरलगुन",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 36158,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2576091"
   },
   {
@@ -306,6 +323,23 @@
     "wikiDataId": null
   },
   {
+    "id": 226100,
+    "name": "Rupa",
+    "state_id": 4024,
+    "state_code": "AR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "27.20484000",
+    "longitude": "92.40080000",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "locality",
+    "population": 3812,
+    "population_year": 2011,
+    "wikiDataId": "Q28419393"
+  },
+  {
     "id": 167531,
     "name": "Seppa",
     "state_id": 4024,
@@ -320,7 +354,7 @@
     "type": "municipality",
     "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q2228888"
   },
   {
     "id": 134120,
@@ -334,9 +368,9 @@
     "native": "तवांग",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 11202,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q1006270"
   },
   {
@@ -351,9 +385,9 @@
     "native": "तेजु",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 18184,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q13221"
   },
   {
@@ -385,7 +419,7 @@
     "native": "जाइरो",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 13893,
     "population_year": null,
     "wikiDataId": "Q663062"

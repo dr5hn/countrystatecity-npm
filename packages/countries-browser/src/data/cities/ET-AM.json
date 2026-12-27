@@ -14,7 +14,7 @@
     "type": "city",
     "population": 30400,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q24032297"
   },
   {
     "id": 38586,
@@ -45,7 +45,7 @@
     "native": "አድስ ዘመን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 36300,
     "population_year": null,
     "wikiDataId": "Q2472273"
@@ -62,7 +62,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 34000,
     "population_year": null,
     "wikiDataId": "Q4831256"
@@ -79,7 +79,7 @@
     "native": "ባህር ዳር",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "adm1",
+    "type": "town",
     "population": 350000,
     "population_year": null,
     "wikiDataId": "Q464699"
@@ -96,7 +96,7 @@
     "native": "ድብደባ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 37600,
     "population_year": null,
     "wikiDataId": "Q2891356"
@@ -113,7 +113,7 @@
     "native": "ብስክሌት",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 36500,
     "population_year": null,
     "wikiDataId": "Q2901625"
@@ -130,7 +130,7 @@
     "native": "ሸራ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 46000,
     "population_year": null,
     "wikiDataId": "Q2928324"
@@ -147,7 +147,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 52300,
     "population_year": null,
     "wikiDataId": "Q2947580"
@@ -164,7 +164,7 @@
     "native": "ሰጠው",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 28300,
     "population_year": null,
     "wikiDataId": "Q5207434"
@@ -181,7 +181,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 56000,
     "population_year": null,
     "wikiDataId": "Q3013542"
@@ -198,7 +198,7 @@
     "native": "ፍርስራሽ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 46800,
     "population_year": null,
     "wikiDataId": "Q1067464"
@@ -249,10 +249,10 @@
     "native": "ደብረ ሳሊ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 9409,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q18350861"
   },
   {
     "id": 38615,
@@ -266,7 +266,7 @@
     "native": "ደብረ ታቦር",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 125300,
     "population_year": null,
     "wikiDataId": "Q163619"
@@ -286,7 +286,7 @@
     "type": "city",
     "population": 10579,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q3020936"
   },
   {
     "id": 38619,
@@ -300,7 +300,7 @@
     "native": "ሊጥ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 11739,
     "population_year": null,
     "wikiDataId": "Q5252725"
@@ -317,7 +317,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 29800,
     "population_year": null,
     "wikiDataId": "Q5255116"
@@ -334,7 +334,7 @@
     "native": "ዴን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q755752"
@@ -351,7 +351,7 @@
     "native": "ፍኖተ ሰላም",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 58400,
     "population_year": null,
     "wikiDataId": "Q2354276"
@@ -368,10 +368,27 @@
     "native": "ጎንደር ከተማ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 466000,
     "population_year": null,
     "wikiDataId": "Q218861"
+  },
+  {
+    "id": 219606,
+    "name": "Injibara",
+    "state_id": 3,
+    "state_code": "AM",
+    "country_id": 70,
+    "country_code": "ET",
+    "latitude": "10.95000000",
+    "longitude": "36.93330000",
+    "native": "እንጅባራ",
+    "timezone": "Africa/Addis_Ababa",
+    "translations": {},
+    "type": null,
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1110016"
   },
   {
     "id": 38664,
@@ -388,7 +405,7 @@
     "type": "city",
     "population": 43800,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q3194987"
   },
   {
     "id": 38667,
@@ -402,7 +419,7 @@
     "native": "ኮምቦልቻ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 132100,
     "population_year": null,
     "wikiDataId": "Q222420"
@@ -419,10 +436,27 @@
     "native": "ላሊየላ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 39100,
     "population_year": null,
     "wikiDataId": "Q207590"
+  },
+  {
+    "id": 219605,
+    "name": "Merawi",
+    "state_id": 3,
+    "state_code": "AM",
+    "country_id": 70,
+    "country_code": "ET",
+    "latitude": "11.41667000",
+    "longitude": "37.16667000",
+    "native": "መርዓዊ",
+    "timezone": "Africa/Addis_Ababa",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q20982437"
   },
   {
     "id": 164696,
@@ -436,7 +470,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 36300,
     "population_year": null,
     "wikiDataId": "Q25247389"
@@ -470,7 +504,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 59000,
     "population_year": null,
     "wikiDataId": "Q3325049"
@@ -504,7 +538,7 @@
     "native": "ሰሜን ሸዋ ዞን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q1070780"
@@ -521,7 +555,7 @@
     "native": "ሰሜን ወሎ ዞን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q2916300"
@@ -538,10 +572,10 @@
     "native": "ሮብ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 20679,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q24026674"
   },
   {
     "id": 164691,
@@ -555,10 +589,27 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 50300,
     "population_year": null,
     "wikiDataId": "Q1110006"
+  },
+  {
+    "id": 219604,
+    "name": "Shewa Robit",
+    "state_id": 3,
+    "state_code": "AM",
+    "country_id": 70,
+    "country_code": "ET",
+    "latitude": "9.99461000",
+    "longitude": "39.89693000",
+    "native": "ሸዋ ሮቢት",
+    "timezone": "Africa/Addis_Ababa",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3482001"
   },
   {
     "id": 38701,
@@ -572,7 +623,7 @@
     "native": "ደቡብ ጎንደር ዞን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": 2051738,
     "population_year": null,
     "wikiDataId": "Q1070727"
@@ -589,7 +640,7 @@
     "native": "የደቡብ ወሎ ዞን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q2919962"
@@ -606,7 +657,7 @@
     "native": "ዋግ ሄምራ ዞን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": 426213,
     "population_year": null,
     "wikiDataId": "Q1070687"
@@ -640,7 +691,7 @@
     "native": "ኦ ነበር",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 20600,
     "population_year": null,
     "wikiDataId": "Q3567301"
@@ -657,7 +708,7 @@
     "native": "ወረታ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 47800,
     "population_year": null,
     "wikiDataId": "Q3567308"

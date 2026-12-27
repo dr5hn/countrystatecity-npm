@@ -8,7 +8,7 @@
     "country_code": "JP",
     "latitude": "36.33333000",
     "longitude": "139.45000000",
-    "native": "足利",
+    "native": "足利市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
@@ -34,6 +34,40 @@
     "wikiDataId": "Q851769"
   },
   {
+    "id": 222531,
+    "name": "Haga",
+    "state_id": 854,
+    "state_code": "09",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.54825000",
+    "longitude": "140.05822222",
+    "native": "芳賀町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 14961,
+    "population_year": 2020,
+    "wikiDataId": "Q1203553"
+  },
+  {
+    "id": 220353,
+    "name": "Hoshakuji",
+    "state_id": 854,
+    "state_code": "09",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.63333000",
+    "longitude": "139.98333000",
+    "native": "大字宝積寺",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 8936,
+    "population_year": 2020,
+    "wikiDataId": "Q55523184"
+  },
+  {
     "id": 63561,
     "name": "Imaichi",
     "state_id": 854,
@@ -48,7 +82,7 @@
     "type": "city",
     "population": 64323,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q11376960"
   },
   {
     "id": 63694,
@@ -59,7 +93,7 @@
     "country_code": "JP",
     "latitude": "36.43333000",
     "longitude": "139.91667000",
-    "native": "上三川",
+    "native": "上三川町",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "town",
@@ -99,7 +133,7 @@
     "type": "city",
     "population": 18488,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q6368658"
   },
   {
     "id": 63878,
@@ -127,7 +161,7 @@
     "country_code": "JP",
     "latitude": "36.46667000",
     "longitude": "140.10000000",
-    "native": "益子",
+    "native": "益子町",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "town",
@@ -144,7 +178,7 @@
     "country_code": "JP",
     "latitude": "36.41667000",
     "longitude": "139.80000000",
-    "native": "壬生",
+    "native": "壬生町",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "town",
@@ -161,17 +195,17 @@
     "country_code": "JP",
     "latitude": "36.43333000",
     "longitude": "140.01667000",
-    "native": "モーカ",
+    "native": "真岡市",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "adm2",
+    "type": "city",
     "population": 78665,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q498060"
   },
   {
     "id": 64027,
-    "name": "Mooka-shi",
+    "name": "Mooka, Tochigi",
     "state_id": 854,
     "state_code": "09",
     "country_id": 109,
@@ -195,13 +229,30 @@
     "country_code": "JP",
     "latitude": "36.51667000",
     "longitude": "140.18333000",
-    "native": "茂木",
+    "native": "茂木町",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "town",
     "population": 11891,
     "population_year": 2020,
     "wikiDataId": "Q644327"
+  },
+  {
+    "id": 222418,
+    "name": "Nakagawa",
+    "state_id": 854,
+    "state_code": "09",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.73633333",
+    "longitude": "140.17258333",
+    "native": "那珂川町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 15215,
+    "population_year": 2020,
+    "wikiDataId": "Q44603"
   },
   {
     "id": 165116,
@@ -212,7 +263,7 @@
     "country_code": "JP",
     "latitude": "37.04209000",
     "longitude": "140.09379000",
-    "native": null,
+    "native": "那須町",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "town",
@@ -229,7 +280,7 @@
     "country_code": "JP",
     "latitude": "36.65233000",
     "longitude": "140.16084000",
-    "native": "那須烏山",
+    "native": "那須烏山市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
@@ -239,7 +290,7 @@
   },
   {
     "id": 64115,
-    "name": "Nasushiobara-shi",
+    "name": "Nasushiobara",
     "state_id": 854,
     "state_code": "09",
     "country_id": 109,
@@ -250,9 +301,9 @@
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
-    "population": null,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 115210,
+    "population_year": 2020,
+    "wikiDataId": "Q498027"
   },
   {
     "id": 64138,
@@ -270,6 +321,23 @@
     "population": 77661,
     "population_year": 2020,
     "wikiDataId": "Q235753"
+  },
+  {
+    "id": 213607,
+    "name": "Ogawa",
+    "state_id": 854,
+    "state_code": "09",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.75000000",
+    "longitude": "140.13333000",
+    "native": "小川",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 2967,
+    "population_year": 2020,
+    "wikiDataId": null
   },
   {
     "id": 64762,
@@ -307,19 +375,19 @@
   },
   {
     "id": 64270,
-    "name": "Sakura-shi",
+    "name": "Sakura",
     "state_id": 854,
     "state_code": "09",
     "country_id": 109,
     "country_code": "JP",
     "latitude": "36.72362000",
     "longitude": "140.00289000",
-    "native": "佐倉市",
+    "native": "さくら市",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "adm2",
-    "population": null,
-    "population_year": null,
+    "type": "city",
+    "population": 44513,
+    "population_year": 2020,
     "wikiDataId": "Q696394"
   },
   {
@@ -341,7 +409,7 @@
   },
   {
     "id": 64336,
-    "name": "Shimotsuke-shi",
+    "name": "Shimotsuke",
     "state_id": 854,
     "state_code": "09",
     "country_id": 109,
@@ -355,6 +423,23 @@
     "population": 59507,
     "population_year": 2020,
     "wikiDataId": "Q851804"
+  },
+  {
+    "id": 222675,
+    "name": "Takanezawa",
+    "state_id": 854,
+    "state_code": "09",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.63097222",
+    "longitude": "139.98652778",
+    "native": "高根沢町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 29229,
+    "population_year": 2020,
+    "wikiDataId": "Q648859"
   },
   {
     "id": 64467,
@@ -375,7 +460,7 @@
   },
   {
     "id": 64487,
-    "name": "Tochigi-shi",
+    "name": "Tochigi",
     "state_id": 854,
     "state_code": "09",
     "country_id": 109,
@@ -389,6 +474,23 @@
     "population": 155549,
     "population_year": 2020,
     "wikiDataId": "Q44830"
+  },
+  {
+    "id": 222345,
+    "name": "Ubagai",
+    "state_id": 854,
+    "state_code": "09",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.55000000",
+    "longitude": "140.06667000",
+    "native": "大字祖母井",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 2260,
+    "population_year": 2025,
+    "wikiDataId": null
   },
   {
     "id": 64586,
@@ -405,7 +507,7 @@
     "type": "city",
     "population": 30366,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q7878197"
   },
   {
     "id": 64611,
@@ -433,7 +535,7 @@
     "country_code": "JP",
     "latitude": "36.80000000",
     "longitude": "139.93333000",
-    "native": "矢板",
+    "native": "矢板市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",

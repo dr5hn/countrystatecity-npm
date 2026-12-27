@@ -572,7 +572,7 @@
     "native": "Изумруд",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1307,
     "population_year": null,
     "wikiDataId": "Q15277106"
@@ -674,7 +674,7 @@
     "native": "Карпушиха",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1497,
     "population_year": null,
     "wikiDataId": "Q15277109"
@@ -742,7 +742,7 @@
     "native": "Красногвардейский",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4746,
     "population_year": null,
     "wikiDataId": "Q15648683"
@@ -946,7 +946,7 @@
     "native": "Мартюш",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 3851,
     "population_year": null,
     "wikiDataId": "Q4282950"
@@ -1048,7 +1048,7 @@
     "native": "Николо-Павловское",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4560,
     "population_year": null,
     "wikiDataId": "Q15268167"
@@ -1304,7 +1304,7 @@
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
     "type": "village",
-    "population": 3751,
+    "population": null,
     "population_year": null,
     "wikiDataId": "Q4369401"
   },
@@ -1541,7 +1541,7 @@
     "native": "Шамары",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3605,
     "population_year": null,
     "wikiDataId": "Q15276505"
@@ -1632,6 +1632,23 @@
     "wikiDataId": "Q15276017"
   },
   {
+    "id": 221906,
+    "name": "Sovkhoznyy, Yekaterinburg Urban Okrug, Sverdlovsk Oblast",
+    "state_id": 1894,
+    "state_code": "SVE",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "56.76440000",
+    "longitude": "60.55800000",
+    "native": "Совхозный",
+    "timezone": "Asia/Yekaterinburg",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4426658"
+  },
+  {
     "id": 101545,
     "name": "Sredneuralsk",
     "state_id": 1894,
@@ -1677,7 +1694,7 @@
     "native": "Староуткинск",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 3188,
     "population_year": null,
     "wikiDataId": "Q4440729"
@@ -1966,7 +1983,7 @@
     "native": "Уралец",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1425,
     "population_year": null,
     "wikiDataId": "Q15277057"
@@ -2102,7 +2119,7 @@
     "native": "Верхняя Синячиха",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 9310,
     "population_year": null,
     "wikiDataId": "Q666611"
@@ -2255,7 +2272,7 @@
     "native": "Ёлкино",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1200,
     "population_year": null,
     "wikiDataId": "Q4053743"
@@ -2357,7 +2374,7 @@
     "native": "Зюзельский",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1300,
     "population_year": null,
     "wikiDataId": "Q15277125"

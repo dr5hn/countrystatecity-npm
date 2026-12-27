@@ -368,7 +368,7 @@
     "native": "Белореченский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q792508"
@@ -453,7 +453,7 @@
     "native": "Благовещенская",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2780,
     "population_year": null,
     "wikiDataId": null
@@ -844,10 +844,10 @@
     "native": "Горячий Ключ",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "city",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q37804580"
+    "wikiDataId": "Q134531"
   },
   {
     "id": 98571,
@@ -1326,6 +1326,23 @@
     "wikiDataId": "Q266071"
   },
   {
+    "id": 220435,
+    "name": "Krasnaya Polyana, Armavir Urban Okrug",
+    "state_id": 1891,
+    "state_code": "KDA",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "45.05480000",
+    "longitude": "41.10310000",
+    "native": "Красная Поляна",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4238024"
+  },
+  {
     "id": 99292,
     "name": "Krasnoarmeyskaya",
     "state_id": 1891,
@@ -1358,6 +1375,23 @@
     "population": 1154885,
     "population_year": null,
     "wikiDataId": "Q3646"
+  },
+  {
+    "id": 220434,
+    "name": "Krasnoselsky",
+    "state_id": 1891,
+    "state_code": "KDA",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "45.39333333",
+    "longitude": "40.59833333",
+    "native": "Красносельский",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1976678"
   },
   {
     "id": 99351,
@@ -1411,6 +1445,23 @@
     "wikiDataId": "Q3277082"
   },
   {
+    "id": 220433,
+    "name": "Krylovskaya, Leningradsky Municipal Okrug",
+    "state_id": 1891,
+    "state_code": "KDA",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "46.10972222",
+    "longitude": "39.30361111",
+    "native": "Крыловская",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4242825"
+  },
+  {
     "id": 99406,
     "name": "Krylovskiy Rayon",
     "state_id": 1891,
@@ -1422,7 +1473,7 @@
     "native": "Крыловский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q919047"
@@ -1660,10 +1711,27 @@
     "native": "Ловлинская",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2638,
     "population_year": null,
     "wikiDataId": null
+  },
+  {
+    "id": 220430,
+    "name": "Maryanskaya",
+    "state_id": 1891,
+    "state_code": "KDA",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "45.10000000",
+    "longitude": "38.63333333",
+    "native": "Марьянская",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4283667"
   },
   {
     "id": 99822,
@@ -1966,7 +2034,7 @@
     "native": "Новокубанский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q569794"
@@ -3870,7 +3938,7 @@
     "native": "Южный",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4504,
     "population_year": null,
     "wikiDataId": null

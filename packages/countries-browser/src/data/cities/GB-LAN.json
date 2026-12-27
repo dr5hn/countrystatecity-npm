@@ -62,7 +62,7 @@
     "native": "Arnside",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2230,
     "population_year": 2021,
     "wikiDataId": "Q697494"
@@ -233,8 +233,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 149422,
-    "population_year": null,
+    "population": 78255,
+    "population_year": 2021,
     "wikiDataId": "Q209096"
   },
   {
@@ -368,7 +368,7 @@
     "native": "Clayton le Moors",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 8474,
     "population_year": null,
     "wikiDataId": "Q927181"
@@ -527,6 +527,23 @@
     "wikiDataId": "Q5336994"
   },
   {
+    "id": 216202,
+    "name": "Ellel",
+    "state_id": 2495,
+    "state_code": "LAN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.99600000",
+    "longitude": "-2.78700000",
+    "native": "Ellel",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 4806,
+    "population_year": 2021,
+    "wikiDataId": "Q2439573"
+  },
+  {
     "id": 49464,
     "name": "Elswick",
     "state_id": 2495,
@@ -576,6 +593,23 @@
     "population": 26225,
     "population_year": 2021,
     "wikiDataId": "Q1012507"
+  },
+  {
+    "id": 49594,
+    "name": "Foulridge",
+    "state_id": 2495,
+    "state_code": "LAN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.87579000",
+    "longitude": "-2.16864000",
+    "native": "Foulridge",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1210,
+    "population_year": 2021,
+    "wikiDataId": "Q630115"
   },
   {
     "id": 49604,
@@ -680,6 +714,23 @@
     "wikiDataId": "Q2305059"
   },
   {
+    "id": 223071,
+    "name": "Halton",
+    "state_id": 2495,
+    "state_code": "LAN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.07887000",
+    "longitude": "-2.75800000",
+    "native": "Halton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q19799130"
+  },
+  {
     "id": 49802,
     "name": "Hapton",
     "state_id": 2495,
@@ -742,7 +793,7 @@
     "native": "Kirkby Lonsdale",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1965,
     "population_year": 2021,
     "wikiDataId": "Q1573543"
@@ -811,8 +862,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 37614,
-    "population_year": null,
+    "population": 39295,
+    "population_year": 2021,
     "wikiDataId": "Q2569138"
   },
   {
@@ -844,7 +895,7 @@
     "native": "Lytham St Annes",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 42954,
     "population_year": null,
     "wikiDataId": "Q1757473"
@@ -861,7 +912,7 @@
     "native": "Milnthorpe",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1875,
     "population_year": 2021,
     "wikiDataId": "Q2570316"
@@ -918,6 +969,23 @@
     "wikiDataId": "Q1020958"
   },
   {
+    "id": 209033,
+    "name": "Overton",
+    "state_id": 2495,
+    "state_code": "LAN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.01500000",
+    "longitude": "-2.86000000",
+    "native": "Overton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1016,
+    "population_year": 2021,
+    "wikiDataId": "Q2405594"
+  },
+  {
     "id": 50844,
     "name": "Padiham",
     "state_id": 2495,
@@ -964,8 +1032,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 19914,
-    "population_year": null,
+    "population": 12795,
+    "population_year": 2021,
     "wikiDataId": "Q2321329"
   },
   {
@@ -1139,6 +1207,23 @@
     "wikiDataId": null
   },
   {
+    "id": 209009,
+    "name": "Waddington",
+    "state_id": 2495,
+    "state_code": "LAN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.88700000",
+    "longitude": "-2.41700000",
+    "native": "Waddington",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1008,
+    "population_year": 2021,
+    "wikiDataId": "Q2618433"
+  },
+  {
     "id": 51759,
     "name": "Warton",
     "state_id": 2495,
@@ -1154,6 +1239,23 @@
     "population": 2325,
     "population_year": 2021,
     "wikiDataId": "Q7971050"
+  },
+  {
+    "id": 209008,
+    "name": "Warton, Fylde",
+    "state_id": 2495,
+    "state_code": "LAN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.75010000",
+    "longitude": "-2.89330000",
+    "native": "Warton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 4180,
+    "population_year": 2021,
+    "wikiDataId": "Q7971051"
   },
   {
     "id": 51858,

@@ -283,7 +283,7 @@
     "native": "Глебычево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2599,
     "population_year": null,
     "wikiDataId": null
@@ -300,7 +300,7 @@
     "native": "Горбунки",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 6557,
     "population_year": null,
     "wikiDataId": null
@@ -453,7 +453,7 @@
     "native": "Хвалово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1514,
     "population_year": null,
     "wikiDataId": "Q35695621"
@@ -521,7 +521,7 @@
     "native": "Кипень",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3098,
     "population_year": null,
     "wikiDataId": "Q35696474"
@@ -759,10 +759,27 @@
     "native": "Куйвози",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1175,
     "population_year": null,
     "wikiDataId": null
+  },
+  {
+    "id": 220432,
+    "name": "Kuzmolovsky",
+    "state_id": 1896,
+    "state_code": "LEN",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "60.10944444",
+    "longitude": "30.49500000",
+    "native": "Кузьмоловский",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1967349"
   },
   {
     "id": 99507,
@@ -827,7 +844,7 @@
     "native": "Лесколово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4638,
     "population_year": null,
     "wikiDataId": null
@@ -844,7 +861,7 @@
     "native": "Лесогорский",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 3208,
     "population_year": null,
     "wikiDataId": "Q4892"
@@ -895,7 +912,7 @@
     "native": "Ломоносовский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q7956"
@@ -1048,7 +1065,7 @@
     "native": "Мшинская",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3450,
     "population_year": null,
     "wikiDataId": null
@@ -1116,10 +1133,10 @@
     "native": "Новое Девяткино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 10978,
     "population_year": null,
-    "wikiDataId": "Q37898792"
+    "wikiDataId": "Q4323758"
   },
   {
     "id": 100372,
@@ -1310,13 +1327,13 @@
   },
   {
     "id": 100826,
-    "name": "Priladozhskiy",
+    "name": "Priladozhsky",
     "state_id": 1896,
     "state_code": "LEN",
     "country_id": 182,
     "country_code": "RU",
-    "latitude": "59.85000000",
-    "longitude": "31.48333000",
+    "latitude": "59.87638889",
+    "longitude": "31.32805556",
     "native": "Приладожский",
     "timezone": "Europe/Moscow",
     "translations": {},
@@ -1524,7 +1541,7 @@
     "native": "Семиозерье",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1506,
     "population_year": null,
     "wikiDataId": null
@@ -1561,7 +1578,7 @@
     "type": "village",
     "population": 3095,
     "population_year": null,
-    "wikiDataId": "Q37957855"
+    "wikiDataId": "Q4528488"
   },
   {
     "id": 101336,

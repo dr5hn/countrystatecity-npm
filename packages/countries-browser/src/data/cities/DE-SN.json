@@ -119,6 +119,23 @@
     "wikiDataId": "Q31886858"
   },
   {
+    "id": 207009,
+    "name": "Aue-Bad Schlema",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.58548600",
+    "longitude": "12.70098600",
+    "native": "Aue-Bad Schlema",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 18968,
+    "population_year": 2025,
+    "wikiDataId": "Q59564401"
+  },
+  {
     "id": 23726,
     "name": "Auerbach",
     "state_id": 3021,
@@ -300,10 +317,27 @@
     "native": "Bärenstein",
     "timezone": "Europe/Berlin",
     "translations": {},
-    "type": "adm4",
-    "population": 2249,
-    "population_year": null,
+    "type": "municipality",
+    "population": 2134,
+    "population_year": 2025,
     "wikiDataId": "Q57714"
+  },
+  {
+    "id": 208264,
+    "name": "Bärenstein",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.80172308",
+    "longitude": "13.79564202",
+    "native": "Bärenstein",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1019171"
   },
   {
     "id": 23963,
@@ -391,6 +425,23 @@
     "wikiDataId": "Q12042"
   },
   {
+    "id": 207127,
+    "name": "Belgern-Schildau",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.45659400",
+    "longitude": "12.92729900",
+    "native": "Belgern-Schildau",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 7371,
+    "population_year": 2025,
+    "wikiDataId": "Q2611974"
+  },
+  {
     "id": 23999,
     "name": "Belgershain",
     "state_id": 3021,
@@ -474,6 +525,23 @@
     "population": 6191,
     "population_year": 2025,
     "wikiDataId": "Q81732"
+  },
+  {
+    "id": 208101,
+    "name": "Bernsdorf, Zwickau",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.76868300",
+    "longitude": "12.66391500",
+    "native": "Bernsdorf",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 2078,
+    "population_year": 2025,
+    "wikiDataId": null
   },
   {
     "id": 24071,
@@ -1122,6 +1190,40 @@
     "wikiDataId": "Q2678141"
   },
   {
+    "id": 208439,
+    "name": "Doberschau",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.15277037",
+    "longitude": "14.39607365",
+    "native": "Doberschau",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q160688"
+  },
+  {
+    "id": 208402,
+    "name": "Doberschau-Gaußig",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.14774500",
+    "longitude": "14.36917800",
+    "native": "Doberschau-Gaußig",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 4164,
+    "population_year": 2025,
+    "wikiDataId": "Q93228"
+  },
+  {
     "id": 24714,
     "name": "Doberschütz",
     "state_id": 3021,
@@ -1292,6 +1394,23 @@
     "wikiDataId": "Q1272237"
   },
   {
+    "id": 207126,
+    "name": "Dürrröhrsdorf-Dittersbach",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.02934600",
+    "longitude": "14.00068500",
+    "native": "Dürrröhrsdorf-Dittersbach",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 4226,
+    "population_year": 2025,
+    "wikiDataId": "Q6692"
+  },
+  {
     "id": 24832,
     "name": "Ebersbach",
     "state_id": 3021,
@@ -1307,6 +1426,57 @@
     "population": 8952,
     "population_year": null,
     "wikiDataId": "Q157480"
+  },
+  {
+    "id": 208239,
+    "name": "Ebersbach (Döbeln)",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.09891293",
+    "longitude": "13.11404106",
+    "native": "Ebersbach",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q554706"
+  },
+  {
+    "id": 207123,
+    "name": "Ebersbach-Neugersdorf",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.00933400",
+    "longitude": "14.58274600",
+    "native": "Ebersbach-Neugersdorf",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 10749,
+    "population_year": 2025,
+    "wikiDataId": "Q162989"
+  },
+  {
+    "id": 208111,
+    "name": "Ebersbach, Meissen",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.23348700",
+    "longitude": "13.65857900",
+    "native": "Ebersbach",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 4282,
+    "population_year": 2025,
+    "wikiDataId": null
   },
   {
     "id": 24893,
@@ -1887,6 +2057,23 @@
     "wikiDataId": "Q32030338"
   },
   {
+    "id": 208033,
+    "name": "Gersdorf, Saxony",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.75780400",
+    "longitude": "12.70763000",
+    "native": "Gersdorf",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 3649,
+    "population_year": 2025,
+    "wikiDataId": "Q17117"
+  },
+  {
     "id": 25479,
     "name": "Geyer",
     "state_id": 3021,
@@ -2038,6 +2225,23 @@
     "population": 27554,
     "population_year": 2025,
     "wikiDataId": "Q10780"
+  },
+  {
+    "id": 207125,
+    "name": "Gröditz",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.41232300",
+    "longitude": "13.44781100",
+    "native": "Gröditz",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 6587,
+    "population_year": 2025,
+    "wikiDataId": "Q8710"
   },
   {
     "id": 25612,
@@ -2414,6 +2618,23 @@
     "wikiDataId": "Q1552242"
   },
   {
+    "id": 207118,
+    "name": "Grünhain-Beierfeld",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.56137500",
+    "longitude": "12.78735800",
+    "native": "Grünhain-Beierfeld",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 5483,
+    "population_year": 2025,
+    "wikiDataId": "Q57897"
+  },
+  {
     "id": 25740,
     "name": "Grünhainichen",
     "state_id": 3021,
@@ -2582,6 +2803,23 @@
     "population": 1462,
     "population_year": null,
     "wikiDataId": "Q32053384"
+  },
+  {
+    "id": 208088,
+    "name": "Hartmannsdorf, Mittelsachsen",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.88684200",
+    "longitude": "12.79882300",
+    "native": "Hartmannsdorf",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 4452,
+    "population_year": 2025,
+    "wikiDataId": null
   },
   {
     "id": 25924,
@@ -2873,6 +3111,23 @@
     "wikiDataId": "Q14904"
   },
   {
+    "id": 208049,
+    "name": "Jahnatal",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.20250200",
+    "longitude": "13.15912900",
+    "native": "Jahnatal",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 4738,
+    "population_year": 2025,
+    "wikiDataId": "Q113503289"
+  },
+  {
     "id": 26427,
     "name": "Jahnsdorf",
     "state_id": 3021,
@@ -2975,6 +3230,23 @@
     "wikiDataId": "Q32065157"
   },
   {
+    "id": 208308,
+    "name": "Kirchberg",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.76210591",
+    "longitude": "12.76459073",
+    "native": "Kirchberg",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": null
+  },
+  {
     "id": 26644,
     "name": "Kirschau",
     "state_id": 3021,
@@ -3026,6 +3298,23 @@
     "wikiDataId": "Q10768"
   },
   {
+    "id": 207013,
+    "name": "Klingenberg",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.91876400",
+    "longitude": "13.53326300",
+    "native": "Klingenberg",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 6569,
+    "population_year": 2025,
+    "wikiDataId": "Q1774519"
+  },
+  {
     "id": 26689,
     "name": "Klingenthal",
     "state_id": 3021,
@@ -3075,6 +3364,23 @@
     "population": 1510,
     "population_year": null,
     "wikiDataId": "Q703135"
+  },
+  {
+    "id": 208197,
+    "name": "Klotzsche",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.11611725",
+    "longitude": "13.78042628",
+    "native": "Klotzsche",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q8931"
   },
   {
     "id": 26707,
@@ -3211,6 +3517,23 @@
     "population": 2514,
     "population_year": null,
     "wikiDataId": "Q32066745"
+  },
+  {
+    "id": 207124,
+    "name": "Kottmar",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.97922200",
+    "longitude": "14.66701500",
+    "native": "Kottmar",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 6855,
+    "population_year": 2025,
+    "wikiDataId": "Q2667022"
   },
   {
     "id": 26742,
@@ -3451,6 +3774,23 @@
     "wikiDataId": "Q57911"
   },
   {
+    "id": 207010,
+    "name": "Lauter-Bernsbach",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.56018000",
+    "longitude": "12.73611500",
+    "native": "Lauter-Bernsbach",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 8107,
+    "population_year": 2025,
+    "wikiDataId": "Q1326264"
+  },
+  {
     "id": 26993,
     "name": "Lawalde",
     "state_id": 3021,
@@ -3602,6 +3942,23 @@
     "population": 2598,
     "population_year": 2025,
     "wikiDataId": "Q70998"
+  },
+  {
+    "id": 208078,
+    "name": "Lichtenberg (Lausitz)",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.17647000",
+    "longitude": "13.96816000",
+    "native": "Lichtenberg",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 1590,
+    "population_year": 2025,
+    "wikiDataId": null
   },
   {
     "id": 27083,
@@ -3789,6 +4146,23 @@
     "population": 4672,
     "population_year": 2025,
     "wikiDataId": "Q8734"
+  },
+  {
+    "id": 207014,
+    "name": "Lossatal",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.39792500",
+    "longitude": "12.87291600",
+    "native": "Lossatal",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 6013,
+    "population_year": 2025,
+    "wikiDataId": "Q10751"
   },
   {
     "id": 27200,
@@ -4216,6 +4590,23 @@
     "wikiDataId": "Q32162982"
   },
   {
+    "id": 207011,
+    "name": "Muldenhammer",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.43572000",
+    "longitude": "12.46299000",
+    "native": "Muldenhammer",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 2778,
+    "population_year": 2025,
+    "wikiDataId": "Q46770"
+  },
+  {
     "id": 27608,
     "name": "Mülsen",
     "state_id": 3021,
@@ -4520,6 +4911,23 @@
     "population": 7014,
     "population_year": null,
     "wikiDataId": "Q32182759"
+  },
+  {
+    "id": 208016,
+    "name": "Neukirchen, Zwickau",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.79153700",
+    "longitude": "12.38167600",
+    "native": "Neukirchen/Pleiße",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 3751,
+    "population_year": 2025,
+    "wikiDataId": "Q17124"
   },
   {
     "id": 27770,
@@ -4845,6 +5253,23 @@
     "wikiDataId": "Q71025"
   },
   {
+    "id": 208167,
+    "name": "Oberseifersdorf",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.94595734",
+    "longitude": "14.79973994",
+    "native": "Oberseifersdorf",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1518697"
+  },
+  {
     "id": 28055,
     "name": "Oberwiera",
     "state_id": 3021,
@@ -4894,6 +5319,23 @@
     "population": 9930,
     "population_year": 2025,
     "wikiDataId": "Q46845"
+  },
+  {
+    "id": 208014,
+    "name": "Oelsnitz, Erzgebirge",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.72428400",
+    "longitude": "12.70608700",
+    "native": "Oelsnitz/Erzgeb.",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 10782,
+    "population_year": 2025,
+    "wikiDataId": "Q57929"
   },
   {
     "id": 28101,
@@ -5100,6 +5542,23 @@
     "wikiDataId": "Q46895"
   },
   {
+    "id": 207121,
+    "name": "Pausa-Mühltroff",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.58055900",
+    "longitude": "11.99700700",
+    "native": "Pausa-Mühltroff",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 4556,
+    "population_year": 2025,
+    "wikiDataId": "Q5416160"
+  },
+  {
     "id": 28240,
     "name": "Pegau",
     "state_id": 3021,
@@ -5219,6 +5678,23 @@
     "wikiDataId": "Q57822"
   },
   {
+    "id": 207119,
+    "name": "Pockau-Lengefeld",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.72009700",
+    "longitude": "13.19259200",
+    "native": "Pockau-Lengefeld",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 7197,
+    "population_year": 2025,
+    "wikiDataId": "Q15474520"
+  },
+  {
     "id": 28414,
     "name": "Pöhl",
     "state_id": 3021,
@@ -5304,6 +5780,23 @@
     "wikiDataId": "Q8759"
   },
   {
+    "id": 207012,
+    "name": "Pulsnitz",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.18228500",
+    "longitude": "14.01474400",
+    "native": "Pulsnitz",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 7250,
+    "population_year": 2025,
+    "wikiDataId": "Q81743"
+  },
+  {
     "id": 28407,
     "name": "Puschwitz",
     "state_id": 3021,
@@ -5366,9 +5859,9 @@
     "native": "Räckelwitz",
     "timezone": "Europe/Berlin",
     "translations": {},
-    "type": "adm4",
-    "population": 1145,
-    "population_year": null,
+    "type": "municipality",
+    "population": 1126,
+    "population_year": 2025,
     "wikiDataId": "Q93285"
   },
   {
@@ -5489,6 +5982,23 @@
     "population": 4085,
     "population_year": null,
     "wikiDataId": "Q701129"
+  },
+  {
+    "id": 207120,
+    "name": "Raschau-Markersbach",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.53085000",
+    "longitude": "12.83003100",
+    "native": "Raschau-Markersbach",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "municipality",
+    "population": 4688,
+    "population_year": 2025,
+    "wikiDataId": "Q57825"
   },
   {
     "id": 28486,
@@ -5910,10 +6420,27 @@
     "native": "Schirgiswalde",
     "timezone": "Europe/Berlin",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 2865,
     "population_year": null,
     "wikiDataId": "Q572568"
+  },
+  {
+    "id": 207122,
+    "name": "Schirgiswalde-Kirschau",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.09262100",
+    "longitude": "14.42856600",
+    "native": "Schirgiswalde-Kirschau",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "city",
+    "population": 5754,
+    "population_year": 2025,
+    "wikiDataId": "Q81749"
   },
   {
     "id": 28955,
@@ -6675,9 +7202,9 @@
     "native": "Trebendorf",
     "timezone": "Europe/Berlin",
     "translations": {},
-    "type": "adm4",
-    "population": 1310,
-    "population_year": null,
+    "type": "municipality",
+    "population": 673,
+    "population_year": 2025,
     "wikiDataId": "Q544870"
   },
   {
@@ -6849,6 +7376,23 @@
     "population": 1212,
     "population_year": null,
     "wikiDataId": null
+  },
+  {
+    "id": 208133,
+    "name": "Waldkirchen, Saxony",
+    "state_id": 3021,
+    "state_code": "SN",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.76687854",
+    "longitude": "13.10958803",
+    "native": "Waldkirchen/Erzgebirge",
+    "timezone": "Europe/Berlin",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q58011"
   },
   {
     "id": 30045,

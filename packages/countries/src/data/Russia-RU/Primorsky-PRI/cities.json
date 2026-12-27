@@ -79,7 +79,7 @@
     "native": "Благодатное",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2443,
     "population_year": null,
     "wikiDataId": "Q15241488"
@@ -130,7 +130,7 @@
     "native": "Чернышевка",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q15242140"
@@ -317,8 +317,8 @@
     "native": "Гражданка",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "city",
-    "population": 76338,
+    "type": "village",
+    "population": null,
     "population_year": null,
     "wikiDataId": "Q37804772"
   },
@@ -470,7 +470,7 @@
     "native": "Краснореченский",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3833,
     "population_year": null,
     "wikiDataId": "Q35702457"
@@ -491,6 +491,23 @@
     "population": 1685,
     "population_year": null,
     "wikiDataId": "Q4253027"
+  },
+  {
+    "id": 221908,
+    "name": "Lazo, Dal’nerechenskiy Urban Okrug, Primorsky Krai",
+    "state_id": 1833,
+    "state_code": "PRI",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "45.87052000",
+    "longitude": "133.65021000",
+    "native": "Лазо",
+    "timezone": "Asia/Vladivostok",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q16015404"
   },
   {
     "id": 99605,
@@ -550,8 +567,8 @@
     "state_code": "PRI",
     "country_id": 182,
     "country_code": "RU",
-    "latitude": "46.47656000",
-    "longitude": "134.19532000",
+    "latitude": "46.45000000",
+    "longitude": "134.28333333",
     "native": "Лучегорск",
     "timezone": "Asia/Vladivostok",
     "translations": {},
@@ -572,7 +589,7 @@
     "native": "Лучки",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1131,
     "population_year": null,
     "wikiDataId": "Q35720675"
@@ -589,7 +606,7 @@
     "native": "Ляличи",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1033,
     "population_year": null,
     "wikiDataId": "Q35721570"
@@ -850,6 +867,23 @@
     "wikiDataId": "Q15189874"
   },
   {
+    "id": 220454,
+    "name": "Posyet",
+    "state_id": 1833,
+    "state_code": "PRI",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "42.66666667",
+    "longitude": "130.80000000",
+    "native": "Посьет",
+    "timezone": "Asia/Vladivostok",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1966124"
+  },
+  {
     "id": 100811,
     "name": "Preobrazheniye",
     "state_id": 1833,
@@ -1020,6 +1054,23 @@
     "wikiDataId": "Q4416906"
   },
   {
+    "id": 221907,
+    "name": "Sergeyevka, Pogranichny Municipal Okrug, Primorsky Krai",
+    "state_id": 1833,
+    "state_code": "PRI",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "44.33805556",
+    "longitude": "131.66138889",
+    "native": "Сергеевка",
+    "timezone": "Asia/Vladivostok",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q15242047"
+  },
+  {
     "id": 101333,
     "name": "Shkotovo",
     "state_id": 1833,
@@ -1054,6 +1105,23 @@
     "wikiDataId": "Q37963434"
   },
   {
+    "id": 220452,
+    "name": "Sibirtsevo",
+    "state_id": 1833,
+    "state_code": "PRI",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "44.20138889",
+    "longitude": "132.44444444",
+    "native": "Сибирцево",
+    "timezone": "Asia/Vladivostok",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4418348"
+  },
+  {
     "id": 101384,
     "name": "Sivakovka",
     "state_id": 1833,
@@ -1065,7 +1133,7 @@
     "native": "Сиваковка",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1503,
     "population_year": null,
     "wikiDataId": "Q37963421"
@@ -1286,10 +1354,10 @@
     "native": "Владимиро-Александровское",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 5444,
     "population_year": null,
-    "wikiDataId": "Q37963139"
+    "wikiDataId": "Q4113084"
   },
   {
     "id": 102330,
@@ -1320,10 +1388,10 @@
     "native": "Вольно-Надеждинское",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 6577,
     "population_year": null,
-    "wikiDataId": "Q37963131"
+    "wikiDataId": "Q4124568"
   },
   {
     "id": 102338,
@@ -1405,10 +1473,10 @@
     "native": "Яковлевка",
     "timezone": "Asia/Vladivostok",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 4996,
     "population_year": null,
-    "wikiDataId": "Q37963098"
+    "wikiDataId": "Q4536994"
   },
   {
     "id": 102502,

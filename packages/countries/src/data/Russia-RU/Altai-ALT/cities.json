@@ -946,10 +946,10 @@
     "native": "Нагорный",
     "timezone": "Asia/Barnaul",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 6308,
     "population_year": null,
-    "wikiDataId": "Q37894079"
+    "wikiDataId": "Q27218448"
   },
   {
     "id": 100053,
@@ -1258,6 +1258,23 @@
     "wikiDataId": "Q4349467"
   },
   {
+    "id": 220446,
+    "name": "Pervomayskoye, Pervomaysky District, Altai Krai",
+    "state_id": 1911,
+    "state_code": "ALT",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "53.72111000",
+    "longitude": "84.01833000",
+    "native": "Первомайское",
+    "timezone": "Asia/Barnaul",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q24728375"
+  },
+  {
     "id": 100656,
     "name": "Petropavlovskoye",
     "state_id": 1911,
@@ -1553,8 +1570,8 @@
     "state_code": "ALT",
     "country_id": 182,
     "country_code": "RU",
-    "latitude": "52.15820000",
-    "longitude": "82.21730000",
+    "latitude": "52.21666667",
+    "longitude": "82.26666667",
     "native": "Шипуново",
     "timezone": "Asia/Barnaul",
     "translations": {},
@@ -2357,7 +2374,7 @@
     "native": "Егорьевский район",
     "timezone": "Asia/Barnaul",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q1765135"
@@ -2391,7 +2408,7 @@
     "native": "Ельцовский район",
     "timezone": "Asia/Barnaul",
     "translations": {},
-    "type": "area",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q1654241"

@@ -96,7 +96,7 @@
     "native": "Cemaes Bay",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1187,
     "population_year": null,
     "wikiDataId": "Q3405038"
@@ -147,10 +147,10 @@
     "native": "Llanerchymedd",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1133,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q3401012"
   },
   {
     "id": 50354,
@@ -185,6 +185,23 @@
     "population": 5500,
     "population_year": null,
     "wikiDataId": "Q1002817"
+  },
+  {
+    "id": 50357,
+    "name": "Llangoed",
+    "state_id": 5458,
+    "state_code": "AGY",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.29420000",
+    "longitude": "-4.08772000",
+    "native": "Llangoed",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "adm3",
+    "population": 849,
+    "population_year": null,
+    "wikiDataId": "Q3404757"
   },
   {
     "id": 50545,

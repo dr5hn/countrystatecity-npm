@@ -1,5 +1,22 @@
 [
   {
+    "id": 220347,
+    "name": "Asahi",
+    "state_id": 838,
+    "state_code": "16",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.94611000",
+    "longitude": "137.56000000",
+    "native": "朝日町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 11081,
+    "population_year": 2020,
+    "wikiDataId": "Q1204470"
+  },
+  {
     "id": 63364,
     "name": "Fukumitsu",
     "state_id": 838,
@@ -11,14 +28,48 @@
     "native": "福光",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "city",
-    "population": 19535,
-    "population_year": null,
-    "wikiDataId": "Q5507667"
+    "type": "section",
+    "population": 2875,
+    "population_year": 2025,
+    "wikiDataId": null
+  },
+  {
+    "id": 222550,
+    "name": "Funahashi",
+    "state_id": 838,
+    "state_code": "16",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.70352778",
+    "longitude": "137.30736111",
+    "native": "舟橋村",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "village",
+    "population": 3132,
+    "population_year": 2020,
+    "wikiDataId": "Q1204430"
+  },
+  {
+    "id": 220207,
+    "name": "Funahashi",
+    "state_id": 838,
+    "state_code": "16",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.70530000",
+    "longitude": "137.31100000",
+    "native": "舟橋",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 651,
+    "population_year": 2020,
+    "wikiDataId": null
   },
   {
     "id": 63480,
-    "name": "Himi Shi",
+    "name": "Himi",
     "state_id": 838,
     "state_code": "16",
     "country_id": 109,
@@ -52,7 +103,7 @@
   },
   {
     "id": 63564,
-    "name": "Imizu Shi",
+    "name": "Imizu",
     "state_id": 838,
     "state_code": "16",
     "country_id": 109,
@@ -76,7 +127,7 @@
     "country_code": "JP",
     "latitude": "36.70000000",
     "longitude": "137.36667000",
-    "native": "上市",
+    "native": "上市町",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "town",
@@ -86,7 +137,7 @@
   },
   {
     "id": 63874,
-    "name": "Kurobe-shi",
+    "name": "Kurobe",
     "state_id": 838,
     "state_code": "16",
     "country_id": 109,
@@ -120,7 +171,7 @@
   },
   {
     "id": 64103,
-    "name": "Nanto Shi",
+    "name": "Nanto",
     "state_id": 838,
     "state_code": "16",
     "country_id": 109,
@@ -131,9 +182,9 @@
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
-    "population": null,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 47937,
+    "population_year": 2020,
+    "wikiDataId": "Q646805"
   },
   {
     "id": 64154,
@@ -144,13 +195,13 @@
     "country_code": "JP",
     "latitude": "36.77957000",
     "longitude": "137.07576000",
-    "native": "西新港",
+    "native": "西新湊",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "city",
-    "population": 35994,
-    "population_year": null,
-    "wikiDataId": null
+    "type": "section",
+    "population": 431,
+    "population_year": 2025,
+    "wikiDataId": "Q49358008"
   },
   {
     "id": 64173,
@@ -161,7 +212,7 @@
     "country_code": "JP",
     "latitude": "36.93744000",
     "longitude": "137.50059000",
-    "native": "入善",
+    "native": "入善町",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "town",
@@ -178,7 +229,7 @@
     "country_code": "JP",
     "latitude": "36.66667000",
     "longitude": "136.85000000",
-    "native": "小矢部",
+    "native": "小矢部市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
@@ -198,14 +249,14 @@
     "native": "高岡市",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "adm2",
+    "type": "city",
     "population": 165880,
     "population_year": null,
     "wikiDataId": null
   },
   {
     "id": 64432,
-    "name": "Takaoka Shi",
+    "name": "Takaoka, Toyama",
     "state_id": 838,
     "state_code": "16",
     "country_id": 109,
@@ -221,8 +272,25 @@
     "wikiDataId": "Q502988"
   },
   {
+    "id": 220203,
+    "name": "Takenochi",
+    "state_id": 838,
+    "state_code": "16",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.70707000",
+    "longitude": "137.30578000",
+    "native": "竹内",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 460,
+    "population_year": 2020,
+    "wikiDataId": null
+  },
+  {
     "id": 64511,
-    "name": "Tonami Shi",
+    "name": "Tonami",
     "state_id": 838,
     "state_code": "16",
     "country_id": 109,
@@ -239,7 +307,7 @@
   },
   {
     "id": 64521,
-    "name": "Toyama Shi",
+    "name": "Toyama",
     "state_id": 838,
     "state_code": "16",
     "country_id": 109,
@@ -286,6 +354,6 @@
     "type": "city",
     "population": 22205,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q49371307"
   }
 ]

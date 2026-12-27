@@ -28,7 +28,7 @@
     "native": "Blacon",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 13495,
     "population_year": null,
     "wikiDataId": "Q4923655"
@@ -147,7 +147,7 @@
     "native": "Hoole",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 1180,
     "population_year": null,
     "wikiDataId": "Q5898181"
@@ -289,6 +289,23 @@
     "wikiDataId": "Q2009813"
   },
   {
+    "id": 223047,
+    "name": "Over",
+    "state_id": 2442,
+    "state_code": "CHW",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.18333000",
+    "longitude": "-2.55000000",
+    "native": "Over",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q7113351"
+  },
+  {
     "id": 51201,
     "name": "Saughall",
     "state_id": 2442,
@@ -351,7 +368,7 @@
     "native": "Tattenhall",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2295,
     "population_year": 2021,
     "wikiDataId": "Q2159927"

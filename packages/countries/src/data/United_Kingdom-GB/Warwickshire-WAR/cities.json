@@ -34,6 +34,23 @@
     "wikiDataId": "Q747778"
   },
   {
+    "id": 223095,
+    "name": "Attleborough",
+    "state_id": 2505,
+    "state_code": "WAR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.51293000",
+    "longitude": "-1.45487000",
+    "native": "Attleborough",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4818567"
+  },
+  {
     "id": 48453,
     "name": "Bedworth",
     "state_id": 2505,
@@ -47,7 +64,7 @@
     "translations": {},
     "type": "town",
     "population": 31090,
-    "population_year": null,
+    "population_year": 2021,
     "wikiDataId": "Q813962"
   },
   {
@@ -66,6 +83,23 @@
     "population": 6813,
     "population_year": 2021,
     "wikiDataId": "Q1770280"
+  },
+  {
+    "id": 223089,
+    "name": "Brandon",
+    "state_id": 2505,
+    "state_code": "WAR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.38432000",
+    "longitude": "-1.39960000",
+    "native": "Brandon",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4956739"
   },
   {
     "id": 48701,
@@ -119,6 +153,23 @@
     "wikiDataId": "Q3041276"
   },
   {
+    "id": 49430,
+    "name": "Ettington",
+    "state_id": 2505,
+    "state_code": "WAR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.13333000",
+    "longitude": "-1.60000000",
+    "native": "Ettington",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "city",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q926265"
+  },
+  {
     "id": 49504,
     "name": "Exhall",
     "state_id": 2505,
@@ -130,10 +181,27 @@
     "native": "Exhall",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2317,
     "population_year": null,
     "wikiDataId": "Q1867842"
+  },
+  {
+    "id": 209066,
+    "name": "Farnborough",
+    "state_id": 2505,
+    "state_code": "WAR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.14290000",
+    "longitude": "-1.36926000",
+    "native": "Farnborough",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 268,
+    "population_year": 2021,
+    "wikiDataId": "Q5435975"
   },
   {
     "id": 49803,
@@ -198,7 +266,7 @@
     "native": "Henley in Arden",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 2859,
     "population_year": null,
     "wikiDataId": "Q2734845"
@@ -606,7 +674,7 @@
     "native": "Wroxall",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1927,
     "population_year": null,
     "wikiDataId": "Q9378174"

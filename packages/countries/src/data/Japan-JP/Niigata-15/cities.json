@@ -1,7 +1,24 @@
 [
   {
+    "id": 222431,
+    "name": "Aga",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "37.67555556",
+    "longitude": "139.45877778",
+    "native": "阿賀町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 9965,
+    "population_year": 2020,
+    "wikiDataId": "Q1204671"
+  },
+  {
     "id": 63216,
-    "name": "Agano Shi",
+    "name": "Agano",
     "state_id": 841,
     "state_code": "15",
     "country_id": 109,
@@ -31,7 +48,7 @@
     "type": "city",
     "population": 27481,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q11501233"
   },
   {
     "id": 63392,
@@ -42,7 +59,7 @@
     "country_code": "JP",
     "latitude": "37.73333000",
     "longitude": "139.16667000",
-    "native": "五泉",
+    "native": "五泉市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
@@ -59,13 +76,30 @@
     "country_code": "JP",
     "latitude": "37.03333000",
     "longitude": "137.85000000",
-    "native": "糸魚川",
+    "native": "糸魚川市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
     "population": 40765,
     "population_year": 2020,
     "wikiDataId": "Q857208"
+  },
+  {
+    "id": 213534,
+    "name": "Izumozaki",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "37.53072222",
+    "longitude": "138.70933333",
+    "native": "出雲崎町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 4113,
+    "population_year": 2020,
+    "wikiDataId": "Q1204583"
   },
   {
     "id": 63651,
@@ -110,13 +144,30 @@
     "country_code": "JP",
     "latitude": "37.66442000",
     "longitude": "139.03502000",
-    "native": "加茂",
+    "native": "加茂市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
     "population": 25441,
     "population_year": 2020,
     "wikiDataId": "Q857293"
+  },
+  {
+    "id": 213535,
+    "name": "Kariwa",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "37.42211111",
+    "longitude": "138.62258333",
+    "native": "刈羽村",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "village",
+    "population": 4380,
+    "population_year": 2020,
+    "wikiDataId": "Q1347334"
   },
   {
     "id": 63742,
@@ -150,11 +201,11 @@
     "type": "city",
     "population": 29041,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q6739465"
   },
   {
     "id": 63972,
-    "name": "Minamiuonuma Shi",
+    "name": "Minamiuonuma",
     "state_id": 841,
     "state_code": "15",
     "country_id": 109,
@@ -201,23 +252,23 @@
     "type": "city",
     "population": 29123,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q6933114"
   },
   {
     "id": 64045,
-    "name": "Murakami Shi",
+    "name": "Murakami",
     "state_id": 841,
     "state_code": "15",
     "country_id": 109,
     "country_code": "JP",
     "latitude": "38.31023000",
     "longitude": "139.61733000",
-    "native": "村上史",
+    "native": "村上市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
-    "population": null,
-    "population_year": null,
+    "population": 57418,
+    "population_year": 2020,
     "wikiDataId": "Q284503"
   },
   {
@@ -239,7 +290,7 @@
   },
   {
     "id": 64056,
-    "name": "Myoko-shi",
+    "name": "Myōkō",
     "state_id": 841,
     "state_code": "15",
     "country_id": 109,
@@ -303,7 +354,7 @@
     "type": "city",
     "population": 65910,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q17229560"
   },
   {
     "id": 64191,
@@ -314,7 +365,7 @@
     "country_code": "JP",
     "latitude": "37.31427150",
     "longitude": "138.79513270",
-    "native": "小千谷",
+    "native": "小千谷市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
@@ -331,17 +382,17 @@
     "country_code": "JP",
     "latitude": "38.07817000",
     "longitude": "138.43939000",
-    "native": "両津港",
+    "native": "両津湊",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "city",
-    "population": 16359,
-    "population_year": null,
+    "type": "section",
+    "population": 891,
+    "population_year": 2025,
     "wikiDataId": null
   },
   {
     "id": 64238,
-    "name": "Sado Shi",
+    "name": "Sado",
     "state_id": 841,
     "state_code": "15",
     "country_id": 109,
@@ -358,13 +409,13 @@
   },
   {
     "id": 64278,
-    "name": "Sanjō Shi",
+    "name": "Sanjō",
     "state_id": 841,
     "state_code": "15",
     "country_id": 109,
     "country_code": "JP",
-    "latitude": "37.54068000",
-    "longitude": "139.08983000",
+    "latitude": "37.61667000",
+    "longitude": "138.95000000",
     "native": "三条市",
     "timezone": "Asia/Tokyo",
     "translations": {},
@@ -372,6 +423,23 @@
     "population": 94642,
     "population_year": 2020,
     "wikiDataId": "Q817273"
+  },
+  {
+    "id": 222549,
+    "name": "Sekikawa",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "38.08938889",
+    "longitude": "139.56502778",
+    "native": "関川村",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "village",
+    "population": 5144,
+    "population_year": 2020,
+    "wikiDataId": "Q1204648"
   },
   {
     "id": 64308,
@@ -391,6 +459,23 @@
     "wikiDataId": "Q601950"
   },
   {
+    "id": 222313,
+    "name": "Shimoseki",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "38.09131000",
+    "longitude": "139.55984000",
+    "native": "大字下関",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 1069,
+    "population_year": 2020,
+    "wikiDataId": null
+  },
+  {
     "id": 64351,
     "name": "Shiozawa",
     "state_id": 841,
@@ -405,7 +490,7 @@
     "type": "city",
     "population": 20178,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q797959"
   },
   {
     "id": 64361,
@@ -422,7 +507,7 @@
     "type": "city",
     "population": 41406,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q17216875"
   },
   {
     "id": 64378,
@@ -439,6 +524,40 @@
     "type": "city",
     "population": 20392,
     "population_year": null,
+    "wikiDataId": "Q11548345"
+  },
+  {
+    "id": 222490,
+    "name": "Tagami",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "37.69877778",
+    "longitude": "139.05797222",
+    "native": "田上町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 11227,
+    "population_year": 2020,
+    "wikiDataId": "Q1155155"
+  },
+  {
+    "id": 222393,
+    "name": "Tagami",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "37.71133000",
+    "longitude": "139.07215000",
+    "native": "大字田上",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 3333,
+    "population_year": 2020,
     "wikiDataId": null
   },
   {
@@ -470,10 +589,10 @@
     "native": "栃尾本町",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 23045,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q49369170"
   },
   {
     "id": 64569,
@@ -484,7 +603,7 @@
     "country_code": "JP",
     "latitude": "37.12760850",
     "longitude": "138.75550400",
-    "native": "十日町",
+    "native": "十日町市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
@@ -501,17 +620,17 @@
     "country_code": "JP",
     "latitude": "37.66450000",
     "longitude": "138.92518000",
-    "native": "つばめ",
+    "native": "燕市",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "adm2",
+    "type": "city",
     "population": 76590,
     "population_year": null,
     "wikiDataId": "Q571051"
   },
   {
     "id": 64538,
-    "name": "Tsubame Shi",
+    "name": "Tsubame, Niigata",
     "state_id": 841,
     "state_code": "15",
     "country_id": 109,
@@ -527,6 +646,23 @@
     "wikiDataId": "Q571051"
   },
   {
+    "id": 213573,
+    "name": "Tsugawa",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "37.68105000",
+    "longitude": "139.45826000",
+    "native": "津川",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 1629,
+    "population_year": 2020,
+    "wikiDataId": null
+  },
+  {
     "id": 64592,
     "name": "Uonuma",
     "state_id": 841,
@@ -535,13 +671,47 @@
     "country_code": "JP",
     "latitude": "37.24488000",
     "longitude": "138.96234000",
-    "native": "魚沼",
+    "native": "魚沼市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
     "population": 34483,
     "population_year": 2020,
     "wikiDataId": "Q850352"
+  },
+  {
+    "id": 213571,
+    "name": "Urasa",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "37.16804000",
+    "longitude": "138.92424000",
+    "native": "浦佐",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 4245,
+    "population_year": 2020,
+    "wikiDataId": null
+  },
+  {
+    "id": 220237,
+    "name": "Yahiko",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "37.70000000",
+    "longitude": "138.83333000",
+    "native": "弥彦村",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "village",
+    "population": 7705,
+    "population_year": 2020,
+    "wikiDataId": "Q1349667"
   },
   {
     "id": 64683,
@@ -558,6 +728,23 @@
     "type": "city",
     "population": 25500,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q49371474"
+  },
+  {
+    "id": 220234,
+    "name": "Yuzawa",
+    "state_id": 841,
+    "state_code": "15",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.93804000",
+    "longitude": "138.81331000",
+    "native": "湯沢町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 7767,
+    "population_year": 2020,
+    "wikiDataId": "Q1204269"
   }
 ]

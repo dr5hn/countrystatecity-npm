@@ -11,7 +11,7 @@
     "native": "የውሃ አቅርቦት",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q2895686"
@@ -28,10 +28,10 @@
     "native": "ማድነቅ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "adm1",
+    "type": "town",
     "population": 56000,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q977149"
   },
   {
     "id": 38683,
@@ -45,7 +45,7 @@
     "native": "በቅጹ ውስጥ ያለው ሞገስ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 62000,
     "population_year": null,
     "wikiDataId": "Q3317332"
@@ -62,10 +62,27 @@
     "native": "የሻይ ዞን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative district",
     "population": 199314,
     "population_year": null,
     "wikiDataId": "Q7493221"
+  },
+  {
+    "id": 219603,
+    "name": "Tarcha",
+    "state_id": 5466,
+    "state_code": "SW",
+    "country_id": 70,
+    "country_code": "ET",
+    "latitude": "7.15139000",
+    "longitude": "37.17184000",
+    "native": "ታርጫ",
+    "timezone": "Africa/Addis_Ababa",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q127625265"
   },
   {
     "id": 38705,

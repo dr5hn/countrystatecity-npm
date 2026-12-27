@@ -28,7 +28,7 @@
     "native": "Арья",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 4760,
     "population_year": null,
     "wikiDataId": null
@@ -46,8 +46,8 @@
     "timezone": "Europe/Moscow",
     "translations": {},
     "type": "town",
-    "population": 8857,
-    "population_year": null,
+    "population": 8782,
+    "population_year": 2015,
     "wikiDataId": "Q905459"
   },
   {
@@ -147,7 +147,7 @@
     "native": "Богородский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q3641599"
@@ -181,7 +181,7 @@
     "native": "Большое Козино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 6723,
     "population_year": null,
     "wikiDataId": null
@@ -266,10 +266,10 @@
     "native": "Бутурлино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 6906,
     "population_year": null,
-    "wikiDataId": "Q34788085"
+    "wikiDataId": "Q4100355"
   },
   {
     "id": 98175,
@@ -419,10 +419,10 @@
     "native": "Гагино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 3607,
     "population_year": null,
-    "wikiDataId": "Q37785381"
+    "wikiDataId": "Q4131436"
   },
   {
     "id": 98488,
@@ -504,7 +504,7 @@
     "native": "Гремячево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 5131,
     "population_year": null,
     "wikiDataId": null
@@ -521,7 +521,7 @@
     "native": "Ильиногорск",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 7267,
     "population_year": null,
     "wikiDataId": null
@@ -589,10 +589,10 @@
     "native": "Ковернино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 6994,
     "population_year": null,
-    "wikiDataId": "Q35700938"
+    "wikiDataId": "Q4225760"
   },
   {
     "id": 99279,
@@ -912,10 +912,10 @@
     "native": "Первомайск",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "city",
     "population": 13223,
     "population_year": null,
-    "wikiDataId": "Q37959194"
+    "wikiDataId": "Q178132"
   },
   {
     "id": 100616,
@@ -963,10 +963,10 @@
     "native": "Пильна",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q37959085"
+    "wikiDataId": "Q2095110"
   },
   {
     "id": 100673,
@@ -1184,10 +1184,10 @@
     "native": "Сеченово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 5428,
     "population_year": null,
-    "wikiDataId": "Q37958180"
+    "wikiDataId": "Q4418120"
   },
   {
     "id": 101146,
@@ -1371,10 +1371,10 @@
     "native": "Сокольское",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q37957428"
+    "wikiDataId": "Q4427488"
   },
   {
     "id": 101495,
@@ -1422,10 +1422,10 @@
     "native": "Спасское",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 4023,
     "population_year": null,
-    "wikiDataId": "Q37957248"
+    "wikiDataId": "Q13640238"
   },
   {
     "id": 101651,
@@ -1507,10 +1507,10 @@
     "native": "Тонкино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 4496,
     "population_year": null,
-    "wikiDataId": "Q37956430"
+    "wikiDataId": "Q4460528"
   },
   {
     "id": 101891,
@@ -1524,10 +1524,10 @@
     "native": "Тоншаево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 4397,
     "population_year": null,
-    "wikiDataId": "Q37956425"
+    "wikiDataId": "Q4460597"
   },
   {
     "id": 101944,
@@ -1541,7 +1541,7 @@
     "native": "Центральный",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 2958,
     "population_year": null,
     "wikiDataId": null
@@ -1558,7 +1558,7 @@
     "native": "Тумботино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 7095,
     "population_year": null,
     "wikiDataId": null
@@ -1575,10 +1575,10 @@
     "native": "Уразовка",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 1626,
     "population_year": null,
-    "wikiDataId": "Q37956051"
+    "wikiDataId": "Q4845417"
   },
   {
     "id": 102076,
@@ -1626,10 +1626,10 @@
     "native": "Вад",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 6676,
     "population_year": null,
-    "wikiDataId": "Q37955880"
+    "wikiDataId": "Q4102275"
   },
   {
     "id": 102178,
@@ -1677,7 +1677,7 @@
     "native": "Васильсурск",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1038,
     "population_year": null,
     "wikiDataId": "Q2264992"
@@ -1796,10 +1796,10 @@
     "native": "Воротынец",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 5849,
     "population_year": null,
-    "wikiDataId": "Q37955096"
+    "wikiDataId": "Q2215499"
   },
   {
     "id": 102387,

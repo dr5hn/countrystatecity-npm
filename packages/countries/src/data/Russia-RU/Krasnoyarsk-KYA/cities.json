@@ -79,7 +79,7 @@
     "native": "Балахтинский район",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q743428"
@@ -181,7 +181,7 @@
     "native": "Большемуртинский район",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "area",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q834172"
@@ -232,10 +232,10 @@
     "native": "Бор",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2300,
     "population_year": null,
-    "wikiDataId": "Q37961753"
+    "wikiDataId": "Q4093419"
   },
   {
     "id": 98030,
@@ -351,10 +351,10 @@
     "native": "Дзержинское",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q37784360"
+    "wikiDataId": "Q4160828"
   },
   {
     "id": 98407,
@@ -402,7 +402,7 @@
     "native": "Идринский район",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "area",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q241914"
@@ -487,7 +487,7 @@
     "native": "Иланский район",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "area",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q269288"
@@ -521,10 +521,10 @@
     "native": "Ирбейское",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q37808502"
+    "wikiDataId": "Q13640146"
   },
   {
     "id": 98693,
@@ -572,10 +572,10 @@
     "native": "Каратузское",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 7456,
     "population_year": null,
-    "wikiDataId": "Q37824318"
+    "wikiDataId": "Q4214353"
   },
   {
     "id": 98920,
@@ -623,10 +623,10 @@
     "native": "Казачинское",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 3604,
     "population_year": null,
-    "wikiDataId": "Q37824797"
+    "wikiDataId": "Q4208191"
   },
   {
     "id": 98936,
@@ -946,10 +946,10 @@
     "native": "Новобирилюссы",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 4141,
     "population_year": null,
-    "wikiDataId": "Q37898324"
+    "wikiDataId": "Q13640111"
   },
   {
     "id": 100236,
@@ -1048,7 +1048,7 @@
     "native": "Предивинск",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2028,
     "population_year": null,
     "wikiDataId": "Q37961608"
@@ -1150,10 +1150,10 @@
     "native": "Шалинское",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q37961426"
+    "wikiDataId": "Q13640153"
   },
   {
     "id": 101263,
@@ -1269,7 +1269,7 @@
     "native": "Стрелка",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 5677,
     "population_year": null,
     "wikiDataId": "Q37961138"
@@ -1303,7 +1303,7 @@
     "native": "Светлогорск",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1398,
     "population_year": null,
     "wikiDataId": "Q37961074"
@@ -1388,7 +1388,7 @@
     "native": "Тея",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1501,
     "population_year": null,
     "wikiDataId": null
@@ -1405,7 +1405,7 @@
     "native": "Тинской",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3362,
     "population_year": null,
     "wikiDataId": "Q37960896"
@@ -1456,10 +1456,10 @@
     "native": "Тюхтет",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 4727,
     "population_year": null,
-    "wikiDataId": "Q37960772"
+    "wikiDataId": "Q13640155"
   },
   {
     "id": 102069,
@@ -1561,7 +1561,7 @@
     "type": "adm2",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q33523384"
+    "wikiDataId": "Q1686759"
   },
   {
     "id": 102556,
@@ -1609,10 +1609,27 @@
     "native": "Ермаковское",
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 8910,
     "population_year": null,
-    "wikiDataId": "Q33523407"
+    "wikiDataId": "Q4176508"
+  },
+  {
+    "id": 220445,
+    "name": "Zaozyorny",
+    "state_id": 1840,
+    "state_code": "KYA",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "55.96666667",
+    "longitude": "94.70000000",
+    "native": "Заозёрный",
+    "timezone": "Asia/Krasnoyarsk",
+    "translations": {},
+    "type": "city",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q72373"
   },
   {
     "id": 102696,
@@ -1661,8 +1678,8 @@
     "timezone": "Asia/Krasnoyarsk",
     "translations": {},
     "type": "city",
-    "population": 94959,
-    "population_year": null,
+    "population": 84860,
+    "population_year": 2015,
     "wikiDataId": "Q135869"
   },
   {

@@ -11,7 +11,7 @@
     "native": "Aberkenfig",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 10083,
     "population_year": null,
     "wikiDataId": "Q4667120"
@@ -28,7 +28,7 @@
     "native": "Betws",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2398,
     "population_year": null,
     "wikiDataId": "Q4898674"
@@ -46,8 +46,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 49404,
-    "population_year": null,
+    "population": 51760,
+    "population_year": 2021,
     "wikiDataId": "Q6497774"
   },
   {
@@ -83,6 +83,23 @@
     "population": 41352,
     "population_year": null,
     "wikiDataId": "Q5141668"
+  },
+  {
+    "id": 216207,
+    "name": "Coity Higher",
+    "state_id": 2452,
+    "state_code": "BGE",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.52120000",
+    "longitude": "-3.55249000",
+    "native": "Coity Higher",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 11389,
+    "population_year": 2021,
+    "wikiDataId": "Q5141669"
   },
   {
     "id": 50465,
@@ -150,7 +167,7 @@
     "type": "section",
     "population": 1505,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q24658727"
   },
   {
     "id": 50945,
@@ -165,8 +182,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "village",
-    "population": 4288,
-    "population_year": null,
+    "population": 2425,
+    "population_year": 2021,
     "wikiDataId": "Q7228399"
   },
   {
@@ -198,7 +215,7 @@
     "native": "Price Town",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2348,
     "population_year": null,
     "wikiDataId": "Q13130861"

@@ -14,7 +14,7 @@
     "type": "city",
     "population": 30000,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q2884709"
   },
   {
     "id": 49439,
@@ -31,7 +31,58 @@
     "type": "city",
     "population": 9832,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q149651"
+  },
+  {
+    "id": 223151,
+    "name": "Finchley",
+    "state_id": 2520,
+    "state_code": "BNE",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.60096000",
+    "longitude": "-0.19518000",
+    "native": "Finchley",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q150217"
+  },
+  {
+    "id": 223150,
+    "name": "Friern Barnet",
+    "state_id": 2520,
+    "state_code": "BNE",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.61328000",
+    "longitude": "-0.15853000",
+    "native": "Friern Barnet",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q149662"
+  },
+  {
+    "id": 223108,
+    "name": "Golders Green",
+    "state_id": 2520,
+    "state_code": "BNE",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.57631000",
+    "longitude": "-0.20033000",
+    "native": "Golders Green",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q149684"
   },
   {
     "id": 49922,
@@ -49,5 +100,39 @@
     "population": 7062,
     "population_year": null,
     "wikiDataId": null
+  },
+  {
+    "id": 223048,
+    "name": "New Barnet",
+    "state_id": 2520,
+    "state_code": "BNE",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.64969000",
+    "longitude": "-0.17527000",
+    "native": "New Barnet",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q149691"
+  },
+  {
+    "id": 223033,
+    "name": "Totteridge",
+    "state_id": 2520,
+    "state_code": "BNE",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.63333000",
+    "longitude": "-0.20000000",
+    "native": "Totteridge",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q149716"
   }
 ]

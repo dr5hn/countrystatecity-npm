@@ -31,7 +31,7 @@
     "type": "city",
     "population": 3835,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q24661243"
   },
   {
     "id": 49023,
@@ -165,8 +165,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "village",
-    "population": 1980,
-    "population_year": null,
+    "population": 4985,
+    "population_year": 2021,
     "wikiDataId": "Q2469027"
   },
   {
@@ -215,7 +215,7 @@
     "native": "Linthwaite",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3835,
     "population_year": null,
     "wikiDataId": "Q11757617"
@@ -302,8 +302,42 @@
     "translations": {},
     "type": "adm3",
     "population": 19759,
-    "population_year": null,
+    "population_year": 2021,
     "wikiDataId": "Q1301336"
+  },
+  {
+    "id": 223016,
+    "name": "New Mill",
+    "state_id": 2371,
+    "state_code": "KIR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.57498000",
+    "longitude": "-1.75004000",
+    "native": "New Mill",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q11790869"
+  },
+  {
+    "id": 215415,
+    "name": "Scissett",
+    "state_id": 2371,
+    "state_code": "KIR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.59011288",
+    "longitude": "-1.62432132",
+    "native": "Scissett",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q7434058"
   },
   {
     "id": 51257,
@@ -338,5 +372,39 @@
     "population": 5444,
     "population_year": null,
     "wikiDataId": "Q7494527"
+  },
+  {
+    "id": 209023,
+    "name": "Skelmanthorpe",
+    "state_id": 2371,
+    "state_code": "KIR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.59080000",
+    "longitude": "-1.64915000",
+    "native": "Skelmanthorpe",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 4460,
+    "population_year": 2021,
+    "wikiDataId": "Q7534489"
+  },
+  {
+    "id": 209115,
+    "name": "Upper Cumberworth",
+    "state_id": 2371,
+    "state_code": "KIR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.57600000",
+    "longitude": "-1.68200000",
+    "native": "Upper Cumberworth",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 665,
+    "population_year": 2021,
+    "wikiDataId": "Q1398136"
   }
 ]

@@ -62,9 +62,9 @@
     "native": "Alegria",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 2780,
-    "population_year": null,
+    "type": "section",
+    "population": 3477,
+    "population_year": 2024,
     "wikiDataId": "Q31463697"
   },
   {
@@ -136,6 +136,23 @@
     "wikiDataId": "Q31466357"
   },
   {
+    "id": 221677,
+    "name": "Antipolo",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.35650000",
+    "longitude": "122.96460000",
+    "native": "Antipolo",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 6749,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
     "id": 81302,
     "name": "Araal",
     "state_id": 1351,
@@ -181,9 +198,9 @@
     "native": "Asia",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 23546,
-    "population_year": null,
+    "type": "section",
+    "population": 9407,
+    "population_year": 2024,
     "wikiDataId": "Q31469572"
   },
   {
@@ -195,12 +212,12 @@
     "country_code": "PH",
     "latitude": "10.51336000",
     "longitude": "122.96210000",
-    "native": "Atipuluhan",
+    "native": "Atipuluan",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 3940,
-    "population_year": null,
+    "population": 4041,
+    "population_year": 2024,
     "wikiDataId": "Q31470140"
   },
   {
@@ -216,8 +233,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "city",
-    "population": 24963,
-    "population_year": null,
+    "population": 624787,
+    "population_year": 2024,
     "wikiDataId": "Q5217"
   },
   {
@@ -232,9 +249,9 @@
     "native": "Bacolod City",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "adm2",
-    "population": 454898,
-    "population_year": null,
+    "type": "city",
+    "population": 624787,
+    "population_year": 2024,
     "wikiDataId": "Q5217"
   },
   {
@@ -300,9 +317,9 @@
     "native": "Bagumbayan",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 2577,
-    "population_year": null,
+    "type": "section",
+    "population": 3680,
+    "population_year": 2024,
     "wikiDataId": "Q31476036"
   },
   {
@@ -321,6 +338,23 @@
     "population": 2892,
     "population_year": 2024,
     "wikiDataId": "Q31481165"
+  },
+  {
+    "id": 221655,
+    "name": "Bato",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.80854000",
+    "longitude": "123.37330000",
+    "native": "Bato",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 6085,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 81683,
@@ -399,12 +433,12 @@
     "country_code": "PH",
     "latitude": "10.91710000",
     "longitude": "123.47340000",
-    "native": "Bolanon",
+    "native": "Bulanon",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 8127,
-    "population_year": null,
+    "population": 8940,
+    "population_year": 2024,
     "wikiDataId": "Q31508304"
   },
   {
@@ -419,10 +453,44 @@
     "native": "Buenavista",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 3787,
-    "population_year": null,
+    "type": "section",
+    "population": 3996,
+    "population_year": 2024,
     "wikiDataId": "Q31516007"
+  },
+  {
+    "id": 221642,
+    "name": "Buenavista",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.61466000",
+    "longitude": "123.09940000",
+    "native": "Buenavista",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 2995,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
+    "id": 221643,
+    "name": "Buenavista",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.54406000",
+    "longitude": "123.44780000",
+    "native": "Buenavista",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 2123,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 81841,
@@ -603,12 +671,12 @@
     "country_code": "PH",
     "latitude": "10.27360000",
     "longitude": "122.97430000",
-    "native": "Calape",
+    "native": "Calapi",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 2954,
-    "population_year": null,
+    "type": "section",
+    "population": 3816,
+    "population_year": 2024,
     "wikiDataId": "Q31527269"
   },
   {
@@ -727,7 +795,7 @@
     "translations": {},
     "type": "municipality",
     "population": 22083,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q195272"
   },
   {
@@ -875,12 +943,12 @@
     "country_code": "PH",
     "latitude": "10.37870000",
     "longitude": "122.91560000",
-    "native": "Carmen Grande",
+    "native": "Don Salvador Benedicto",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 4945,
-    "population_year": null,
+    "population": 6507,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -914,7 +982,7 @@
     "translations": {},
     "type": "municipality",
     "population": 110899,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q195287"
   },
   {
@@ -946,9 +1014,9 @@
     "native": "Cervantes",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 2520,
-    "population_year": null,
+    "type": "section",
+    "population": 3609,
+    "population_year": 2024,
     "wikiDataId": "Q31540951"
   },
   {
@@ -964,8 +1032,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 3108,
-    "population_year": null,
+    "population": 3028,
+    "population_year": 2024,
     "wikiDataId": "Q31541307"
   },
   {
@@ -1011,13 +1079,13 @@
     "country_code": "PH",
     "latitude": "9.47260000",
     "longitude": "122.56160000",
-    "native": "Colipapa",
+    "native": "Culipapa",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 7680,
-    "population_year": null,
-    "wikiDataId": "Q31549583"
+    "population": 8500,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 82272,
@@ -1031,9 +1099,9 @@
     "native": "Concepcion",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 8903,
-    "population_year": null,
+    "type": "section",
+    "population": 12248,
+    "population_year": 2024,
     "wikiDataId": "Q31550850"
   },
   {
@@ -1117,8 +1185,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "municipality",
-    "population": 2171,
-    "population_year": null,
+    "population": 28231,
+    "population_year": 2024,
     "wikiDataId": "Q195503"
   },
   {
@@ -1219,8 +1287,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 11053,
-    "population_year": null,
+    "population": 10728,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -1266,12 +1334,12 @@
     "country_code": "PH",
     "latitude": "10.52166000",
     "longitude": "123.44450000",
-    "native": "HACIENDA REFUGIO",
+    "native": "Refugio",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2289,
-    "population_year": null,
+    "population": 2227,
+    "population_year": 2024,
     "wikiDataId": "Q31811402"
   },
   {
@@ -1283,12 +1351,12 @@
     "country_code": "PH",
     "latitude": "10.57226000",
     "longitude": "123.10120000",
-    "native": "Hacienda Santa Rosa",
+    "native": "Santa Rosa",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 3794,
-    "population_year": null,
+    "population": 5649,
+    "population_year": 2024,
     "wikiDataId": "Q31811403"
   },
   {
@@ -1304,8 +1372,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 4008,
-    "population_year": null,
+    "population": 5142,
+    "population_year": 2024,
     "wikiDataId": "Q31811407"
   },
   {
@@ -1389,8 +1457,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 3164,
-    "population_year": null,
+    "population": 4729,
+    "population_year": 2024,
     "wikiDataId": "Q31811473"
   },
   {
@@ -1407,7 +1475,7 @@
     "translations": {},
     "type": "municipality",
     "population": 63444,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q195352"
   },
   {
@@ -1436,12 +1504,12 @@
     "country_code": "PH",
     "latitude": "9.90050000",
     "longitude": "122.43400000",
-    "native": "Inayuan",
+    "native": "Inayawan",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 9963,
-    "population_year": null,
+    "population": 10920,
+    "population_year": 2024,
     "wikiDataId": "Q31811498"
   },
   {
@@ -1508,8 +1576,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 4840,
-    "population_year": null,
+    "population": 5796,
+    "population_year": 2024,
     "wikiDataId": "Q31528302"
   },
   {
@@ -1542,8 +1610,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "city",
-    "population": null,
-    "population_year": null,
+    "population": 67740,
+    "population_year": 2024,
     "wikiDataId": "Q1789908"
   },
   {
@@ -1576,8 +1644,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 5277,
-    "population_year": null,
+    "population": 7119,
+    "population_year": 2024,
     "wikiDataId": "Q31811698"
   },
   {
@@ -1606,12 +1674,12 @@
     "country_code": "PH",
     "latitude": "10.79754000",
     "longitude": "123.53380000",
-    "native": "Lañgub",
+    "native": "Langub",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 3039,
-    "population_year": null,
+    "population": 2852,
+    "population_year": 2024,
     "wikiDataId": "Q31811822"
   },
   {
@@ -1644,8 +1712,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 11312,
-    "population_year": null,
+    "population": 11069,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -1657,12 +1725,12 @@
     "country_code": "PH",
     "latitude": "10.48960000",
     "longitude": "122.99070000",
-    "native": "Maao",
+    "native": "Ma-ao Barrio",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 25837,
-    "population_year": null,
+    "population": 18796,
+    "population_year": 2024,
     "wikiDataId": "Q31812026"
   },
   {
@@ -1677,10 +1745,27 @@
     "native": "Mabini",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 7270,
-    "population_year": null,
+    "type": "section",
+    "population": 8361,
+    "population_year": 2024,
     "wikiDataId": "Q31812042"
+  },
+  {
+    "id": 221572,
+    "name": "Madalag",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.89944000",
+    "longitude": "122.98280000",
+    "native": "Madalag",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 3110,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 83323,
@@ -1780,8 +1865,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 454150,
-    "population_year": null,
+    "population": 53499,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -1810,12 +1895,12 @@
     "country_code": "PH",
     "latitude": "10.24530000",
     "longitude": "122.88690000",
-    "native": "Marawis",
+    "native": "Narauis",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2233,
-    "population_year": null,
+    "population": 3029,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -1861,12 +1946,12 @@
     "country_code": "PH",
     "latitude": "10.69885000",
     "longitude": "123.34900000",
-    "native": "Minapasoc",
+    "native": "Minapasuk",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 6885,
-    "population_year": null,
+    "population": 8372,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -1878,12 +1963,12 @@
     "country_code": "PH",
     "latitude": "10.51366000",
     "longitude": "123.10490000",
-    "native": "Minuyan",
+    "native": "Minoyan",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 7771,
-    "population_year": null,
+    "population": 13310,
+    "population_year": 2024,
     "wikiDataId": "Q31812444"
   },
   {
@@ -1984,8 +2069,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2904,
-    "population_year": null,
+    "population": 3310,
+    "population_year": 2024,
     "wikiDataId": "Q31812576"
   },
   {
@@ -2065,12 +2150,12 @@
     "country_code": "PH",
     "latitude": "10.77334000",
     "longitude": "123.52000000",
-    "native": "Ogtongon",
+    "native": "Udtongan",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2201,
-    "population_year": null,
+    "population": 2553,
+    "population_year": 2024,
     "wikiDataId": "Q31812707"
   },
   {
@@ -2150,12 +2235,12 @@
     "country_code": "PH",
     "latitude": "10.23700000",
     "longitude": "122.89930000",
-    "native": "Patique",
+    "native": "Paticui",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2742,
-    "population_year": null,
+    "population": 2793,
+    "population_year": 2024,
     "wikiDataId": "Q31464314"
   },
   {
@@ -2167,12 +2252,12 @@
     "country_code": "PH",
     "latitude": "10.56816000",
     "longitude": "123.47230000",
-    "native": "Patonan",
+    "native": "Patun-an",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2509,
-    "population_year": null,
+    "population": 2121,
+    "population_year": 2024,
     "wikiDataId": "Q31464404"
   },
   {
@@ -2191,6 +2276,23 @@
     "population": 9137,
     "population_year": null,
     "wikiDataId": "Q31465428"
+  },
+  {
+    "id": 221538,
+    "name": "Plaridel",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.89740000",
+    "longitude": "123.48940000",
+    "native": "Plaridel",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 2730,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 154725,
@@ -2221,9 +2323,9 @@
     "native": "Prosperidad",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 4470,
-    "population_year": null,
+    "type": "section",
+    "population": 6064,
+    "population_year": 2024,
     "wikiDataId": "Q31478659"
   },
   {
@@ -2272,9 +2374,9 @@
     "native": "Quezon",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 11681,
-    "population_year": null,
+    "type": "section",
+    "population": 10624,
+    "population_year": 2024,
     "wikiDataId": "Q31481624"
   },
   {
@@ -2397,6 +2499,23 @@
     "wikiDataId": "Q195523"
   },
   {
+    "id": 221504,
+    "name": "San Fernando",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.70900000",
+    "longitude": "123.06950000",
+    "native": "San Fernando",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 5162,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
     "id": 84527,
     "name": "San Juan",
     "state_id": 1351,
@@ -2408,10 +2527,78 @@
     "native": "San Juan",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "city",
-    "population": 2894,
-    "population_year": null,
+    "type": "section",
+    "population": 4626,
+    "population_year": 2024,
     "wikiDataId": "Q31505360"
+  },
+  {
+    "id": 221469,
+    "name": "San Miguel",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.53856000",
+    "longitude": "123.08300000",
+    "native": "San Miguel",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 3845,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
+    "id": 221470,
+    "name": "San Miguel",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.41540000",
+    "longitude": "123.02140000",
+    "native": "San Miguel",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 4787,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
+    "id": 221461,
+    "name": "San Pablo",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.91234000",
+    "longitude": "123.14180000",
+    "native": "San Pablo",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 8832,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
+    "id": 221447,
+    "name": "Santa Cruz",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.63376000",
+    "longitude": "123.08210000",
+    "native": "Santa Cruz",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 4161,
+    "population_year": 2024,
+    "wikiDataId": null
   },
   {
     "id": 84772,
@@ -2459,9 +2646,9 @@
     "native": "Sipalay",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "adm3",
+    "type": "city",
     "population": 73847,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q1027115"
   },
   {
@@ -2490,12 +2677,12 @@
     "country_code": "PH",
     "latitude": "10.60139000",
     "longitude": "122.91924000",
-    "native": "Sumag",
+    "native": "Sum-ag",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 18752,
-    "population_year": null,
+    "population": 20923,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -2567,6 +2754,23 @@
     "wikiDataId": "Q31545076"
   },
   {
+    "id": 221415,
+    "name": "Tanza",
+    "state_id": 1351,
+    "state_code": "NEC",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.83484000",
+    "longitude": "123.01100000",
+    "native": "Tanza",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 2664,
+    "population_year": 2024,
+    "wikiDataId": "Q31546155"
+  },
+  {
     "id": 85108,
     "name": "Tiglauigan",
     "state_id": 1351,
@@ -2575,12 +2779,12 @@
     "country_code": "PH",
     "latitude": "10.95270000",
     "longitude": "123.35750000",
-    "native": "Tigigigan",
+    "native": "Tiglawigan",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 6848,
-    "population_year": null,
+    "population": 10075,
+    "population_year": 2024,
     "wikiDataId": "Q31555844"
   },
   {
@@ -2631,7 +2835,7 @@
     "translations": {},
     "type": "municipality",
     "population": 44973,
-    "population_year": null,
+    "population_year": 2024,
     "wikiDataId": "Q195549"
   },
   {
@@ -2660,12 +2864,12 @@
     "country_code": "PH",
     "latitude": "9.97690000",
     "longitude": "122.55820000",
-    "native": "Tuyum",
+    "native": "Tuyom",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 11117,
-    "population_year": null,
+    "population": 6985,
+    "population_year": 2024,
     "wikiDataId": "Q31565683"
   },
   {
@@ -2697,9 +2901,9 @@
     "native": "Valladolid",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "adm3",
-    "population": 0,
-    "population_year": null,
+    "type": "municipality",
+    "population": 40487,
+    "population_year": 2024,
     "wikiDataId": "Q195569"
   },
   {

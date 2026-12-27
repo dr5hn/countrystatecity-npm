@@ -198,7 +198,7 @@
     "native": "Cookley",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1637,
     "population_year": null,
     "wikiDataId": "Q3544583"
@@ -270,6 +270,23 @@
     "population": 2329,
     "population_year": 2021,
     "wikiDataId": "Q2437858"
+  },
+  {
+    "id": 209068,
+    "name": "Eye",
+    "state_id": 2467,
+    "state_code": "SFK",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.32100000",
+    "longitude": "1.14700000",
+    "native": "Eye",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": 2210,
+    "population_year": 2021,
+    "wikiDataId": "Q777509"
   },
   {
     "id": 49538,
@@ -372,6 +389,23 @@
     "population": 1603,
     "population_year": 2021,
     "wikiDataId": "Q2027680"
+  },
+  {
+    "id": 209060,
+    "name": "Hadleigh",
+    "state_id": 2467,
+    "state_code": "SFK",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.04400000",
+    "longitude": "0.96100000",
+    "native": "Hadleigh",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": 8745,
+    "population_year": 2021,
+    "wikiDataId": "Q1013608"
   },
   {
     "id": 49783,
@@ -629,6 +663,23 @@
     "wikiDataId": "Q1016878"
   },
   {
+    "id": 209045,
+    "name": "Moulton",
+    "state_id": 2467,
+    "state_code": "SFK",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.25100000",
+    "longitude": "0.48750000",
+    "native": "Moulton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 909,
+    "population_year": 2021,
+    "wikiDataId": "Q1829347"
+  },
+  {
     "id": 50670,
     "name": "Needham Market",
     "state_id": 2467,
@@ -674,7 +725,7 @@
     "native": "Rendlesham",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3190,
     "population_year": 2021,
     "wikiDataId": "Q2402451"
@@ -691,7 +742,7 @@
     "native": "Rickinghall",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2073,
     "population_year": null,
     "wikiDataId": "Q7331981"

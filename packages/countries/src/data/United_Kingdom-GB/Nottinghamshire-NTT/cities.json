@@ -130,7 +130,7 @@
     "native": "Bircotes",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 7948,
     "population_year": null,
     "wikiDataId": "Q4454217"
@@ -153,6 +153,23 @@
     "wikiDataId": "Q591927"
   },
   {
+    "id": 209086,
+    "name": "Blyth",
+    "state_id": 2456,
+    "state_code": "NTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.37710000",
+    "longitude": "-1.06180000",
+    "native": "Blyth",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1265,
+    "population_year": 2021,
+    "wikiDataId": "Q2753237"
+  },
+  {
     "id": 48622,
     "name": "Boughton",
     "state_id": 2456,
@@ -167,7 +184,24 @@
     "type": "city",
     "population": 10120,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q4949421"
+  },
+  {
+    "id": 223160,
+    "name": "Bramcote",
+    "state_id": 2456,
+    "state_code": "NTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.93333000",
+    "longitude": "-1.25000000",
+    "native": "Bramcote",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4956139"
   },
   {
     "id": 48789,
@@ -204,6 +238,23 @@
     "wikiDataId": "Q2475716"
   },
   {
+    "id": 223087,
+    "name": "Chilwell",
+    "state_id": 2456,
+    "state_code": "NTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.91180000",
+    "longitude": "-1.23631000",
+    "native": "Chilwell",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5099264"
+  },
+  {
     "id": 49018,
     "name": "Clarborough",
     "state_id": 2456,
@@ -219,6 +270,23 @@
     "population": 1220,
     "population_year": 2021,
     "wikiDataId": "Q5126097"
+  },
+  {
+    "id": 216201,
+    "name": "Clumber and Hardwick",
+    "state_id": 2456,
+    "state_code": "NTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.27000000",
+    "longitude": "-1.05600000",
+    "native": "Clumber and Hardwick",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 66,
+    "population_year": 2021,
+    "wikiDataId": "Q20972812"
   },
   {
     "id": 49114,
@@ -374,6 +442,23 @@
     "wikiDataId": "Q5436048"
   },
   {
+    "id": 223073,
+    "name": "Gedling",
+    "state_id": 2456,
+    "state_code": "NTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.97574000",
+    "longitude": "-1.07873000",
+    "native": "Gedling",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q15221505"
+  },
+  {
     "id": 49690,
     "name": "Gotham",
     "state_id": 2456,
@@ -402,10 +487,10 @@
     "native": "Hardwick Village",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 1881,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q5656467"
   },
   {
     "id": 50017,
@@ -487,9 +572,9 @@
     "native": "Kirkby in Ashfield",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
-    "population": 27539,
-    "population_year": null,
+    "type": "town",
+    "population": 26927,
+    "population_year": 2011,
     "wikiDataId": "Q738869"
   },
   {
@@ -589,9 +674,9 @@
     "native": "Newark on Trent",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
-    "population": 43363,
-    "population_year": null,
+    "type": "town",
+    "population": 29755,
+    "population_year": 2021,
     "wikiDataId": "Q49940"
   },
   {
@@ -748,6 +833,23 @@
     "wikiDataId": "Q1433341"
   },
   {
+    "id": 209018,
+    "name": "Stapleford",
+    "state_id": 2456,
+    "state_code": "NTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.92940000",
+    "longitude": "-1.27450000",
+    "native": "Stapleford",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": 15453,
+    "population_year": 2021,
+    "wikiDataId": "Q2730163"
+  },
+  {
     "id": 51519,
     "name": "Sutton Bonington",
     "state_id": 2456,
@@ -797,6 +899,23 @@
     "population": 1417,
     "population_year": 2021,
     "wikiDataId": "Q601196"
+  },
+  {
+    "id": 223034,
+    "name": "Toton",
+    "state_id": 2456,
+    "state_code": "NTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.90779000",
+    "longitude": "-1.25848000",
+    "native": "Toton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3996002"
   },
   {
     "id": 51680,

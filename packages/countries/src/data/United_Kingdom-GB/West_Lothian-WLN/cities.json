@@ -12,8 +12,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "city",
-    "population": 1470,
-    "population_year": null,
+    "population": 2020,
+    "population_year": 2011,
     "wikiDataId": null
   },
   {
@@ -62,10 +62,27 @@
     "native": "Blackburn",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 5480,
     "population_year": null,
     "wikiDataId": "Q1016707"
+  },
+  {
+    "id": 48549,
+    "name": "Blackridge",
+    "state_id": 2354,
+    "state_code": "WLN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "55.88523000",
+    "longitude": "-3.77479000",
+    "native": "Blackridge",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "city",
+    "population": 2089,
+    "population_year": 2022,
+    "wikiDataId": null
   },
   {
     "id": 48734,
@@ -116,7 +133,7 @@
     "type": "section",
     "population": 1240,
     "population_year": 2020,
-    "wikiDataId": null
+    "wikiDataId": "Q1009196"
   },
   {
     "id": 49534,
@@ -218,7 +235,7 @@
     "type": "section",
     "population": 2380,
     "population_year": 2020,
-    "wikiDataId": null
+    "wikiDataId": "Q1011811"
   },
   {
     "id": 51036,
@@ -233,8 +250,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "city",
-    "population": 1270,
-    "population_year": null,
+    "population": 1074,
+    "population_year": 2011,
     "wikiDataId": null
   },
   {
@@ -252,7 +269,7 @@
     "type": "village",
     "population": 1350,
     "population_year": 2020,
-    "wikiDataId": null
+    "wikiDataId": "Q7440344"
   },
   {
     "id": 51478,
@@ -269,7 +286,7 @@
     "type": "section",
     "population": 1980,
     "population_year": 2020,
-    "wikiDataId": null
+    "wikiDataId": "Q4112"
   },
   {
     "id": 51810,
@@ -320,6 +337,6 @@
     "type": "town",
     "population": 3840,
     "population_year": 2020,
-    "wikiDataId": null
+    "wikiDataId": "Q1009920"
   }
 ]

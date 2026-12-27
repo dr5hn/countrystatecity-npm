@@ -1,7 +1,24 @@
 [
   {
-    "id": 38596,
+    "id": 219613,
     "name": "Asosa",
+    "state_id": 9,
+    "state_code": "BE",
+    "country_id": 70,
+    "country_code": "ET",
+    "latitude": "10.06667000",
+    "longitude": "34.53333000",
+    "native": "አሶሳ",
+    "timezone": "Africa/Addis_Ababa",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q532102"
+  },
+  {
+    "id": 38596,
+    "name": "Asosa (woreda)",
     "state_id": 9,
     "state_code": "BE",
     "country_id": 70,
@@ -62,7 +79,7 @@
     "native": "ክምር",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q742955"

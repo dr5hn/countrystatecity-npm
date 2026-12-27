@@ -216,8 +216,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "village",
-    "population": 11731,
-    "population_year": null,
+    "population": 4810,
+    "population_year": 2021,
     "wikiDataId": "Q5188314"
   },
   {
@@ -334,7 +334,7 @@
     "native": "Glusburn",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 7425,
     "population_year": null,
     "wikiDataId": "Q3298774"
@@ -680,6 +680,23 @@
     "wikiDataId": "Q920381"
   },
   {
+    "id": 209036,
+    "name": "Norton-on-Derwent",
+    "state_id": 2522,
+    "state_code": "NYK",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.13200000",
+    "longitude": "-0.78300000",
+    "native": "Norton-on-Derwent",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": 8184,
+    "population_year": 2021,
+    "wikiDataId": "Q2054729"
+  },
+  {
     "id": 50850,
     "name": "Pannal",
     "state_id": 2522,
@@ -980,7 +997,7 @@
     "native": "Stainburn",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1666,
     "population_year": null,
     "wikiDataId": "Q6419232"
@@ -1048,7 +1065,7 @@
     "native": "Thornton Dale",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1759,
     "population_year": null,
     "wikiDataId": "Q2422014"

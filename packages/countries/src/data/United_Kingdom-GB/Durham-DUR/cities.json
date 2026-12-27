@@ -82,7 +82,7 @@
     "type": "city",
     "population": 3884,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q9178231"
   },
   {
     "id": 48661,
@@ -99,7 +99,24 @@
     "type": "section",
     "population": 9566,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q4956730"
+  },
+  {
+    "id": 216203,
+    "name": "Brandon and Byshottles",
+    "state_id": 2406,
+    "state_code": "DUR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.76420000",
+    "longitude": "-1.65222000",
+    "native": "Brandon and Byshottles",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 19888,
+    "population_year": 2021,
+    "wikiDataId": "Q4957161"
   },
   {
     "id": 48779,
@@ -164,7 +181,7 @@
     "native": "Cockfield",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1350,
     "population_year": 2021,
     "wikiDataId": "Q2104665"
@@ -187,6 +204,23 @@
     "wikiDataId": "Q2080364"
   },
   {
+    "id": 209005,
+    "name": "Cornforth",
+    "state_id": 2406,
+    "state_code": "DUR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.70288056",
+    "longitude": "-1.51551111",
+    "native": "Cornforth",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 2425,
+    "population_year": 2021,
+    "wikiDataId": "Q2294753"
+  },
+  {
     "id": 49119,
     "name": "Coundon",
     "state_id": 2406,
@@ -198,7 +232,7 @@
     "native": "Coundon",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3256,
     "population_year": null,
     "wikiDataId": "Q11691577"
@@ -334,7 +368,7 @@
     "native": "Gainford",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1130,
     "population_year": 2021,
     "wikiDataId": "Q2298952"
@@ -385,7 +419,7 @@
     "native": "High Etherley",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2119,
     "population_year": null,
     "wikiDataId": "Q965244"
@@ -408,6 +442,23 @@
     "wikiDataId": "Q5945974"
   },
   {
+    "id": 209052,
+    "name": "Ingleton",
+    "state_id": 2406,
+    "state_code": "DUR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.57870000",
+    "longitude": "-1.73000000",
+    "native": "Ingleton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 420,
+    "population_year": 2021,
+    "wikiDataId": "Q6032672"
+  },
+  {
     "id": 50107,
     "name": "Kelloe",
     "state_id": 2406,
@@ -419,7 +470,7 @@
     "native": "Kelloe",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1435,
     "population_year": 2021,
     "wikiDataId": "Q11738673"
@@ -470,7 +521,7 @@
     "native": "Low Etherley",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1929,
     "population_year": null,
     "wikiDataId": "Q6692857"
@@ -623,7 +674,7 @@
     "native": "Sherburn Hill",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1202,
     "population_year": null,
     "wikiDataId": "Q7494763"
@@ -726,8 +777,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 21938,
-    "population_year": null,
+    "population": 33320,
+    "population_year": 2021,
     "wikiDataId": "Q924360"
   },
   {
@@ -793,7 +844,7 @@
     "native": "Tow Law",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1795,
     "population_year": 2021,
     "wikiDataId": "Q1613455"
@@ -861,7 +912,7 @@
     "native": "West Cornforth",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2501,
     "population_year": null,
     "wikiDataId": "Q7984873"

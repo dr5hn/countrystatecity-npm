@@ -306,6 +306,40 @@
     "wikiDataId": "Q256782"
   },
   {
+    "id": 206297,
+    "name": "Busko-Zdrój",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.46666667",
+    "longitude": "20.71666667",
+    "native": "Busko-Zdrój",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "municipality",
+    "population": 29985,
+    "population_year": 2026,
+    "wikiDataId": "Q553526"
+  },
+  {
+    "id": 206298,
+    "name": "Chęciny",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.80277778",
+    "longitude": "20.46722222",
+    "native": "Chęciny",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "municipality",
+    "population": 14678,
+    "population_year": 2026,
+    "wikiDataId": "Q553434"
+  },
+  {
     "id": 86073,
     "name": "Chęciny",
     "state_id": 1630,
@@ -338,6 +372,23 @@
     "population": 3271,
     "population_year": 2026,
     "wikiDataId": "Q991973"
+  },
+  {
+    "id": 206299,
+    "name": "Chmielnik",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.61166667",
+    "longitude": "20.74972222",
+    "native": "Chmielnik",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "municipality",
+    "population": 10488,
+    "population_year": 2026,
+    "wikiDataId": "Q553644"
   },
   {
     "id": 88754,
@@ -406,6 +457,23 @@
     "population": 338,
     "population_year": 2021,
     "wikiDataId": "Q2030001"
+  },
+  {
+    "id": 206300,
+    "name": "Daleszyce",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.80361111",
+    "longitude": "20.80750000",
+    "native": "Daleszyce",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "municipality",
+    "population": 16342,
+    "population_year": 2026,
+    "wikiDataId": "Q555561"
   },
   {
     "id": 86154,
@@ -491,6 +559,23 @@
     "population": 801,
     "population_year": 2026,
     "wikiDataId": "Q571185"
+  },
+  {
+    "id": 206301,
+    "name": "Działoszyce",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.36666667",
+    "longitude": "20.35000000",
+    "native": "Działoszyce",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "municipality",
+    "population": 4368,
+    "population_year": 2026,
+    "wikiDataId": "Q554342"
   },
   {
     "id": 86268,
@@ -1530,23 +1615,6 @@
     "wikiDataId": "Q2778284"
   },
   {
-    "id": 202636,
-    "name": "Moskorzew",
-    "state_id": 1630,
-    "state_code": "26",
-    "country_id": 176,
-    "country_code": "PL",
-    "latitude": "50.64638889",
-    "longitude": "19.93055556",
-    "native": "Moskorzew",
-    "timezone": "Europe/Warsaw",
-    "translations": {},
-    "type": "village",
-    "population": null,
-    "population_year": null,
-    "wikiDataId": "Q3080233"
-  },
-  {
     "id": 173137,
     "name": "Moskorzew",
     "state_id": 1630,
@@ -1562,6 +1630,23 @@
     "population": 2460,
     "population_year": 2026,
     "wikiDataId": "Q553685"
+  },
+  {
+    "id": 202636,
+    "name": "Moskorzew",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.64638889",
+    "longitude": "19.93055556",
+    "native": "Moskorzew",
+    "timezone": "Europe/Warsaw",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3080233"
   },
   {
     "id": 87132,
@@ -1864,9 +1949,9 @@
     "native": "Osiedle-Nowiny",
     "timezone": "Europe/Warsaw",
     "translations": {},
-    "type": "adm3",
-    "population": 2492,
-    "population_year": null,
+    "type": "village",
+    "population": 2091,
+    "population_year": 2021,
     "wikiDataId": "Q3357232"
   },
   {
