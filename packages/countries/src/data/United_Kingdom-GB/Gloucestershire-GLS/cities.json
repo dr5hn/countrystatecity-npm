@@ -28,7 +28,7 @@
     "native": "Barnwood",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 2500,
     "population_year": null,
     "wikiDataId": "Q4862033"
@@ -133,7 +133,7 @@
     "type": "city",
     "population": 1554,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q24654398"
   },
   {
     "id": 48911,
@@ -182,8 +182,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 116447,
-    "population_year": null,
+    "population": 115940,
+    "population_year": 2021,
     "wikiDataId": "Q206988"
   },
   {
@@ -284,8 +284,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 10371,
-    "population_year": null,
+    "population": 9275,
+    "population_year": 2021,
     "wikiDataId": "Q747798"
   },
   {
@@ -442,6 +442,23 @@
     "wikiDataId": "Q5945609"
   },
   {
+    "id": 209050,
+    "name": "Kingswood",
+    "state_id": 2373,
+    "state_code": "GLS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.62620000",
+    "longitude": "-2.36626000",
+    "native": "Kingswood",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1612,
+    "population_year": 2021,
+    "wikiDataId": "Q1611353"
+  },
+  {
     "id": 50265,
     "name": "Lechlade",
     "state_id": 2373,
@@ -453,7 +470,7 @@
     "native": "Lechlade",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 2469,
     "population_year": null,
     "wikiDataId": "Q939609"
@@ -726,8 +743,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 7481,
-    "population_year": null,
+    "population": 7711,
+    "population_year": 2021,
     "wikiDataId": "Q669805"
   },
   {
@@ -828,7 +845,7 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "city",
-    "population": 0,
+    "population": null,
     "population_year": null,
     "wikiDataId": null
   },

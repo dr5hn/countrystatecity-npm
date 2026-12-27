@@ -96,7 +96,7 @@
     "native": "Chapel Allerton",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 18206,
     "population_year": null,
     "wikiDataId": "Q2393670"
@@ -221,6 +221,23 @@
     "wikiDataId": "Q2562575"
   },
   {
+    "id": 50268,
+    "name": "Ledsham",
+    "state_id": 2503,
+    "state_code": "LDS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.76322000",
+    "longitude": "-1.30857000",
+    "native": "Ledsham",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "adm3",
+    "population": 167,
+    "population_year": null,
+    "wikiDataId": "Q3423814"
+  },
+  {
     "id": 50270,
     "name": "Leeds",
     "state_id": 2503,
@@ -249,7 +266,7 @@
     "native": "Lofthouse",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 23458,
     "population_year": null,
     "wikiDataId": "Q3836404"
@@ -267,8 +284,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "adm3",
-    "population": 57385,
-    "population_year": null,
+    "population": 35776,
+    "population_year": 2021,
     "wikiDataId": "Q1021179"
   },
   {

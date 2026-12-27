@@ -14,7 +14,7 @@
     "type": "city",
     "population": 19433,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q2220767"
   },
   {
     "id": 49295,
@@ -45,7 +45,7 @@
     "native": "Hook",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 18973,
     "population_year": null,
     "wikiDataId": "Q15224991"
@@ -63,8 +63,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "adm3",
-    "population": 10001,
-    "population_year": null,
+    "population": 163883,
+    "population_year": 2011,
     "wikiDataId": "Q2321706"
   },
   {
@@ -85,6 +85,23 @@
     "wikiDataId": "Q3054629"
   },
   {
+    "id": 223111,
+    "name": "Norbiton",
+    "state_id": 2481,
+    "state_code": "KTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.41187000",
+    "longitude": "-0.28423000",
+    "native": "Norbiton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q7050427"
+  },
+  {
     "id": 51514,
     "name": "Surbiton",
     "state_id": 2481,
@@ -99,7 +116,24 @@
     "type": "city",
     "population": 45132,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q2453259"
+  },
+  {
+    "id": 223101,
+    "name": "Tolworth",
+    "state_id": 2481,
+    "state_code": "KTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.38044000",
+    "longitude": "-0.28141000",
+    "native": "Tolworth",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2144907"
   },
   {
     "id": 51985,

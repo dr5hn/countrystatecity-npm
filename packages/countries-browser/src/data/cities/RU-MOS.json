@@ -11,7 +11,7 @@
     "native": "Алабушево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3170,
     "population_year": null,
     "wikiDataId": "Q31877035"
@@ -181,7 +181,7 @@
     "native": "Автополигон",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1194,
     "population_year": null,
     "wikiDataId": "Q31893962"
@@ -266,7 +266,7 @@
     "native": "Барвиха",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4093,
     "population_year": null,
     "wikiDataId": "Q4078091"
@@ -374,6 +374,23 @@
     "wikiDataId": "Q31917902"
   },
   {
+    "id": 221904,
+    "name": "Bogorodskoye, Moscow Oblast",
+    "state_id": 1882,
+    "state_code": "MOS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "56.49638889",
+    "longitude": "38.18500000",
+    "native": "Богородское",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1967539"
+  },
+  {
     "id": 97988,
     "name": "Bol'shiye Vyazëmy",
     "state_id": 1882,
@@ -402,7 +419,7 @@
     "native": "Большое Грызлово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1328,
     "population_year": null,
     "wikiDataId": "Q31918357"
@@ -423,6 +440,23 @@
     "population": 10133,
     "population_year": null,
     "wikiDataId": "Q4091084"
+  },
+  {
+    "id": 220442,
+    "name": "Bolshiye Dvory",
+    "state_id": 1882,
+    "state_code": "MOS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "55.81416667",
+    "longitude": "38.64611111",
+    "native": "Большие Дворы",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3641687"
   },
   {
     "id": 98053,
@@ -623,7 +657,7 @@
     "native": "Чупряково",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2107,
     "population_year": null,
     "wikiDataId": "Q34794111"
@@ -640,7 +674,7 @@
     "native": "Данки",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "locality",
     "population": 1130,
     "population_year": null,
     "wikiDataId": "Q34800327"
@@ -674,7 +708,7 @@
     "native": "Деденево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 5796,
     "population_year": null,
     "wikiDataId": "Q34801045"
@@ -862,8 +896,8 @@
     "timezone": "Europe/Moscow",
     "translations": {},
     "type": "city",
-    "population": 5972,
-    "population_year": null,
+    "population": 75176,
+    "population_year": 2015,
     "wikiDataId": "Q135466"
   },
   {
@@ -1031,7 +1065,7 @@
     "native": "Фряново",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 12437,
     "population_year": null,
     "wikiDataId": "Q37785299"
@@ -1133,7 +1167,7 @@
     "native": "Горшково",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2386,
     "population_year": null,
     "wikiDataId": null
@@ -1150,10 +1184,10 @@
     "native": "Гребнево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1161,
     "population_year": null,
-    "wikiDataId": "Q4148340"
+    "wikiDataId": "Q18773466"
   },
   {
     "id": 98625,
@@ -1184,7 +1218,7 @@
     "native": "Икша",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 3796,
     "population_year": null,
     "wikiDataId": "Q37807425"
@@ -1218,7 +1252,7 @@
     "native": "Ильинский погост",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4000,
     "population_year": null,
     "wikiDataId": "Q4118068"
@@ -1326,6 +1360,23 @@
     "wikiDataId": "Q141538"
   },
   {
+    "id": 220457,
+    "name": "Izmaylovo",
+    "state_id": 1882,
+    "state_code": "MOS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "55.56176667",
+    "longitude": "37.64815000",
+    "native": "Измайлово",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4198633"
+  },
+  {
     "id": 98763,
     "name": "Kabanovo",
     "state_id": 1882,
@@ -1337,7 +1388,7 @@
     "native": "Кабаново",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 23414,
     "population_year": null,
     "wikiDataId": "Q37816702"
@@ -1354,7 +1405,7 @@
     "native": "Каринское",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1643,
     "population_year": null,
     "wikiDataId": "Q37824432"
@@ -1865,8 +1916,8 @@
     "timezone": "Europe/Moscow",
     "translations": {},
     "type": "city",
-    "population": 3374,
-    "population_year": null,
+    "population": 39273,
+    "population_year": 2015,
     "wikiDataId": "Q155615"
   },
   {
@@ -1898,7 +1949,7 @@
     "native": "Кривцово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2063,
     "population_year": null,
     "wikiDataId": null
@@ -2051,7 +2102,7 @@
     "native": "Лесные Поляны",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4053,
     "population_year": null,
     "wikiDataId": "Q16021689"
@@ -2170,7 +2221,7 @@
     "native": "Ложки",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2141,
     "population_year": null,
     "wikiDataId": "Q35719886"
@@ -2374,10 +2425,27 @@
     "native": "Марфино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
-    "population": 3268,
+    "type": "village",
+    "population": null,
     "population_year": null,
     "wikiDataId": "Q35724663"
+  },
+  {
+    "id": 220431,
+    "name": "Marfino, Mytishchinsky District, Moscow Oblast",
+    "state_id": 1882,
+    "state_code": "MOS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "56.07388889",
+    "longitude": "37.55888889",
+    "native": "Марфино",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4283036"
   },
   {
     "id": 99847,
@@ -2391,7 +2459,7 @@
     "native": "Медвежьи Озёра",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2278,
     "population_year": null,
     "wikiDataId": "Q35727526"
@@ -2527,7 +2595,7 @@
     "native": "Монино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 20485,
     "population_year": null,
     "wikiDataId": "Q1944828"
@@ -2561,10 +2629,10 @@
     "native": "Мураново",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 6500,
     "population_year": null,
-    "wikiDataId": "Q4163696"
+    "wikiDataId": "Q19820590"
   },
   {
     "id": 100034,
@@ -2646,7 +2714,7 @@
     "native": "Назарьево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2500,
     "population_year": null,
     "wikiDataId": null
@@ -2663,10 +2731,10 @@
     "native": "Некрасовский",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": null,
     "population_year": null,
-    "wikiDataId": "Q37895136"
+    "wikiDataId": "Q1103884"
   },
   {
     "id": 100102,
@@ -2680,7 +2748,7 @@
     "native": "Немчиновка",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4938,
     "population_year": null,
     "wikiDataId": "Q4317064"
@@ -2697,7 +2765,7 @@
     "native": "Николина Гора",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 7046,
     "population_year": null,
     "wikiDataId": null
@@ -2782,7 +2850,7 @@
     "native": "Новоивановское",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 5885,
     "population_year": null,
     "wikiDataId": null
@@ -2833,7 +2901,7 @@
     "native": "Новосиньково",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 8073,
     "population_year": null,
     "wikiDataId": "Q2946796"
@@ -2901,7 +2969,7 @@
     "native": "Оболенск",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 5264,
     "population_year": null,
     "wikiDataId": "Q3880611"
@@ -2918,7 +2986,7 @@
     "native": "Обухово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 10616,
     "population_year": null,
     "wikiDataId": "Q2013238"
@@ -2986,7 +3054,7 @@
     "native": "Ольявидово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1026,
     "population_year": null,
     "wikiDataId": null
@@ -3037,7 +3105,7 @@
     "native": "Орудьево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1334,
     "population_year": null,
     "wikiDataId": "Q37903819"
@@ -3326,7 +3394,7 @@
     "native": "Подосинки",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1564,
     "population_year": null,
     "wikiDataId": "Q16321348"
@@ -3428,7 +3496,7 @@
     "native": "Пролетарский",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4069,
     "population_year": null,
     "wikiDataId": "Q37958785"
@@ -3700,7 +3768,7 @@
     "native": "Рогачево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3379,
     "population_year": null,
     "wikiDataId": "Q37958577"
@@ -3785,7 +3853,7 @@
     "native": "Рыбное",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1765,
     "population_year": null,
     "wikiDataId": "Q37969441"
@@ -3836,7 +3904,7 @@
     "native": "Савинская",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1587,
     "population_year": null,
     "wikiDataId": null
@@ -3853,7 +3921,7 @@
     "native": "Саввинская слобода",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1239,
     "population_year": null,
     "wikiDataId": null
@@ -4227,7 +4295,7 @@
     "native": "Сколково",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1500,
     "population_year": null,
     "wikiDataId": "Q1020388"
@@ -4329,7 +4397,7 @@
     "native": "Спас-Заулок",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1553,
     "population_year": null,
     "wikiDataId": null
@@ -4380,7 +4448,7 @@
     "native": "Стромынь",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 6593,
     "population_year": null,
     "wikiDataId": null
@@ -4448,7 +4516,7 @@
     "native": "Свердловский",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 5636,
     "population_year": null,
     "wikiDataId": null
@@ -4465,10 +4533,27 @@
     "native": "Сычево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3000,
     "population_year": null,
     "wikiDataId": null
+  },
+  {
+    "id": 220423,
+    "name": "Sychyovo",
+    "state_id": 1882,
+    "state_code": "MOS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "55.95750000",
+    "longitude": "36.22666667",
+    "native": "Сычёво",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3979218"
   },
   {
     "id": 101750,
@@ -4516,7 +4601,7 @@
     "native": "Тарасовка",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2807,
     "population_year": null,
     "wikiDataId": null
@@ -4669,7 +4754,7 @@
     "native": "Вербилки",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 6708,
     "population_year": null,
     "wikiDataId": "Q37955659"
@@ -4690,6 +4775,40 @@
     "population": 4916,
     "population_year": null,
     "wikiDataId": "Q132981"
+  },
+  {
+    "id": 220420,
+    "name": "Vereya, Orekhovo-Zuyevsky Urban Okrug",
+    "state_id": 1882,
+    "state_code": "MOS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "55.77289444",
+    "longitude": "39.09833889",
+    "native": "Верея",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4107792"
+  },
+  {
+    "id": 220421,
+    "name": "Vereya, Ramensky Municipal Okrug",
+    "state_id": 1882,
+    "state_code": "MOS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "55.61389167",
+    "longitude": "38.03943889",
+    "native": "Верея",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q18770031"
   },
   {
     "id": 102302,
@@ -4754,7 +4873,7 @@
     "native": "ВНИИССОК",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 7876,
     "population_year": null,
     "wikiDataId": null
@@ -4771,7 +4890,7 @@
     "native": "Володарского",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3500,
     "population_year": null,
     "wikiDataId": "Q37955177"
@@ -4890,7 +5009,7 @@
     "native": "Яковлевское",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4330,
     "population_year": null,
     "wikiDataId": null
@@ -4924,7 +5043,7 @@
     "native": "Ямкино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1766,
     "population_year": null,
     "wikiDataId": null
@@ -4975,7 +5094,7 @@
     "native": "Ельдигино",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2100,
     "population_year": null,
     "wikiDataId": null
@@ -5009,7 +5128,7 @@
     "native": "Ершово",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 9367,
     "population_year": null,
     "wikiDataId": "Q33523459"
@@ -5060,7 +5179,7 @@
     "native": "Запрудня",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 15172,
     "population_year": null,
     "wikiDataId": "Q1001865"
@@ -5145,7 +5264,7 @@
     "native": "Жаворонки",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2899,
     "population_year": null,
     "wikiDataId": "Q4177764"
@@ -5196,7 +5315,7 @@
     "native": "Житнево",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3193,
     "population_year": null,
     "wikiDataId": null
@@ -5213,7 +5332,7 @@
     "native": "Жуковка",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2647,
     "population_year": null,
     "wikiDataId": "Q16652383"

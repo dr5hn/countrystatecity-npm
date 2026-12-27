@@ -29,8 +29,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "section",
-    "population": 329100,
-    "population_year": null,
+    "population": 311260,
+    "population_year": 2011,
     "wikiDataId": null
   },
   {
@@ -45,7 +45,7 @@
     "native": "Greenford",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 46787,
     "population_year": null,
     "wikiDataId": "Q83475"
@@ -82,6 +82,23 @@
     "type": "city",
     "population": 70000,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q83434"
+  },
+  {
+    "id": 223106,
+    "name": "West Ealing",
+    "state_id": 2532,
+    "state_code": "EAL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.51355000",
+    "longitude": "-0.32290000",
+    "native": "West Ealing",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q83295"
   }
 ]

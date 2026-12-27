@@ -17,6 +17,23 @@
     "wikiDataId": "Q1013528"
   },
   {
+    "id": 223083,
+    "name": "Cranford",
+    "state_id": 2380,
+    "state_code": "HNS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.47695000",
+    "longitude": "-0.41345000",
+    "native": "Cranford",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5182098"
+  },
+  {
     "id": 49540,
     "name": "Feltham",
     "state_id": 2380,
@@ -31,7 +48,41 @@
     "type": "city",
     "population": 24325,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q2545812"
+  },
+  {
+    "id": 223070,
+    "name": "Hanworth",
+    "state_id": 2380,
+    "state_code": "HNS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.43333000",
+    "longitude": "-0.38333000",
+    "native": "Hanworth",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2660578"
+  },
+  {
+    "id": 223065,
+    "name": "Heston",
+    "state_id": 2380,
+    "state_code": "HNS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.48363000",
+    "longitude": "-0.37577000",
+    "native": "Heston",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2571386"
   },
   {
     "id": 50009,
@@ -46,8 +97,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "adm3",
-    "population": 66292,
-    "population_year": null,
+    "population": 254250,
+    "population_year": 2011,
     "wikiDataId": "Q2022317"
   },
   {
@@ -66,5 +117,22 @@
     "population": 20500,
     "population_year": null,
     "wikiDataId": "Q2432955"
+  },
+  {
+    "id": 223109,
+    "name": "Osterley",
+    "state_id": 2380,
+    "state_code": "HNS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.48026000",
+    "longitude": "-0.35401000",
+    "native": "Osterley",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2137632"
   }
 ]

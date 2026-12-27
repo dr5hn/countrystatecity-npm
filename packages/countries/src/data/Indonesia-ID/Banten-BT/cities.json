@@ -1,5 +1,22 @@
 [
   {
+    "id": 56257,
+    "name": "Cilegon",
+    "state_id": 1810,
+    "state_code": "BT",
+    "country_id": 102,
+    "country_code": "ID",
+    "latitude": "-6.01666667",
+    "longitude": "106.01666667",
+    "native": "Cilegon",
+    "timezone": "Asia/Jakarta",
+    "translations": {},
+    "type": "city",
+    "population": 450271,
+    "population_year": 2020,
+    "wikiDataId": "Q10124"
+  },
+  {
     "id": 166812,
     "name": "Ciruas",
     "state_id": 1810,
@@ -15,57 +32,6 @@
     "population": null,
     "population_year": null,
     "wikiDataId": null
-  },
-  {
-    "id": 56257,
-    "name": "Kota Cilegon",
-    "state_id": 1810,
-    "state_code": "BT",
-    "country_id": 102,
-    "country_code": "ID",
-    "latitude": "-6.01666667",
-    "longitude": "106.01666667",
-    "native": "Kota Cilegon",
-    "timezone": "Asia/Jakarta",
-    "translations": {},
-    "type": "city",
-    "population": null,
-    "population_year": null,
-    "wikiDataId": "Q10124"
-  },
-  {
-    "id": 56969,
-    "name": "Kota Serang",
-    "state_id": 1810,
-    "state_code": "BT",
-    "country_id": 102,
-    "country_code": "ID",
-    "latitude": "-6.11528000",
-    "longitude": "106.15417000",
-    "native": "Kota Serang",
-    "timezone": "Asia/Jakarta",
-    "translations": {},
-    "type": "city",
-    "population": 692101,
-    "population_year": null,
-    "wikiDataId": "Q10126"
-  },
-  {
-    "id": 56996,
-    "name": "Kota Tangerang Selatan",
-    "state_id": 1810,
-    "state_code": "BT",
-    "country_id": 102,
-    "country_code": "ID",
-    "latitude": "-6.28862000",
-    "longitude": "106.71789000",
-    "native": "Kota Tangerang Selatan",
-    "timezone": "Asia/Jakarta",
-    "translations": {},
-    "type": "city",
-    "population": 1404785,
-    "population_year": null,
-    "wikiDataId": "Q10128"
   },
   {
     "id": 56905,
@@ -99,7 +65,7 @@
     "type": "town",
     "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q26732595"
   },
   {
     "id": 166729,
@@ -116,7 +82,24 @@
     "type": "town",
     "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q25249479"
+  },
+  {
+    "id": 56969,
+    "name": "Serang",
+    "state_id": 1810,
+    "state_code": "BT",
+    "country_id": 102,
+    "country_code": "ID",
+    "latitude": "-6.11528000",
+    "longitude": "106.15417000",
+    "native": "Serang",
+    "timezone": "Asia/Jakarta",
+    "translations": {},
+    "type": "city",
+    "population": 692101,
+    "population_year": null,
+    "wikiDataId": "Q10126"
   },
   {
     "id": 56971,
@@ -134,6 +117,23 @@
     "population": 80193,
     "population_year": null,
     "wikiDataId": "Q24838071"
+  },
+  {
+    "id": 56996,
+    "name": "South Tangerang",
+    "state_id": 1810,
+    "state_code": "BT",
+    "country_id": 102,
+    "country_code": "ID",
+    "latitude": "-6.28862000",
+    "longitude": "106.71789000",
+    "native": "Tangerang Selatan",
+    "timezone": "Asia/Jakarta",
+    "translations": {},
+    "type": "city",
+    "population": 1404785,
+    "population_year": null,
+    "wikiDataId": "Q10128"
   },
   {
     "id": 57014,

@@ -1,7 +1,24 @@
 [
   {
+    "id": 222695,
+    "name": "Akiōta",
+    "state_id": 828,
+    "state_code": "34",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.57650000",
+    "longitude": "132.22758333",
+    "native": "安芸太田町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 5740,
+    "population_year": 2020,
+    "wikiDataId": "Q1204574"
+  },
+  {
     "id": 63230,
-    "name": "Aki-takata Shi",
+    "name": "Akitakata",
     "state_id": 828,
     "state_code": "34",
     "country_id": 109,
@@ -18,7 +35,7 @@
   },
   {
     "id": 63335,
-    "name": "Etajima-shi",
+    "name": "Etajima",
     "state_id": 828,
     "state_code": "34",
     "country_id": 109,
@@ -35,7 +52,7 @@
   },
   {
     "id": 63337,
-    "name": "Fuchū-shi",
+    "name": "Fuchū",
     "state_id": 828,
     "state_code": "34",
     "country_id": 109,
@@ -62,10 +79,10 @@
     "native": "府中町",
     "timezone": "Asia/Tokyo",
     "translations": {},
-    "type": "adm2",
-    "population": 50746,
-    "population_year": null,
-    "wikiDataId": "Q1204737"
+    "type": "section",
+    "population": 2091,
+    "population_year": 2025,
+    "wikiDataId": null
   },
   {
     "id": 63373,
@@ -76,7 +93,7 @@
     "country_code": "JP",
     "latitude": "34.48333000",
     "longitude": "133.36667000",
-    "native": "福山",
+    "native": "福山市",
     "timezone": "Asia/Tokyo",
     "translations": {},
     "type": "city",
@@ -103,7 +120,7 @@
   },
   {
     "id": 63459,
-    "name": "Higashihiroshima Shi",
+    "name": "Higashihiroshima",
     "state_id": 828,
     "state_code": "34",
     "country_id": 109,
@@ -150,7 +167,24 @@
     "type": "city",
     "population": 26141,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q432039"
+  },
+  {
+    "id": 222467,
+    "name": "Jinsekikōgen",
+    "state_id": 828,
+    "state_code": "34",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.70366667",
+    "longitude": "133.24780556",
+    "native": "神石高原町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 8250,
+    "population_year": 2020,
+    "wikiDataId": "Q1352479"
   },
   {
     "id": 63712,
@@ -167,7 +201,41 @@
     "type": "city",
     "population": 40766,
     "population_year": null,
+    "wikiDataId": "Q49356043"
+  },
+  {
+    "id": 213589,
+    "name": "Kobatake",
+    "state_id": 828,
+    "state_code": "34",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.70581000",
+    "longitude": "133.25035000",
+    "native": "小畠",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 872,
+    "population_year": 2020,
     "wikiDataId": null
+  },
+  {
+    "id": 220344,
+    "name": "Kumano",
+    "state_id": 828,
+    "state_code": "34",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.33284000",
+    "longitude": "132.56967000",
+    "native": "熊野町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 22834,
+    "population_year": 2020,
+    "wikiDataId": "Q1204741"
   },
   {
     "id": 63868,
@@ -252,7 +320,7 @@
     "type": "city",
     "population": 26190,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q49371944"
   },
   {
     "id": 64212,
@@ -289,6 +357,23 @@
     "wikiDataId": "Q386250"
   },
   {
+    "id": 213551,
+    "name": "Saka",
+    "state_id": 828,
+    "state_code": "34",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.34122222",
+    "longitude": "132.51361111",
+    "native": "坂町",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "town",
+    "population": 12582,
+    "population_year": 2020,
+    "wikiDataId": "Q1351062"
+  },
+  {
     "id": 64347,
     "name": "Shin’ichi",
     "state_id": 828,
@@ -303,7 +388,7 @@
     "type": "city",
     "population": 21030,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q11502125"
   },
   {
     "id": 64368,
@@ -338,5 +423,22 @@
     "population": 23993,
     "population_year": 2020,
     "wikiDataId": "Q200500"
+  },
+  {
+    "id": 220348,
+    "name": "Togochi",
+    "state_id": 828,
+    "state_code": "34",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.56667000",
+    "longitude": "132.23333000",
+    "native": "大字戸河内",
+    "timezone": "Asia/Tokyo",
+    "translations": {},
+    "type": "section",
+    "population": 398,
+    "population_year": 2020,
+    "wikiDataId": null
   }
 ]

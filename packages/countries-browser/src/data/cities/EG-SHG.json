@@ -68,6 +68,23 @@
     "wikiDataId": "Q3645531"
   },
   {
+    "id": 215813,
+    "name": "Dar El Salam",
+    "state_id": 3226,
+    "state_code": "SHG",
+    "country_id": 65,
+    "country_code": "EG",
+    "latitude": "26.27845000",
+    "longitude": "32.05608000",
+    "native": "دار السلام",
+    "timezone": "Africa/Cairo",
+    "translations": {},
+    "type": "city",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4166337"
+  },
+  {
     "id": 31824,
     "name": "Girga",
     "state_id": 3226,
@@ -116,7 +133,7 @@
     "type": "city",
     "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q22930487"
   },
   {
     "id": 31839,
@@ -133,7 +150,7 @@
     "type": "adm1",
     "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q22932864"
   },
   {
     "id": 164660,
@@ -167,7 +184,7 @@
     "type": "adm1",
     "population": 266944,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q388108"
   },
   {
     "id": 31875,
@@ -202,5 +219,22 @@
     "population": 101130,
     "population_year": null,
     "wikiDataId": "Q2511670"
+  },
+  {
+    "id": 219805,
+    "name": "Tunis",
+    "state_id": 3226,
+    "state_code": "SHG",
+    "country_id": 65,
+    "country_code": "EG",
+    "latitude": "26.61238000",
+    "longitude": "31.68748000",
+    "native": "تونس",
+    "timezone": "Africa/Cairo",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q12203526"
   }
 ]

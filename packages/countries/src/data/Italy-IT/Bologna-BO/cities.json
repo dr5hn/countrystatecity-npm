@@ -675,7 +675,7 @@
     "timezone": "Europe/Rome",
     "translations": {},
     "type": "city",
-    "population": 2056,
+    "population": null,
     "population_year": null,
     "wikiDataId": "Q18439319"
   },
@@ -1698,6 +1698,23 @@
     "population": 1430,
     "population_year": 2021,
     "wikiDataId": "Q18438804"
+  },
+  {
+    "id": 203877,
+    "name": "Villanova",
+    "state_id": 5627,
+    "state_code": "BO",
+    "country_id": 107,
+    "country_code": "IT",
+    "latitude": "44.49506789",
+    "longitude": "11.42359904",
+    "native": "Villanova",
+    "timezone": "Europe/Rome",
+    "translations": {},
+    "type": "locality",
+    "population": 2564,
+    "population_year": 2021,
+    "wikiDataId": "Q4012883"
   },
   {
     "id": 62267,

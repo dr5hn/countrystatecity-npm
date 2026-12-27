@@ -1,5 +1,22 @@
 [
   {
+    "id": 223098,
+    "name": "Kennington",
+    "state_id": 2396,
+    "state_code": "LBH",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.48130000",
+    "longitude": "-0.11970000",
+    "native": "Kennington",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q146696"
+  },
+  {
     "id": 50229,
     "name": "Lambeth",
     "state_id": 2396,
@@ -12,8 +29,25 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "section",
-    "population": 6000,
-    "population_year": null,
+    "population": 303086,
+    "population_year": 2011,
     "wikiDataId": null
+  },
+  {
+    "id": 223128,
+    "name": "Streatham",
+    "state_id": 2396,
+    "state_code": "LBH",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.42897000",
+    "longitude": "-0.13184000",
+    "native": "Streatham",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q146667"
   }
 ]

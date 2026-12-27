@@ -30,7 +30,7 @@
     "translations": {},
     "type": "adm3",
     "population": 17053,
-    "population_year": null,
+    "population_year": 2021,
     "wikiDataId": "Q2575062"
   },
   {
@@ -166,7 +166,7 @@
     "translations": {},
     "type": "adm3",
     "population": 57339,
-    "population_year": null,
+    "population_year": 2021,
     "wikiDataId": "Q990168"
   },
   {
@@ -221,6 +221,23 @@
     "wikiDataId": "Q965682"
   },
   {
+    "id": 223133,
+    "name": "Saltaire",
+    "state_id": 2529,
+    "state_code": "BRD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.83333000",
+    "longitude": "-1.78333000",
+    "native": null,
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q838920"
+  },
+  {
     "id": 51284,
     "name": "Shipley",
     "state_id": 2529,
@@ -233,8 +250,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "section",
-    "population": 28544,
-    "population_year": null,
+    "population": 28694,
+    "population_year": 2011,
     "wikiDataId": "Q1421532"
   },
   {
@@ -270,6 +287,23 @@
     "population": 5020,
     "population_year": 2021,
     "wikiDataId": "Q7605979"
+  },
+  {
+    "id": 209012,
+    "name": "Thornton",
+    "state_id": 2529,
+    "state_code": "BRD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.78980000",
+    "longitude": "-1.85040000",
+    "native": "Thornton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 5410,
+    "population_year": 2021,
+    "wikiDataId": "Q2406502"
   },
   {
     "id": 51912,

@@ -1547,6 +1547,23 @@
     "wikiDataId": null
   },
   {
+    "id": 204280,
+    "name": "Cedar Knolls",
+    "state_id": 1417,
+    "state_code": "NJ",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "40.81891100",
+    "longitude": "-74.45519400",
+    "native": "Cedar Knolls",
+    "timezone": "America/New_York",
+    "translations": {},
+    "type": "locality",
+    "population": 4082,
+    "population_year": 2020,
+    "wikiDataId": "Q3474875"
+  },
+  {
     "id": 113800,
     "name": "Chatham",
     "state_id": 1417,
@@ -1936,6 +1953,23 @@
     "population": 9957,
     "population_year": 2020,
     "wikiDataId": "Q1112176"
+  },
+  {
+    "id": 204318,
+    "name": "Columbus",
+    "state_id": 1417,
+    "state_code": "NJ",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "40.07261120",
+    "longitude": "-74.72071560",
+    "native": "Columbus",
+    "timezone": "America/New_York",
+    "translations": {},
+    "type": "locality",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5149981"
   },
   {
     "id": 193278,
@@ -4075,7 +4109,7 @@
     "timezone": "America/New_York",
     "translations": {},
     "type": "city",
-    "population": 11870,
+    "population": null,
     "population_year": null,
     "wikiDataId": null
   },
@@ -4214,6 +4248,23 @@
     "population": 12125,
     "population_year": 2020,
     "wikiDataId": "Q1082527"
+  },
+  {
+    "id": 204361,
+    "name": "Haskell",
+    "state_id": 1417,
+    "state_code": "NJ",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "41.02843040",
+    "longitude": "-74.29598230",
+    "native": "Haskell",
+    "timezone": "America/New_York",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q12833453"
   },
   {
     "id": 118170,
@@ -5064,6 +5115,40 @@
     "population": 1697,
     "population_year": 2020,
     "wikiDataId": "Q209220"
+  },
+  {
+    "id": 204281,
+    "name": "Lake Hiawatha",
+    "state_id": 1417,
+    "state_code": "NJ",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "40.88147100",
+    "longitude": "-74.38261200",
+    "native": "Lake Hiawatha",
+    "timezone": "America/New_York",
+    "translations": {},
+    "type": "locality",
+    "population": 10194,
+    "population_year": 2020,
+    "wikiDataId": "Q6476155"
+  },
+  {
+    "id": 204282,
+    "name": "Lake Hopatcong",
+    "state_id": 1417,
+    "state_code": "NJ",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "40.95956200",
+    "longitude": "-74.60950700",
+    "native": "Lake Hopatcong",
+    "timezone": "America/New_York",
+    "translations": {},
+    "type": "locality",
+    "population": 10232,
+    "population_year": 2020,
+    "wikiDataId": "Q104586088"
   },
   {
     "id": 119944,
@@ -6676,7 +6761,7 @@
     "timezone": "America/New_York",
     "translations": {},
     "type": "city",
-    "population": 819,
+    "population": null,
     "population_year": null,
     "wikiDataId": "Q367289"
   },
@@ -7764,8 +7849,8 @@
     "timezone": "America/New_York",
     "translations": {},
     "type": "locality",
-    "population": 1517,
-    "population_year": null,
+    "population": 1297,
+    "population_year": 2020,
     "wikiDataId": "Q1085496"
   },
   {
@@ -9486,6 +9571,23 @@
     "wikiDataId": "Q964968"
   },
   {
+    "id": 204274,
+    "name": "Sewell",
+    "state_id": 1417,
+    "state_code": "NJ",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.76920300",
+    "longitude": "-75.14469700",
+    "native": "Sewell",
+    "timezone": "America/New_York",
+    "translations": {},
+    "type": "locality",
+    "population": 3346,
+    "population_year": 2020,
+    "wikiDataId": "Q5790286"
+  },
+  {
     "id": 193261,
     "name": "Shamong",
     "state_id": 1417,
@@ -10064,23 +10166,6 @@
     "wikiDataId": "Q107451786"
   },
   {
-    "id": 193396,
-    "name": "Springfield",
-    "state_id": 1417,
-    "state_code": "NJ",
-    "country_id": 233,
-    "country_code": "US",
-    "latitude": "40.69796600",
-    "longitude": "-74.33443600",
-    "native": "Springfield",
-    "timezone": "America/New_York",
-    "translations": {},
-    "type": "municipality",
-    "population": 17178,
-    "population_year": 2020,
-    "wikiDataId": "Q1086154"
-  },
-  {
     "id": 193263,
     "name": "Springfield",
     "state_id": 1417,
@@ -10096,6 +10181,23 @@
     "population": 3245,
     "population_year": 2020,
     "wikiDataId": "Q7581067"
+  },
+  {
+    "id": 193396,
+    "name": "Springfield",
+    "state_id": 1417,
+    "state_code": "NJ",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "40.69796600",
+    "longitude": "-74.33443600",
+    "native": "Springfield",
+    "timezone": "America/New_York",
+    "translations": {},
+    "type": "municipality",
+    "population": 17178,
+    "population_year": 2020,
+    "wikiDataId": "Q1086154"
   },
   {
     "id": 193368,
@@ -11541,6 +11643,23 @@
     "population": 7241,
     "population_year": 2020,
     "wikiDataId": null
+  },
+  {
+    "id": 204283,
+    "name": "Whippany",
+    "state_id": 1417,
+    "state_code": "NJ",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "40.82328100",
+    "longitude": "-74.41868600",
+    "native": "Whippany",
+    "timezone": "America/New_York",
+    "translations": {},
+    "type": "locality",
+    "population": 8863,
+    "population_year": 2020,
+    "wikiDataId": "Q1002645"
   },
   {
     "id": 193412,

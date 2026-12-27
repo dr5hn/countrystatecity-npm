@@ -1,5 +1,22 @@
 [
   {
+    "id": 223097,
+    "name": "Acton",
+    "state_id": 2407,
+    "state_code": "SHR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.45000000",
+    "longitude": "-3.01667000",
+    "native": "Acton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3811339"
+  },
+  {
     "id": 48204,
     "name": "Albrighton",
     "state_id": 2407,
@@ -317,7 +334,7 @@
     "native": null,
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q3877713"
@@ -420,8 +437,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "village",
-    "population": 1998,
-    "population_year": null,
+    "population": 1175,
+    "population_year": 2021,
     "wikiDataId": "Q3303748"
   },
   {
@@ -576,5 +593,22 @@
     "population": 9710,
     "population_year": null,
     "wikiDataId": "Q636627"
+  },
+  {
+    "id": 209003,
+    "name": "Whittington",
+    "state_id": 2407,
+    "state_code": "SHR",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.87400000",
+    "longitude": "-3.00300000",
+    "native": "Whittington",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 2840,
+    "population_year": 2021,
+    "wikiDataId": "Q3811275"
   }
 ]

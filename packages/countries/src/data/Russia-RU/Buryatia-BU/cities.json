@@ -255,6 +255,23 @@
     "wikiDataId": "Q1719561"
   },
   {
+    "id": 220456,
+    "name": "Kamensk",
+    "state_id": 1842,
+    "state_code": "BU",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "51.98388889",
+    "longitude": "106.58472222",
+    "native": "Каменск",
+    "timezone": "Asia/Irkutsk",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3740308"
+  },
+  {
     "id": 99000,
     "name": "Kholtoson",
     "state_id": 1842,
@@ -351,7 +368,7 @@
     "native": "Кудара-Сомон",
     "timezone": "Asia/Irkutsk",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1371,
     "population_year": null,
     "wikiDataId": "Q35704876"
@@ -657,10 +674,10 @@
     "native": "Орлик",
     "timezone": "Asia/Irkutsk",
     "translations": {},
-    "type": "adm2",
+    "type": "village",
     "population": 2008,
     "population_year": null,
-    "wikiDataId": "Q37903506"
+    "wikiDataId": "Q2795812"
   },
   {
     "id": 100651,
@@ -748,6 +765,23 @@
     "wikiDataId": "Q37963494"
   },
   {
+    "id": 220453,
+    "name": "Selenginsk",
+    "state_id": 1842,
+    "state_code": "BU",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "52.00000000",
+    "longitude": "106.86666667",
+    "native": "Селенгинск",
+    "timezone": "Asia/Irkutsk",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1016717"
+  },
+  {
     "id": 101152,
     "name": "Selenginskiy Rayon",
     "state_id": 1842,
@@ -776,7 +810,7 @@
     "native": "Северо-Байкальский район",
     "timezone": "Asia/Irkutsk",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q1418114"
@@ -805,8 +839,8 @@
     "state_code": "BU",
     "country_id": 182,
     "country_code": "RU",
-    "latitude": "56.14806000",
-    "longitude": "113.42667000",
+    "latitude": "56.18305556",
+    "longitude": "113.56805556",
     "native": "Северомуйск",
     "timezone": "Asia/Irkutsk",
     "translations": {},

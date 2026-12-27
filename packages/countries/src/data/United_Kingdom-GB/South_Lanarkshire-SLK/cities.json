@@ -28,7 +28,7 @@
     "native": "Blackwood",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1901,
     "population_year": null,
     "wikiDataId": "Q4923621"
@@ -46,9 +46,9 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "section",
-    "population": 16900,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 16538,
+    "population_year": 2022,
+    "wikiDataId": "Q881708"
   },
   {
     "id": 48618,
@@ -164,7 +164,7 @@
     "native": "Douglas",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1490,
     "population_year": null,
     "wikiDataId": "Q5301155"
@@ -304,6 +304,23 @@
     "population": 4300,
     "population_year": 2020,
     "wikiDataId": "Q1010552"
+  },
+  {
+    "id": 223051,
+    "name": "Meikle Earnock",
+    "state_id": 2362,
+    "state_code": "SLK",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "55.75000000",
+    "longitude": "-4.03333000",
+    "native": "Meikle Earnock",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q6810058"
   },
   {
     "id": 51149,

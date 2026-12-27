@@ -35,20 +35,20 @@
   },
   {
     "id": 56294,
-    "name": "Jambi City",
+    "name": "Jambi",
     "state_id": 1815,
     "state_code": "JA",
     "country_id": 102,
     "country_code": "ID",
     "latitude": "-1.60000000",
     "longitude": "103.61667000",
-    "native": "Jambi City",
+    "native": "Jambi",
     "timezone": "Asia/Jakarta",
     "translations": {},
     "type": "city",
     "population": 606200,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q7578"
   },
   {
     "id": 56822,
@@ -62,10 +62,10 @@
     "native": "Kuala Tungkal",
     "timezone": "Asia/Jakarta",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 33683,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q24886844"
   },
   {
     "id": 56869,
@@ -234,7 +234,7 @@
     "translations": {},
     "type": "city",
     "population": 99233,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q7592"
   }
 ]

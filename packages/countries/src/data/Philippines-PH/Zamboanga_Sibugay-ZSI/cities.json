@@ -29,8 +29,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2966,
-    "population_year": null,
+    "population": 3681,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -46,8 +46,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "municipality",
-    "population": 8558,
-    "population_year": null,
+    "population": 38730,
+    "population_year": 2024,
     "wikiDataId": "Q131811"
   },
   {
@@ -63,8 +63,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 3140,
-    "population_year": null,
+    "population": 2791,
+    "population_year": 2024,
     "wikiDataId": "Q31559743"
   },
   {
@@ -80,8 +80,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2299,
-    "population_year": null,
+    "population": 3022,
+    "population_year": 2024,
     "wikiDataId": "Q31563454"
   },
   {
@@ -97,8 +97,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2213,
-    "population_year": null,
+    "population": 2833,
+    "population_year": 2024,
     "wikiDataId": "Q31564595"
   },
   {
@@ -144,12 +144,12 @@
     "country_code": "PH",
     "latitude": "7.67889000",
     "longitude": "122.90944000",
-    "native": "Ganyan",
+    "native": "Gandiangan",
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2169,
-    "population_year": null,
+    "population": 2363,
+    "population_year": 2024,
     "wikiDataId": "Q31588666"
   },
   {
@@ -165,8 +165,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "municipality",
-    "population": 5640,
-    "population_year": null,
+    "population": 29652,
+    "population_year": 2024,
     "wikiDataId": "Q131838"
   },
   {
@@ -181,9 +181,9 @@
     "native": "Ipil",
     "timezone": "Asia/Manila",
     "translations": {},
-    "type": "adm2",
-    "population": 19195,
-    "population_year": null,
+    "type": "municipality",
+    "population": 96363,
+    "population_year": 2024,
     "wikiDataId": "Q131850"
   },
   {
@@ -204,6 +204,23 @@
     "wikiDataId": "Q131870"
   },
   {
+    "id": 221682,
+    "name": "Katipunan",
+    "state_id": 1362,
+    "state_code": "ZSI",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.58250000",
+    "longitude": "122.83056000",
+    "native": "Katipunan",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "section",
+    "population": 1722,
+    "population_year": 2024,
+    "wikiDataId": null
+  },
+  {
     "id": 82887,
     "name": "Kawayan",
     "state_id": 1362,
@@ -216,8 +233,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2154,
-    "population_year": null,
+    "population": 2040,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -233,8 +250,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2725,
-    "population_year": null,
+    "population": 3264,
+    "population_year": 2024,
     "wikiDataId": "Q31811694"
   },
   {
@@ -250,8 +267,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2140,
-    "population_year": null,
+    "population": 1805,
+    "population_year": 2024,
     "wikiDataId": "Q31811794"
   },
   {
@@ -301,9 +318,26 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 4393,
-    "population_year": null,
+    "population": 4373,
+    "population_year": 2024,
     "wikiDataId": null
+  },
+  {
+    "id": 230037,
+    "name": "Naga",
+    "state_id": 1362,
+    "state_code": "ZSI",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.79777778",
+    "longitude": "122.69444444",
+    "native": "Naga",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "municipality",
+    "population": 42270,
+    "population_year": 2024,
+    "wikiDataId": "Q131917"
   },
   {
     "id": 83853,
@@ -335,8 +369,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 2147,
-    "population_year": null,
+    "population": 4153,
+    "population_year": 2024,
     "wikiDataId": null
   },
   {
@@ -355,6 +389,23 @@
     "population": 33156,
     "population_year": 2024,
     "wikiDataId": "Q131941"
+  },
+  {
+    "id": 230038,
+    "name": "Roseller Lim",
+    "state_id": 1362,
+    "state_code": "ZSI",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.65833333",
+    "longitude": "122.46388889",
+    "native": "Roseller Lim",
+    "timezone": "Asia/Manila",
+    "translations": {},
+    "type": "municipality",
+    "population": 44735,
+    "population_year": 2024,
+    "wikiDataId": "Q131954"
   },
   {
     "id": 84760,
@@ -386,8 +437,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "municipality",
-    "population": 2351,
-    "population_year": null,
+    "population": 43233,
+    "population_year": 2024,
     "wikiDataId": "Q124780"
   },
   {
@@ -437,8 +488,8 @@
     "timezone": "Asia/Manila",
     "translations": {},
     "type": "section",
-    "population": 5480,
-    "population_year": null,
+    "population": 2010,
+    "population_year": 2024,
     "wikiDataId": "Q31555897"
   },
   {

@@ -12,8 +12,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "section",
-    "population": 6860,
-    "population_year": null,
+    "population": 6264,
+    "population_year": 2022,
     "wikiDataId": "Q1240659"
   },
   {
@@ -28,7 +28,7 @@
     "native": "Balloch",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1743,
     "population_year": null,
     "wikiDataId": "Q805302"
@@ -46,8 +46,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "section",
-    "population": 9050,
-    "population_year": null,
+    "population": 8619,
+    "population_year": 2022,
     "wikiDataId": "Q4093370"
   },
   {
@@ -66,6 +66,23 @@
     "population": 25620,
     "population_year": 2020,
     "wikiDataId": "Q996502"
+  },
+  {
+    "id": 223082,
+    "name": "Dalmuir",
+    "state_id": 2440,
+    "state_code": "WDU",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "55.91089000",
+    "longitude": "-4.42918000",
+    "native": "Dalmuir",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1158064"
   },
   {
     "id": 49340,
@@ -96,7 +113,7 @@
     "native": "Duntocher",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 6880,
     "population_year": null,
     "wikiDataId": "Q5315758"
@@ -116,7 +133,7 @@
     "type": "section",
     "population": 4740,
     "population_year": 2020,
-    "wikiDataId": null
+    "wikiDataId": "Q5429651"
   },
   {
     "id": 50803,

@@ -45,7 +45,7 @@
     "native": "Armitage",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4650,
     "population_year": null,
     "wikiDataId": "Q4793618"
@@ -306,6 +306,23 @@
     "wikiDataId": "Q2123282"
   },
   {
+    "id": 209069,
+    "name": "Endon",
+    "state_id": 2447,
+    "state_code": "STS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.07880000",
+    "longitude": "-2.11122000",
+    "native": "Endon",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 2655,
+    "population_year": 2021,
+    "wikiDataId": "Q1340755"
+  },
+  {
     "id": 49487,
     "name": "Essington",
     "state_id": 2447,
@@ -388,7 +405,7 @@
     "type": "city",
     "population": 1844,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q82418"
   },
   {
     "id": 49735,
@@ -521,9 +538,9 @@
     "native": "Newcastle under Lyme",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
-    "population": 129441,
-    "population_year": null,
+    "type": "town",
+    "population": 75082,
+    "population_year": 2011,
     "wikiDataId": "Q868642"
   },
   {

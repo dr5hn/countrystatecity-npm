@@ -419,10 +419,27 @@
     "native": "Красная Горбатка",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 7998,
     "population_year": null,
-    "wikiDataId": "Q35702167"
+    "wikiDataId": "Q3816805"
+  },
+  {
+    "id": 221902,
+    "name": "Krasny Oktyabr",
+    "state_id": 1881,
+    "state_code": "VLA",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "56.10333333",
+    "longitude": "41.38388889",
+    "native": "Красный Октябрь",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q4239544"
   },
   {
     "id": 99359,
@@ -929,7 +946,7 @@
     "native": "Великодворский",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2218,
     "population_year": null,
     "wikiDataId": null

@@ -165,8 +165,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "adm3",
-    "population": 31988,
-    "population_year": null,
+    "population": 24032,
+    "population_year": 2021,
     "wikiDataId": "Q478029"
   },
   {
@@ -184,7 +184,7 @@
     "type": "city",
     "population": 2211,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q24659623"
   },
   {
     "id": 49597,
@@ -249,9 +249,9 @@
     "native": "Gunnislake",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
-    "population": 4044,
-    "population_year": null,
+    "type": "village",
+    "population": 2349,
+    "population_year": 2011,
     "wikiDataId": "Q5619265"
   },
   {
@@ -304,6 +304,23 @@
     "population": 1105,
     "population_year": 2021,
     "wikiDataId": "Q11752791"
+  },
+  {
+    "id": 215407,
+    "name": "Lansallos",
+    "state_id": 2312,
+    "state_code": "CON",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.33599670",
+    "longitude": "-4.56901048",
+    "native": "Lansallos",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q1762721"
   },
   {
     "id": 50256,
@@ -521,7 +538,7 @@
     "native": "Par",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 9462,
     "population_year": null,
     "wikiDataId": "Q2610915"
@@ -609,7 +626,7 @@
     "type": "city",
     "population": 1207,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q89110990"
   },
   {
     "id": 50934,
@@ -640,7 +657,7 @@
     "native": "Polzeath",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1449,
     "population_year": null,
     "wikiDataId": "Q3298857"
@@ -850,6 +867,23 @@
     "wikiDataId": "Q772614"
   },
   {
+    "id": 209029,
+    "name": "St Blazey",
+    "state_id": 2312,
+    "state_code": "CON",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.36110000",
+    "longitude": "-4.71620000",
+    "native": "St Blazey",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": 6575,
+    "population_year": 2021,
+    "wikiDataId": "Q2618791"
+  },
+  {
     "id": 51398,
     "name": "St Ives",
     "state_id": 2312,
@@ -952,6 +986,23 @@
     "wikiDataId": "Q2041269"
   },
   {
+    "id": 215423,
+    "name": "Trebarwith",
+    "state_id": 2312,
+    "state_code": "CON",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.64108494",
+    "longitude": "-4.75035135",
+    "native": "Trebarwith",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q7837347"
+  },
+  {
     "id": 51675,
     "name": "Truro",
     "state_id": 2312,
@@ -980,7 +1031,7 @@
     "native": "Uny Lelant",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1056,
     "population_year": null,
     "wikiDataId": "Q431799"

@@ -11,7 +11,7 @@
     "native": "Alston",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1075,
     "population_year": 2021,
     "wikiDataId": "Q2560190"
@@ -34,6 +34,23 @@
     "wikiDataId": "Q990170"
   },
   {
+    "id": 209059,
+    "name": "Hale",
+    "state_id": 2466,
+    "state_code": "HAL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.33673056",
+    "longitude": "-2.80006944",
+    "native": "Hale",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1794,
+    "population_year": 2021,
+    "wikiDataId": "Q4539223"
+  },
+  {
     "id": 49790,
     "name": "Halton",
     "state_id": 2466,
@@ -45,7 +62,7 @@
     "native": "Halton",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2218,
     "population_year": null,
     "wikiDataId": "Q3817101"

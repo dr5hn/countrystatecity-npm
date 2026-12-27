@@ -62,10 +62,27 @@
     "native": "Christchurch",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
-    "population": 42396,
-    "population_year": null,
+    "type": "town",
+    "population": 31378,
+    "population_year": 2021,
     "wikiDataId": "Q925424"
+  },
+  {
+    "id": 223018,
+    "name": "Oakley",
+    "state_id": 5459,
+    "state_code": "BCP",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.78368000",
+    "longitude": "-1.96822000",
+    "native": "Oakley",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q7074126"
   },
   {
     "id": 50855,
@@ -79,7 +96,7 @@
     "native": "Parkstone",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 10779,
     "population_year": null,
     "wikiDataId": "Q7138722"
@@ -113,7 +130,7 @@
     "native": "Wimborne Minster",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 14884,
     "population_year": null,
     "wikiDataId": "Q535233"

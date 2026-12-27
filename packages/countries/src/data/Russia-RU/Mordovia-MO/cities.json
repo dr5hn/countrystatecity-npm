@@ -79,7 +79,7 @@
     "native": "Атяшевский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q780922"
@@ -96,7 +96,7 @@
     "native": "Атюрьевский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q780942"
@@ -272,6 +272,23 @@
     "wikiDataId": "Q536663"
   },
   {
+    "id": 220437,
+    "name": "Komsomolsky",
+    "state_id": 1898,
+    "state_code": "MO",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "54.45000000",
+    "longitude": "45.81666667",
+    "native": "Комсомольский",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q760744"
+  },
+  {
     "id": 99256,
     "name": "Kovylkino",
     "state_id": 1898,
@@ -301,8 +318,8 @@
     "timezone": "Europe/Moscow",
     "translations": {},
     "type": "city",
-    "population": 16419,
-    "population_year": null,
+    "population": 9713,
+    "population_year": 2015,
     "wikiDataId": "Q155745"
   },
   {
@@ -453,7 +470,7 @@
     "native": "Ромодановский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q643611"
@@ -725,7 +742,7 @@
     "native": "Выша",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1061,
     "population_year": null,
     "wikiDataId": "Q37954924"

@@ -14,7 +14,7 @@
     "type": "locality",
     "population": 215667,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q123369"
   },
   {
     "id": 48380,
@@ -48,7 +48,7 @@
     "type": "city",
     "population": 10000,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q122776"
   },
   {
     "id": 49032,
@@ -65,7 +65,24 @@
     "type": "city",
     "population": 4934,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q124129"
+  },
+  {
+    "id": 223064,
+    "name": "Highbury",
+    "state_id": 2319,
+    "state_code": "ISL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.55000000",
+    "longitude": "-0.10000000",
+    "native": "Highbury",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q124394"
   },
   {
     "id": 49962,
@@ -82,7 +99,7 @@
     "type": "section",
     "population": 41329,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q124308"
   },
   {
     "id": 50086,
@@ -97,8 +114,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "adm3",
-    "population": 319143,
-    "population_year": null,
+    "population": 206348,
+    "population_year": 2011,
     "wikiDataId": null
   }
 ]

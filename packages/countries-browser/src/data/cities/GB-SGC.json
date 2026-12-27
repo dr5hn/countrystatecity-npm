@@ -85,6 +85,23 @@
     "wikiDataId": "Q666295"
   },
   {
+    "id": 223063,
+    "name": "Hinton",
+    "state_id": 2400,
+    "state_code": "SGC",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.48972000",
+    "longitude": "-2.38472000",
+    "native": "Hinton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5767639"
+  },
+  {
     "id": 50183,
     "name": "Kingswood",
     "state_id": 2400,
@@ -96,7 +113,7 @@
     "native": "Kingswood",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 64793,
     "population_year": null,
     "wikiDataId": "Q1247835"
@@ -113,7 +130,7 @@
     "native": "Mangotsfield",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 36427,
     "population_year": null,
     "wikiDataId": "Q2635933"

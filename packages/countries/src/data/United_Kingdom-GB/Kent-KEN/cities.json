@@ -113,7 +113,7 @@
     "native": "Birchington-on-Sea",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "section",
+    "type": "village",
     "population": 9827,
     "population_year": null,
     "wikiDataId": "Q865021"
@@ -165,8 +165,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "village",
-    "population": 1171,
-    "population_year": null,
+    "population": 425,
+    "population_year": 2021,
     "wikiDataId": "Q2197855"
   },
   {
@@ -589,7 +589,7 @@
     "native": "Greenhithe",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 6567,
     "population_year": null,
     "wikiDataId": "Q3028239"
@@ -765,6 +765,40 @@
     "wikiDataId": "Q9293945"
   },
   {
+    "id": 209053,
+    "name": "Hythe",
+    "state_id": 2464,
+    "state_code": "KEN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.07160000",
+    "longitude": "1.08400000",
+    "native": "Hythe",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": 14980,
+    "population_year": 2021,
+    "wikiDataId": "Q967166"
+  },
+  {
+    "id": 209117,
+    "name": "Istead Rise",
+    "state_id": 2464,
+    "state_code": "KEN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.40600000",
+    "longitude": "0.35200000",
+    "native": "Istead Rise",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 3395,
+    "population_year": 2021,
+    "wikiDataId": "Q6088751"
+  },
+  {
     "id": 50091,
     "name": "Iwade",
     "state_id": 2464,
@@ -918,6 +952,23 @@
     "wikiDataId": "Q3259094"
   },
   {
+    "id": 216212,
+    "name": "Longfield and New Barn",
+    "state_id": 2464,
+    "state_code": "KEN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.39420000",
+    "longitude": "0.31583300",
+    "native": "Longfield and New Barn",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 5361,
+    "population_year": 2021,
+    "wikiDataId": "Q6673813"
+  },
+  {
     "id": 50427,
     "name": "Lower Halstow",
     "state_id": 2464,
@@ -1033,7 +1084,7 @@
     "translations": {},
     "type": "town",
     "population": 61223,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q618045"
   },
   {
@@ -1320,7 +1371,7 @@
     "native": "Shepherdswell",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1630,
     "population_year": null,
     "wikiDataId": "Q7494516"
@@ -1426,6 +1477,23 @@
     "population": 6693,
     "population_year": 2021,
     "wikiDataId": "Q2041007"
+  },
+  {
+    "id": 209016,
+    "name": "Stone",
+    "state_id": 2464,
+    "state_code": "KEN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.44800000",
+    "longitude": "0.26580000",
+    "native": "Stone",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 12982,
+    "population_year": 2021,
+    "wikiDataId": "Q7618827"
   },
   {
     "id": 51507,
@@ -1728,7 +1796,7 @@
     "native": "Wootton",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4467,
     "population_year": null,
     "wikiDataId": "Q8034080"

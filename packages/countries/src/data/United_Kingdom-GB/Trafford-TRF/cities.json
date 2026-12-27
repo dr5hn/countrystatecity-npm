@@ -12,8 +12,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 41548,
-    "population_year": null,
+    "population": 49680,
+    "population_year": 2021,
     "wikiDataId": "Q445058"
   },
   {
@@ -66,6 +66,23 @@
     "population": 16715,
     "population_year": 2021,
     "wikiDataId": "Q5641345"
+  },
+  {
+    "id": 223118,
+    "name": "Hale Barns",
+    "state_id": 2293,
+    "state_code": "TRF",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.36890000",
+    "longitude": "-2.31333000",
+    "native": "Hale Barns",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5641377"
   },
   {
     "id": 50856,
@@ -130,7 +147,7 @@
     "native": "Timperley",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 11049,
     "population_year": null,
     "wikiDataId": "Q7807653"

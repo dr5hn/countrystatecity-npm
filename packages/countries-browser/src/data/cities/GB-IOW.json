@@ -215,7 +215,7 @@
     "native": "Seaview",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 2337,
     "population_year": null,
     "wikiDataId": "Q7442238"
@@ -272,6 +272,23 @@
     "wikiDataId": "Q1860807"
   },
   {
+    "id": 209010,
+    "name": "Totland",
+    "state_id": 2289,
+    "state_code": "IOW",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.68491944",
+    "longitude": "-1.53658056",
+    "native": "Totland",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 2960,
+    "population_year": 2021,
+    "wikiDataId": "Q2694929"
+  },
+  {
     "id": 51715,
     "name": "Ventnor",
     "state_id": 2289,
@@ -287,6 +304,40 @@
     "population": 5565,
     "population_year": 2021,
     "wikiDataId": "Q1026673"
+  },
+  {
+    "id": 209002,
+    "name": "Wootton Bridge",
+    "state_id": 2289,
+    "state_code": "IOW",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.72630000",
+    "longitude": "-1.23210000",
+    "native": "Wootton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 3105,
+    "population_year": 2021,
+    "wikiDataId": "Q2382467"
+  },
+  {
+    "id": 209000,
+    "name": "Wroxall",
+    "state_id": 2289,
+    "state_code": "IOW",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.61598056",
+    "longitude": "-1.22278889",
+    "native": "Wroxall",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1709,
+    "population_year": 2021,
+    "wikiDataId": "Q2044679"
   },
   {
     "id": 52012,

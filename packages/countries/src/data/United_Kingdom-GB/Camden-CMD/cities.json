@@ -14,7 +14,7 @@
     "type": "city",
     "population": 11600,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q149570"
   },
   {
     "id": 48837,
@@ -32,5 +32,39 @@
     "population": 26122,
     "population_year": null,
     "wikiDataId": null
+  },
+  {
+    "id": 223162,
+    "name": "Chalk Farm",
+    "state_id": 2349,
+    "state_code": "CMD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.54313000",
+    "longitude": "-0.14987000",
+    "native": null,
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2648511"
+  },
+  {
+    "id": 223062,
+    "name": "Holborn",
+    "state_id": 2349,
+    "state_code": "CMD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.51753000",
+    "longitude": "-0.12045000",
+    "native": "Holborn",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q123624"
   }
 ]

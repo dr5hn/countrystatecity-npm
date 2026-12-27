@@ -14,7 +14,7 @@
     "type": "city",
     "population": 45525,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q2220276"
   },
   {
     "id": 48938,
@@ -63,8 +63,25 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "adm3",
-    "population": 187600,
-    "population_year": null,
+    "population": 211611,
+    "population_year": 2011,
     "wikiDataId": "Q3139238"
+  },
+  {
+    "id": 223126,
+    "name": "Wallington",
+    "state_id": 2313,
+    "state_code": "STN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.36404000",
+    "longitude": "-0.15368000",
+    "native": "Wallington",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2509310"
   }
 ]

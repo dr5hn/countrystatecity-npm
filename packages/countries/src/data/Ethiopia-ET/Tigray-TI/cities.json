@@ -11,7 +11,7 @@
     "native": "አዲግራት",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 121800,
     "population_year": null,
     "wikiDataId": "Q357101"
@@ -28,7 +28,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 85600,
     "population_year": null,
     "wikiDataId": "Q380096"
@@ -45,7 +45,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 70400,
     "population_year": null,
     "wikiDataId": "Q2503561"
@@ -62,7 +62,7 @@
     "native": "አክሱም",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 66800,
     "population_year": null,
     "wikiDataId": "Q5832"
@@ -83,6 +83,23 @@
     "population": 25400,
     "population_year": null,
     "wikiDataId": "Q3147774"
+  },
+  {
+    "id": 219607,
+    "name": "Inda Aba Guna",
+    "state_id": 4,
+    "state_code": "TI",
+    "country_id": 70,
+    "country_code": "ET",
+    "latitude": "13.94944000",
+    "longitude": "38.18417000",
+    "native": "እንዳባጉና",
+    "timezone": "Africa/Addis_Ababa",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q120823251"
   },
   {
     "id": 38658,
@@ -113,7 +130,7 @@
     "native": null,
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 21800,
     "population_year": null,
     "wikiDataId": "Q3055088"
@@ -130,7 +147,7 @@
     "native": "ኮሬ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 35600,
     "population_year": null,
     "wikiDataId": "Q3198925"
@@ -147,7 +164,7 @@
     "native": "ማይክ",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 49600,
     "population_year": null,
     "wikiDataId": "Q3111786"
@@ -181,10 +198,10 @@
     "native": "የደቡብ ምስራቅ የትግራይ ዞን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q5248636"
   },
   {
     "id": 38704,
@@ -198,9 +215,26 @@
     "native": "የደቡብ ትግርኛ ዞን",
     "timezone": "Africa/Addis_Ababa",
     "translations": {},
-    "type": "city",
+    "type": "administrative zone",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q3020955"
+  },
+  {
+    "id": 219601,
+    "name": "Wukro",
+    "state_id": 4,
+    "state_code": "TI",
+    "country_id": 70,
+    "country_code": "ET",
+    "latitude": "13.79525000",
+    "longitude": "39.60303000",
+    "native": "ውቕሮ",
+    "timezone": "Africa/Addis_Ababa",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q978759"
   }
 ]

@@ -12,8 +12,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 38676,
-    "population_year": null,
+    "population": 33175,
+    "population_year": 2021,
     "wikiDataId": "Q321381"
   },
   {
@@ -49,6 +49,23 @@
     "population": 2215,
     "population_year": 2021,
     "wikiDataId": "Q2692883"
+  },
+  {
+    "id": 209091,
+    "name": "Aston",
+    "state_id": 2321,
+    "state_code": "OXF",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.72500000",
+    "longitude": "-1.50800000",
+    "native": "Aston",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1175,
+    "population_year": 2021,
+    "wikiDataId": "Q4810939"
   },
   {
     "id": 48365,
@@ -272,6 +289,23 @@
     "wikiDataId": "Q5049410"
   },
   {
+    "id": 223085,
+    "name": "Claydon",
+    "state_id": 2321,
+    "state_code": "OXF",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.14813000",
+    "longitude": "-1.33295000",
+    "native": "Claydon",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q5130078"
+  },
+  {
     "id": 49134,
     "name": "Cowley",
     "state_id": 2321,
@@ -283,7 +317,7 @@
     "native": "Cowley",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 16500,
     "population_year": null,
     "wikiDataId": "Q1953777"
@@ -419,7 +453,7 @@
     "native": "Goring",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3435,
     "population_year": 2021,
     "wikiDataId": "Q2319224"
@@ -542,6 +576,23 @@
     "population": 2256,
     "population_year": 2021,
     "wikiDataId": "Q2298720"
+  },
+  {
+    "id": 223052,
+    "name": "Marston",
+    "state_id": 2321,
+    "state_code": "OXF",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.78051000",
+    "longitude": "-1.24485000",
+    "native": "Marston",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3399484"
   },
   {
     "id": 50600,

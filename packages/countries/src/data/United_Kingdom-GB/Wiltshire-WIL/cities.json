@@ -102,6 +102,23 @@
     "wikiDataId": "Q2405546"
   },
   {
+    "id": 223167,
+    "name": "Boreham",
+    "state_id": 2391,
+    "state_code": "WIL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.19944000",
+    "longitude": "-2.16556000",
+    "native": "Boreham",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q24656921"
+  },
+  {
     "id": 48637,
     "name": "Box",
     "state_id": 2391,
@@ -572,7 +589,7 @@
     "native": "Lyneham",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 5437,
     "population_year": null,
     "wikiDataId": "Q1215790"
@@ -625,7 +642,7 @@
     "translations": {},
     "type": "adm3",
     "population": 9128,
-    "population_year": null,
+    "population_year": 2021,
     "wikiDataId": "Q539528"
   },
   {
@@ -677,7 +694,7 @@
     "type": "city",
     "population": 1579,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q47451203"
   },
   {
     "id": 50599,
@@ -695,6 +712,23 @@
     "population": 1421,
     "population_year": 2021,
     "wikiDataId": "Q1215942"
+  },
+  {
+    "id": 209094,
+    "name": "Neston",
+    "state_id": 2391,
+    "state_code": "WIL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.41222000",
+    "longitude": "-2.20056000",
+    "native": "Neston",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q24658722"
   },
   {
     "id": 50680,
@@ -980,7 +1014,7 @@
     "native": "Trowbridge",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "adm2",
+    "type": "town",
     "population": 37647,
     "population_year": null,
     "wikiDataId": "Q265647"
@@ -1083,8 +1117,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "village",
-    "population": 2436,
-    "population_year": null,
+    "population": 840,
+    "population_year": 2021,
     "wikiDataId": "Q7996551"
   },
   {

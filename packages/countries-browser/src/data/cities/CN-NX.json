@@ -1,5 +1,22 @@
 [
   {
+    "id": 223456,
+    "name": "Chongxing",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.03333000",
+    "longitude": "106.30000000",
+    "native": "崇兴镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q11052686"
+  },
+  {
     "id": 19438,
     "name": "Dawukou",
     "state_id": 2262,
@@ -30,8 +47,8 @@
     "translations": {},
     "type": "district",
     "population": 298292,
-    "population_year": null,
-    "wikiDataId": null
+    "population_year": 2020,
+    "wikiDataId": "Q1178915"
   },
   {
     "id": 19476,
@@ -48,7 +65,7 @@
     "type": "adm3",
     "population": 22040,
     "population_year": null,
-    "wikiDataId": "Q609421"
+    "wikiDataId": "Q10869931"
   },
   {
     "id": 159847,
@@ -64,7 +81,7 @@
     "translations": {},
     "type": "prefecture",
     "population": 1142142,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q604625"
   },
   {
@@ -81,8 +98,25 @@
     "translations": {},
     "type": "county",
     "population": 333518,
+    "population_year": 2020,
+    "wikiDataId": "Q765765"
+  },
+  {
+    "id": 223426,
+    "name": "Haojiaqiao",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.01667000",
+    "longitude": "106.28333000",
+    "native": "郝家桥镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q14055157"
   },
   {
     "id": 159837,
@@ -91,15 +125,15 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "38.68629640",
-    "longitude": "106.29118210",
+    "latitude": "38.55445000",
+    "longitude": "106.34067000",
     "native": "贺兰",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
     "population": 341507,
-    "population_year": null,
-    "wikiDataId": null
+    "population_year": 2020,
+    "wikiDataId": "Q1311847"
   },
   {
     "id": 159843,
@@ -108,15 +142,15 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "37.31700000",
-    "longitude": "106.10100000",
+    "latitude": "37.42505000",
+    "longitude": "106.05755000",
     "native": "红寺堡",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "section",
-    "population": 0,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 197604,
+    "population_year": 2020,
+    "wikiDataId": "Q8897662"
   },
   {
     "id": 159840,
@@ -132,8 +166,8 @@
     "translations": {},
     "type": "section",
     "population": 178891,
-    "population_year": null,
-    "wikiDataId": null
+    "population_year": 2020,
+    "wikiDataId": "Q1201662"
   },
   {
     "id": 159835,
@@ -148,9 +182,26 @@
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "section",
-    "population": 0,
+    "population": 643952,
+    "population_year": 2020,
+    "wikiDataId": "Q1345134"
+  },
+  {
+    "id": 223402,
+    "name": "Jingui",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.50000000",
+    "longitude": "106.41667000",
+    "native": "金贵镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q14054668"
   },
   {
     "id": 159851,
@@ -159,15 +210,49 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "35.43583130",
-    "longitude": "106.36672790",
+    "latitude": "35.49369000",
+    "longitude": "106.33180000",
     "native": "泾源",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
     "population": 85023,
+    "population_year": 2020,
+    "wikiDataId": "Q1201524"
+  },
+  {
+    "id": 223639,
+    "name": "Ligang",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.64643000",
+    "longitude": "106.43043000",
+    "native": "立岗镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q14054732"
+  },
+  {
+    "id": 223643,
+    "name": "Lijun",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.18583000",
+    "longitude": "106.12000000",
+    "native": "李俊镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q11095366"
   },
   {
     "id": 159838,
@@ -176,15 +261,32 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "37.97235200",
-    "longitude": "106.54540740",
+    "latitude": "38.09369000",
+    "longitude": "106.33209000",
     "native": "灵武",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "city",
     "population": 294156,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q609421"
+  },
+  {
+    "id": 223609,
+    "name": "Linhe",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.32140000",
+    "longitude": "106.36800000",
+    "native": "临河镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q31851654"
   },
   {
     "id": 159842,
@@ -199,9 +301,9 @@
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "section",
-    "population": null,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 460790,
+    "population_year": 2020,
+    "wikiDataId": "Q686862"
   },
   {
     "id": 159850,
@@ -210,15 +312,49 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "35.58665000",
-    "longitude": "106.06325800",
+    "latitude": "35.61630000",
+    "longitude": "106.12001000",
     "native": "隆德",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
     "population": 109451,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q1153547"
+  },
+  {
+    "id": 223642,
+    "name": "Minning",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.24870000",
+    "longitude": "105.97068000",
+    "native": "闽宁镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q14054468"
+  },
+  {
+    "id": 223640,
+    "name": "Ningdong",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.16143000",
+    "longitude": "106.58502000",
+    "native": "宁东镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q10945790"
   },
   {
     "id": 159852,
@@ -227,14 +363,14 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "35.95950070",
-    "longitude": "106.67288070",
+    "latitude": "35.84947000",
+    "longitude": "106.63856000",
     "native": "彭阳",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
     "population": 160512,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q1201645"
   },
   {
@@ -244,15 +380,15 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "38.84017570",
-    "longitude": "106.53234590",
+    "latitude": "38.90717000",
+    "longitude": "106.54009000",
     "native": "平罗",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
-    "population": 9658,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 274206,
+    "population_year": 2020,
+    "wikiDataId": "Q736956"
   },
   {
     "id": 159846,
@@ -268,7 +404,7 @@
     "translations": {},
     "type": "city",
     "population": 244309,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q938707"
   },
   {
@@ -285,8 +421,8 @@
     "translations": {},
     "type": "section",
     "population": 399796,
-    "population_year": null,
-    "wikiDataId": null
+    "population_year": 2020,
+    "wikiDataId": "Q1201728"
   },
   {
     "id": 20106,
@@ -319,7 +455,7 @@
     "translations": {},
     "type": "prefecture",
     "population": 751389,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q604385"
   },
   {
@@ -336,8 +472,42 @@
     "translations": {},
     "type": "county",
     "population": 320801,
+    "population_year": 2020,
+    "wikiDataId": "Q1201951"
+  },
+  {
+    "id": 223608,
+    "name": "Wanghong",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.21250000",
+    "longitude": "106.22500000",
+    "native": "望洪镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q11092447"
+  },
+  {
+    "id": 223641,
+    "name": "Wangyuan",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.38408000",
+    "longitude": "106.27200000",
+    "native": "望远镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q11092474"
   },
   {
     "id": 20246,
@@ -353,8 +523,25 @@
     "translations": {},
     "type": "prefecture",
     "population": 1382713,
+    "population_year": 2020,
+    "wikiDataId": "Q604517"
+  },
+  {
+    "id": 223282,
+    "name": "Xigang",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.55258000",
+    "longitude": "106.34805000",
+    "native": "习岗镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q10879735"
   },
   {
     "id": 159849,
@@ -369,8 +556,8 @@
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
-    "population": 0,
-    "population_year": null,
+    "population": 315827,
+    "population_year": 2020,
     "wikiDataId": "Q938997"
   },
   {
@@ -386,9 +573,9 @@
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "section",
-    "population": null,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 808282,
+    "population_year": 2020,
+    "wikiDataId": "Q1345013"
   },
   {
     "id": 159834,
@@ -403,9 +590,9 @@
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "section",
-    "population": 0,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 449559,
+    "population_year": 2020,
+    "wikiDataId": "Q671949"
   },
   {
     "id": 159844,
@@ -414,15 +601,32 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "37.62153340",
-    "longitude": "107.05188580",
+    "latitude": "37.78420000",
+    "longitude": "107.40002000",
     "native": "盐池",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
-    "population": 0,
+    "population": 159209,
+    "population_year": 2020,
+    "wikiDataId": "Q1201712"
+  },
+  {
+    "id": 223272,
+    "name": "Yanghe",
+    "state_id": 2262,
+    "state_code": "NX",
+    "country_id": 45,
+    "country_code": "CN",
+    "latitude": "38.27852000",
+    "longitude": "106.24776000",
+    "native": "杨和镇",
+    "timezone": "Asia/Shanghai",
+    "translations": {},
+    "type": "town",
+    "population": null,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q31852306"
   },
   {
     "id": 20374,
@@ -438,7 +642,7 @@
     "translations": {},
     "type": "prefecture",
     "population": 2859074,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q211243"
   },
   {
@@ -448,14 +652,14 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "38.27557070",
-    "longitude": "106.08550100",
+    "latitude": "38.27850000",
+    "longitude": "106.24870000",
     "native": "永宁",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
-    "population": 23483,
-    "population_year": null,
+    "population": 321618,
+    "population_year": 2020,
     "wikiDataId": "Q1373095"
   },
   {
@@ -471,9 +675,9 @@
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "section",
-    "population": 0,
-    "population_year": null,
-    "wikiDataId": null
+    "population": 471329,
+    "population_year": 2020,
+    "wikiDataId": "Q1201671"
   },
   {
     "id": 159854,
@@ -482,15 +686,15 @@
     "state_code": "NX",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "37.34572590",
-    "longitude": "105.64247450",
+    "latitude": "37.49041000",
+    "longitude": "105.67523000",
     "native": "中宁",
     "timezone": "Asia/Shanghai",
     "translations": {},
     "type": "county",
     "population": 334022,
-    "population_year": null,
-    "wikiDataId": null
+    "population_year": 2020,
+    "wikiDataId": "Q197886"
   },
   {
     "id": 20454,
@@ -506,7 +710,7 @@
     "translations": {},
     "type": "prefecture",
     "population": 1067336,
-    "population_year": null,
+    "population_year": 2020,
     "wikiDataId": "Q197922"
   }
 ]

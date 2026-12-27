@@ -68,6 +68,23 @@
     "wikiDataId": "Q34792607"
   },
   {
+    "id": 220441,
+    "name": "Dmitriyev",
+    "state_id": 1855,
+    "state_code": "KRS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "52.12888889",
+    "longitude": "35.07555556",
+    "native": "Дмитриев",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "city",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q72360"
+  },
+  {
     "id": 98415,
     "name": "Fatezh",
     "state_id": 1855,
@@ -402,7 +419,7 @@
     "native": "Медвенский район",
     "timezone": "Europe/Moscow",
     "translations": {},
-    "type": "area",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q2629589"
@@ -527,6 +544,23 @@
     "wikiDataId": "Q37958921"
   },
   {
+    "id": 220427,
+    "name": "Popovo-Lezhachi",
+    "state_id": 1855,
+    "state_code": "KRS",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "51.28998259",
+    "longitude": "34.30777165",
+    "native": "Попово-Лежачи",
+    "timezone": "Europe/Moscow",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q18797499"
+  },
+  {
     "id": 100841,
     "name": "Pristen’",
     "state_id": 1855,
@@ -624,8 +658,8 @@
     "timezone": "Europe/Moscow",
     "translations": {},
     "type": "town",
-    "population": 126309,
-    "population_year": null,
+    "population": 4163,
+    "population_year": 2015,
     "wikiDataId": "Q37957397"
   },
   {

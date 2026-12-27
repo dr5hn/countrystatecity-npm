@@ -12,8 +12,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "town",
-    "population": 23709,
-    "population_year": null,
+    "population": 5439,
+    "population_year": 2021,
     "wikiDataId": "Q2472406"
   },
   {
@@ -62,7 +62,7 @@
     "native": "Cross Hands",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4549,
     "population_year": null,
     "wikiDataId": "Q1351146"
@@ -79,7 +79,7 @@
     "native": "Glanamman",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4168,
     "population_year": null,
     "wikiDataId": "Q2079042"
@@ -170,6 +170,23 @@
     "wikiDataId": "Q990125"
   },
   {
+    "id": 209046,
+    "name": "Llangeler",
+    "state_id": 2484,
+    "state_code": "CMN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.01670000",
+    "longitude": "-4.38333000",
+    "native": "Llangeler",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "locality",
+    "population": 3424,
+    "population_year": 2021,
+    "wikiDataId": "Q6661456"
+  },
+  {
     "id": 50370,
     "name": "Llansteffan",
     "state_id": 2484,
@@ -198,7 +215,7 @@
     "native": "Newcastle Emlyn",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 1840,
     "population_year": 2021,
     "wikiDataId": "Q2273077"
@@ -249,7 +266,7 @@
     "native": "Pontyberem",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1485,
     "population_year": 2021,
     "wikiDataId": "Q7228397"

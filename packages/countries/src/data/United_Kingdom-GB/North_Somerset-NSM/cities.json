@@ -63,7 +63,7 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "city",
-    "population": 0,
+    "population": null,
     "population_year": null,
     "wikiDataId": null
   },
@@ -181,7 +181,7 @@
     "native": "Easton-in-Gordano",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4824,
     "population_year": null,
     "wikiDataId": "Q3895750"
@@ -283,10 +283,10 @@
     "native": "Sandford",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "section",
     "population": 2135,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q7416212"
   },
   {
     "id": 51847,
@@ -334,10 +334,27 @@
     "native": "Winscombe",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 4546,
     "population_year": null,
     "wikiDataId": "Q953300"
+  },
+  {
+    "id": 216200,
+    "name": "Winscombe and Sandford",
+    "state_id": 2430,
+    "state_code": "NSM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.31360000",
+    "longitude": "-2.82630000",
+    "native": "Winscombe and Sandford",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 4753,
+    "population_year": 2021,
+    "wikiDataId": "Q2039825"
   },
   {
     "id": 51999,

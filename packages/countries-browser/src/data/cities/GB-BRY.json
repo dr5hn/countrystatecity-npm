@@ -1,5 +1,22 @@
 [
   {
+    "id": 223091,
+    "name": "Bickley",
+    "state_id": 2490,
+    "state_code": "BRY",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.40135000",
+    "longitude": "0.04583000",
+    "native": "Bickley",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "section",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q122912"
+  },
+  {
     "id": 48500,
     "name": "Biggin Hill",
     "state_id": 2490,
@@ -14,7 +31,24 @@
     "type": "city",
     "population": 13535,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q122241"
+  },
+  {
+    "id": 223088,
+    "name": "Chelsfield",
+    "state_id": 2490,
+    "state_code": "BRY",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.35806000",
+    "longitude": "0.12772000",
+    "native": "Chelsfield",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q123605"
   },
   {
     "id": 48979,
@@ -31,7 +65,41 @@
     "type": "city",
     "population": 20000,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q122917"
+  },
+  {
+    "id": 223076,
+    "name": "Farnborough",
+    "state_id": 2490,
+    "state_code": "BRY",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.35948000",
+    "longitude": "0.06905000",
+    "native": "Farnborough",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q123229"
+  },
+  {
+    "id": 223066,
+    "name": "Hayes",
+    "state_id": 2490,
+    "state_code": "BRY",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.37786000",
+    "longitude": "0.01682000",
+    "native": "Hayes",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q2690370"
   },
   {
     "id": 50818,
@@ -65,6 +133,6 @@
     "type": "city",
     "population": 9303,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q122313"
   }
 ]

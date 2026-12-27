@@ -28,7 +28,7 @@
     "native": "Абзелиловский район",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q481602"
@@ -198,7 +198,7 @@
     "native": "Аскинский район",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "county",
     "population": null,
     "population_year": null,
     "wikiDataId": "Q390284"
@@ -389,6 +389,23 @@
     "population": 34238,
     "population_year": null,
     "wikiDataId": "Q105179"
+  },
+  {
+    "id": 220443,
+    "name": "Bolsheustyikinskoye",
+    "state_id": 1854,
+    "state_code": "BA",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "55.94532200",
+    "longitude": "58.26794000",
+    "native": "Большеустьикинское",
+    "timezone": "Asia/Yekaterinburg",
+    "translations": {},
+    "type": "village",
+    "population": null,
+    "population_year": null,
+    "wikiDataId": "Q3792514"
   },
   {
     "id": 98075,
@@ -1796,10 +1813,10 @@
     "native": "Языково",
     "timezone": "Asia/Yekaterinburg",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 7004,
     "population_year": null,
-    "wikiDataId": "Q33523167"
+    "wikiDataId": "Q1058233"
   },
   {
     "id": 102565,

@@ -80,8 +80,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "section",
-    "population": 11903,
-    "population_year": null,
+    "population": 12635,
+    "population_year": 2011,
     "wikiDataId": "Q954528"
   },
   {
@@ -181,10 +181,27 @@
     "native": "Hoyland Nether",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 15842,
     "population_year": null,
     "wikiDataId": "Q3787287"
+  },
+  {
+    "id": 209114,
+    "name": "Millhouse Green",
+    "state_id": 2499,
+    "state_code": "BNS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.52410000",
+    "longitude": "-1.67265000",
+    "native": "Millhouse Green",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1139,
+    "population_year": 2011,
+    "wikiDataId": "Q6859513"
   },
   {
     "id": 50882,
@@ -200,8 +217,25 @@
     "translations": {},
     "type": "adm3",
     "population": 12674,
-    "population_year": null,
+    "population_year": 2021,
     "wikiDataId": "Q2010576"
+  },
+  {
+    "id": 223134,
+    "name": "Royston",
+    "state_id": 2499,
+    "state_code": "BNS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.60000000",
+    "longitude": "-1.45000000",
+    "native": "Royston",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 10755,
+    "population_year": 2021,
+    "wikiDataId": "Q1617071"
   },
   {
     "id": 51305,

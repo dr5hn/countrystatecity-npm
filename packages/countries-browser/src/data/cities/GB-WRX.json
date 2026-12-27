@@ -114,8 +114,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "village",
-    "population": 25362,
-    "population_year": null,
+    "population": 9380,
+    "population_year": 2021,
     "wikiDataId": "Q616452"
   },
   {
@@ -130,7 +130,7 @@
     "native": "Rossett",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1975,
     "population_year": 2021,
     "wikiDataId": "Q7369807"
@@ -148,13 +148,30 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "village",
-    "population": 3091,
-    "population_year": null,
+    "population": 4352,
+    "population_year": 2021,
     "wikiDataId": "Q1770481"
   },
   {
-    "id": 51998,
+    "id": 223028,
     "name": "Wrexham",
+    "state_id": 2436,
+    "state_code": "WRX",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.04664000",
+    "longitude": "-2.99132000",
+    "native": "Wrexham",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "city",
+    "population": 44785,
+    "population_year": 2021,
+    "wikiDataId": "Q496368"
+  },
+  {
+    "id": 51998,
+    "name": "Wrexham County Borough",
     "state_id": 2436,
     "state_code": "WRX",
     "country_id": 232,
@@ -165,8 +182,8 @@
     "timezone": "Europe/London",
     "translations": {},
     "type": "adm2",
-    "population": 61603,
-    "population_year": null,
+    "population": 135117,
+    "population_year": 2021,
     "wikiDataId": "Q843868"
   }
 ]

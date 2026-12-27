@@ -85,6 +85,23 @@
     "wikiDataId": "Q808532"
   },
   {
+    "id": 209089,
+    "name": "Beer",
+    "state_id": 2491,
+    "state_code": "DEV",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.69800000",
+    "longitude": "-3.09300000",
+    "native": "Beer",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 1280,
+    "population_year": 2021,
+    "wikiDataId": "Q682112"
+  },
+  {
     "id": 48476,
     "name": "Bere Alston",
     "state_id": 2491,
@@ -202,6 +219,23 @@
     "population": 8203,
     "population_year": 2021,
     "wikiDataId": "Q1226021"
+  },
+  {
+    "id": 209084,
+    "name": "Brixton",
+    "state_id": 2491,
+    "state_code": "DEV",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.35083333",
+    "longitude": "-4.03583333",
+    "native": "Brixton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "village",
+    "population": 2591,
+    "population_year": 2021,
+    "wikiDataId": "Q1267619"
   },
   {
     "id": 48744,
@@ -558,7 +592,7 @@
     "type": "section",
     "population": 22000,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q5694972"
   },
   {
     "id": 49900,
@@ -640,7 +674,7 @@
     "native": "Ilfracombe",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "town",
     "population": 9200,
     "population_year": 2021,
     "wikiDataId": "Q1018429"
@@ -797,6 +831,23 @@
     "population": 1157,
     "population_year": null,
     "wikiDataId": "Q1234827"
+  },
+  {
+    "id": 216206,
+    "name": "Lynton and Lynmouth",
+    "state_id": 2491,
+    "state_code": "DEV",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.22944400",
+    "longitude": "-3.82944400",
+    "native": "Lynton and Lynmouth",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": 1404,
+    "population_year": 2021,
+    "wikiDataId": "Q19836256"
   },
   {
     "id": 50511,
@@ -1035,6 +1086,23 @@
     "population": 1363,
     "population_year": 2021,
     "wikiDataId": "Q12013335"
+  },
+  {
+    "id": 209024,
+    "name": "Seaton",
+    "state_id": 2491,
+    "state_code": "DEV",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "50.70500000",
+    "longitude": "-3.07800000",
+    "native": "Seaton",
+    "timezone": "Europe/London",
+    "translations": {},
+    "type": "town",
+    "population": 7688,
+    "population_year": 2021,
+    "wikiDataId": "Q1235885"
   },
   {
     "id": 51303,
@@ -1337,7 +1405,7 @@
     "native": "Woodbury",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 1750,
     "population_year": 2021,
     "wikiDataId": "Q2380248"
@@ -1371,7 +1439,7 @@
     "native": "Yelverton",
     "timezone": "Europe/London",
     "translations": {},
-    "type": "city",
+    "type": "village",
     "population": 3627,
     "population_year": null,
     "wikiDataId": "Q540088"

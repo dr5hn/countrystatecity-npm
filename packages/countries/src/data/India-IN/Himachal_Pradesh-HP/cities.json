@@ -11,7 +11,7 @@
     "native": "अर्की",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 3293,
     "population_year": null,
     "wikiDataId": "Q582737"
@@ -28,9 +28,9 @@
     "native": "बद्दी",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
-    "population": 29911,
-    "population_year": null,
+    "type": "municipality",
+    "population": 25639,
+    "population_year": 2011,
     "wikiDataId": "Q462577"
   },
   {
@@ -45,10 +45,44 @@
     "native": "बंजर",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 1414,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q8180265"
+  },
+  {
+    "id": 227477,
+    "name": "Bhota",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "31.60820000",
+    "longitude": "76.56376000",
+    "native": "भोटा",
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "municipality",
+    "population": 1453,
+    "population_year": 2011,
+    "wikiDataId": "Q796796"
+  },
+  {
+    "id": 226536,
+    "name": "Bhuntar",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "31.86000000",
+    "longitude": "77.15000000",
+    "native": "भुंतर",
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "municipality",
+    "population": 4475,
+    "population_year": 2011,
+    "wikiDataId": "Q796541"
   },
   {
     "id": 58041,
@@ -82,7 +116,7 @@
     "type": "municipality",
     "population": 21502,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q1949346"
   },
   {
     "id": 131512,
@@ -96,9 +130,9 @@
     "native": "चौपाल",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 1851,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2451092"
   },
   {
@@ -164,7 +198,7 @@
     "native": "दौलतपुर",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 4810,
     "population_year": null,
     "wikiDataId": "Q1925028"
@@ -183,7 +217,7 @@
     "translations": {},
     "type": "city",
     "population": 4816,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q1193478"
   },
   {
@@ -199,8 +233,8 @@
     "timezone": "Asia/Kolkata",
     "translations": {},
     "type": "city",
-    "population": 30764,
-    "population_year": null,
+    "population": 22579,
+    "population_year": 2011,
     "wikiDataId": "Q186182"
   },
   {
@@ -215,9 +249,9 @@
     "native": "गैग्रेट",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 3847,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q1524343"
   },
   {
@@ -232,9 +266,9 @@
     "native": "घुमारवीं",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 7899,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q1707166"
   },
   {
@@ -252,7 +286,24 @@
     "type": "municipality",
     "population": 19280,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q2575701"
+  },
+  {
+    "id": 226649,
+    "name": "Indora",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "32.15279000",
+    "longitude": "75.72693000",
+    "native": "इंदौरा",
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "locality",
+    "population": 4534,
+    "population_year": 2011,
+    "wikiDataId": "Q6026511"
   },
   {
     "id": 132255,
@@ -268,7 +319,24 @@
     "translations": {},
     "type": "municipality",
     "population": 5361,
-    "population_year": null,
+    "population_year": 2011,
+    "wikiDataId": "Q2286867"
+  },
+  {
+    "id": 226545,
+    "name": "Jhakhri",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "31.48992000",
+    "longitude": "77.69677000",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "locality",
+    "population": 4655,
+    "population_year": 2011,
     "wikiDataId": null
   },
   {
@@ -283,9 +351,9 @@
     "native": "जोगिन्द्रनगर",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 5335,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2087722"
   },
   {
@@ -300,9 +368,9 @@
     "native": "जुब्बल",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 1640,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2286859"
   },
   {
@@ -334,9 +402,9 @@
     "native": "कंगार",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 9528,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q662868"
   },
   {
@@ -385,7 +453,7 @@
     "native": "कोटखाई",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 1253,
     "population_year": null,
     "wikiDataId": "Q2244259"
@@ -470,9 +538,9 @@
     "native": "मनाली",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 8096,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q83443"
   },
   {
@@ -487,10 +555,27 @@
     "native": "मंडी",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 26422,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q195931"
+  },
+  {
+    "id": 227478,
+    "name": "Mehatpur Basdehra",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "31.40712000",
+    "longitude": "76.34231000",
+    "native": "मैहतपुर बसदेहड़ा",
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "municipality",
+    "population": 9218,
+    "population_year": 2011,
+    "wikiDataId": "Q2451047"
   },
   {
     "id": 133251,
@@ -504,7 +589,7 @@
     "native": "नादौन",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 4838,
     "population_year": null,
     "wikiDataId": "Q2452658"
@@ -555,10 +640,27 @@
     "native": "नाहन",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 28899,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q781615"
+  },
+  {
+    "id": 226522,
+    "name": "Naina Devi",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "31.30603000",
+    "longitude": "76.53639000",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "municipality",
+    "population": 1204,
+    "population_year": 2011,
+    "wikiDataId": "Q1026898"
   },
   {
     "id": 133263,
@@ -572,10 +674,27 @@
     "native": "नालागढ़",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 10708,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q1815875"
+  },
+  {
+    "id": 226150,
+    "name": "Nurpur",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "32.30150000",
+    "longitude": "75.88481000",
+    "native": "नूरपुर",
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "municipality",
+    "population": 9807,
+    "population_year": 2011,
+    "wikiDataId": "Q2391202"
   },
   {
     "id": 133525,
@@ -592,7 +711,7 @@
     "type": "municipality",
     "population": 4131,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q2295877"
   },
   {
     "id": 133539,
@@ -623,9 +742,9 @@
     "native": "पांवटा साहिब",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 25183,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2734471"
   },
   {
@@ -640,9 +759,9 @@
     "native": "परवाणू",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 8758,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2558662"
   },
   {
@@ -657,9 +776,9 @@
     "native": "राजगढ़",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 3083,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2231162"
   },
   {
@@ -674,10 +793,27 @@
     "native": "रामपुर",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 6206,
     "population_year": null,
     "wikiDataId": "Q2566469"
+  },
+  {
+    "id": 226681,
+    "name": "Rawalsar",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "31.63137000",
+    "longitude": "76.83461000",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "municipality",
+    "population": 1821,
+    "population_year": 2011,
+    "wikiDataId": null
   },
   {
     "id": 133646,
@@ -691,7 +827,7 @@
     "native": "रोहड़ू",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 8160,
     "population_year": null,
     "wikiDataId": "Q2558692"
@@ -725,9 +861,9 @@
     "native": "संतोषगढ़",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 9363,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2558670"
   },
   {
@@ -761,8 +897,8 @@
     "translations": {},
     "type": "municipality",
     "population": 4715,
-    "population_year": null,
-    "wikiDataId": null
+    "population_year": 2011,
+    "wikiDataId": "Q2558713"
   },
   {
     "id": 133841,
@@ -777,9 +913,26 @@
     "timezone": "Asia/Kolkata",
     "translations": {},
     "type": "city",
-    "population": 102343,
+    "population": null,
     "population_year": null,
     "wikiDataId": "Q3955580"
+  },
+  {
+    "id": 226749,
+    "name": "Shamshi",
+    "state_id": 4020,
+    "state_code": "HP",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "31.86641000",
+    "longitude": "77.14720000",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "translations": {},
+    "type": "locality",
+    "population": 8870,
+    "population_year": 2011,
+    "wikiDataId": null
   },
   {
     "id": 167589,
@@ -796,7 +949,7 @@
     "type": "municipality",
     "population": 206575,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q83786"
   },
   {
     "id": 167591,
@@ -813,7 +966,7 @@
     "type": "municipality",
     "population": 40283,
     "population_year": null,
-    "wikiDataId": null
+    "wikiDataId": "Q462766"
   },
   {
     "id": 134045,
@@ -844,9 +997,9 @@
     "native": "ठियोग",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 4353,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2452060"
   },
   {
@@ -861,9 +1014,9 @@
     "native": "टीरा सुजानपुर",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 7943,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q592107"
   },
   {
@@ -878,9 +1031,9 @@
     "native": "ऊना",
     "timezone": "Asia/Kolkata",
     "translations": {},
-    "type": "city",
+    "type": "municipality",
     "population": 18722,
-    "population_year": null,
+    "population_year": 2011,
     "wikiDataId": "Q2317314"
   },
   {
