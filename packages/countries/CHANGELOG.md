@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.3
+
+### Patch Changes
+
+- Link to the free hosted API quickstart for live location lookups.
+
 ## 3.0.2
 
 ### Patch Changes

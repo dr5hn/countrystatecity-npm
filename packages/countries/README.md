@@ -9,6 +9,33 @@ Official countries, states, and cities database with iOS/Safari support and mini
 
 **Environment:** 🖥️ **Server-side only** (Node.js, Next.js API routes, Express, etc.)
 
+## Live country, state and city lookups
+
+Use the free hosted API for live lookups from Node.js, Express, or the server side of a Next.js app. This package provides a versioned local snapshot for offline lookup.
+
+[Get a free API key](https://app.countrystatecity.in/?source=npm&campaign=hosted_api_quickstart&package=countries) and keep it in a server-side environment variable.
+
+```bash
+npm install @countrystatecity/sdk
+```
+
+Save this as `locations.mjs` and run it with `node locations.mjs` after setting `CSC_API_KEY` in your server environment.
+
+```javascript
+import { createCSCClient } from '@countrystatecity/sdk';
+
+const apiKey = process.env.CSC_API_KEY;
+if (!apiKey) throw new Error('Set CSC_API_KEY on the server');
+
+const csc = createCSCClient({ apiKey });
+const { data: countries } = await csc.countries.list();
+const { data: states } = await csc.states.list({ country: 'IN' });
+const { data: cities } = await csc.cities.list({ country: 'IN', state: 'MH' });
+console.log({ countries: countries.length, states: states.length, cities: cities.length });
+```
+
+Follow the [hosted API quickstart](https://docs.countrystatecity.in/quickstart) to load location options for your picker. If you already use this package, see the [SDK migration guide](https://github.com/dr5hn/countrystatecity-npm/blob/main/packages/sdk/MIGRATION.md).
+
 ## Snapshot updates
 
 See the [v6.4.0 snapshot notes](https://github.com/dr5hn/countrystatecity-npm/blob/main/MIGRATING-V6.md) for additions and country/state relationship changes. The repository [data manifest](https://github.com/dr5hn/countrystatecity-npm/blob/main/data-manifest.json) records the pinned release, source checksums and counts.
@@ -83,43 +110,6 @@ const cities = await getCitiesOfState('US', 'CA');
 console.log(cities[0]);
 // { id: 1, name: "Los Angeles", latitude: "34.05", ... }
 ```
-
-## Local package or live API?
-
-This package ships a free, offline-capable snapshot of the data — that's still the right choice when the app must work offline, a periodic snapshot is enough, or you just need simple lookups/dropdowns.
-
-The [CountryStateCity API](https://countrystatecity.in) is worth adding alongside it when you need:
-- **Freshness** — data that updates without publishing a new package version.
-- **Search** — fuzzy, typo-tolerant, server-side search (`csc.search.fuzzy(...)`), not just exact-match local lookups.
-- **Scale & support** — configurable rate limits and support beyond a bundled snapshot.
-
-**Start free with 3,000 requests per month.** [Compare plans](https://countrystatecity.in/pricing?source=npm&campaign=sdk_api_migration&package=countries) or [get an API key](https://app.countrystatecity.in?source=npm&campaign=sdk_api_migration&package=countries).
-
-```bash
-npm install @countrystatecity/sdk
-```
-
-```typescript
-// Before
-import { getCountries, getStatesOfCountry, getCitiesOfState } from '@countrystatecity/countries';
-
-const countries = await getCountries();
-const states = await getStatesOfCountry('US');
-const cities = await getCitiesOfState('US', 'CA');
-```
-
-```typescript
-// After
-import { createCSCClient } from '@countrystatecity/sdk';
-
-const csc = createCSCClient({ apiKey: process.env.CSC_API_KEY! });
-
-const { data: countries } = await csc.countries.list();
-const { data: states } = await csc.states.list({ country: 'US' });
-const { data: cities } = await csc.cities.list({ country: 'US', state: 'CA' });
-```
-
-See the [full migration guide](https://github.com/dr5hn/countrystatecity-npm/blob/main/packages/sdk/MIGRATION.md) for error handling, retries, and more.
 
 ## 📖 API Reference
 
